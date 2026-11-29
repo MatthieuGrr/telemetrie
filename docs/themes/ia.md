@@ -8,12 +8,13 @@ search:
 
 # IA
 
-40 actus sur ce thème · [tous les thèmes](../tags.md)
+41 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [SoftBank finalise le rachat du RAI Institute de Marc Raibert](../2026/11/2026-11-29.md#softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert) <span class="carte-meta">29 nov.</span>
 - [Anthropic réécrit son API Messages de Python en Rust : le dur, c'était la vérification](../2026/11/2026-11-28.md#anthropic-reecrit-son-api-messages-de-python-en-rust-le-dur-cetait-la-verification) <span class="carte-meta">28 nov.</span>
 - [Gemini Robotics 2.5 : 96 % de réussite en usine, et un banc de « jailbreak » physique](../2026/11/2026-11-26.md#gemini-robotics-25-96-de-reussite-en-usine-et-un-banc-de-jailbreak-physique) <span class="carte-meta">26 nov.</span>
 - [Un miroir suffit à faire échouer les politiques de manipulation](../2026/11/2026-11-25.md#un-miroir-suffit-a-faire-echouer-les-politiques-de-manipulation) <span class="carte-meta">25 nov.</span>

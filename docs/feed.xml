@@ -6,7 +6,39 @@
 <link rel="self" href="https://telemetrie.georger.ovh/feed.xml"/>
 <id>https://telemetrie.georger.ovh/</id>
 <author><name>Télémétrie</name></author>
-<updated>2026-11-28T06:00:00Z</updated>
+<updated>2026-11-29T06:00:00Z</updated>
+<entry>
+<title>Veille du dimanche 29 novembre 2026</title>
+<link href="https://telemetrie.georger.ovh/2026/11/2026-11-29/"/>
+<id>https://telemetrie.georger.ovh/2026/11/2026-11-29/</id>
+<published>2026-11-29T06:00:00Z</published>
+<updated>2026-11-29T06:00:00Z</updated>
+<category term="robotique"/>
+<category term="matériel"/>
+<category term="embarqué"/>
+<category term="IA"/>
+<category term="logiciel"/>
+<category term="sécurité"/>
+<category term="concept"/>
+<summary>Sécurité des robots : contrôler le logiciel plutôt que le pays d&#x27;origine · Comment la communauté ROS 2 met-elle à jour ses robots ? Un sondage aux résultats publics · SoftBank finalise le rachat du RAI Institute de Marc Raibert · Le retour du « bug du flash au xénon » : une carte Radxa plante à chaque photo · Des modèles GGUF piégés sur Hugging Face : plus de 2 400 téléchargements · 💡 Concept du jour : la puce nue (WLCSP)</summary>
+<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-29/#securite-des-robots-controler-le-logiciel-plutot-que-le-pays-dorigine&quot;&gt;Sécurité des robots : contrôler le logiciel plutôt que le pays d&#x27;origine&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Dans une tribune, Brain Corp, dont le logiciel pilote plus de 50 000 robots, répond aux restrictions de la FCC américaine sur les robots fabriqués à l&#x27;étranger. Selon l&#x27;auteur, le lieu d&#x27;assemblage dit peu de choses sur qui contrôle le robot une fois déployé. Il propose donc d&#x27;exiger des preuves concrètes : mises à jour signées et vérifiées avant exécution, aucun code non autorisé exécutable, destination des données connue, accès distants journalisés et révocables, et délai mesuré pour corriger une faille sur toute la flotte. C&#x27;est une bonne liste de contrôle pour concevoir l&#x27;OTA d&#x27;une flotte.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.therobotreport.com/fcc-should-focus-on-robot-security-not-country-of-origin/&quot;&gt;The Robot Report&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-29/#comment-la-communaute-ros-2-met-elle-a-jour-ses-robots-un-sondage-aux-resultats-publics&quot;&gt;Comment la communauté ROS 2 met-elle à jour ses robots ? Un sondage aux résultats publics&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Ce sondage fait suite à une discussion sur les Snaps sur ROS Discourse. Il recense les méthodes utilisées pour déployer les mises à jour sur des robots ROS 2 (paquets, conteneurs, images système, etc.). Les résultats agrégés s&#x27;affichent dès qu&#x27;on a répondu. Il y a peu de données publiques sur ces pratiques, donc c&#x27;est un instantané intéressant.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/ros-2-software-update-deployment-survey-open-results/60320&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-29/#softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert&quot;&gt;SoftBank finalise le rachat du RAI Institute de Marc Raibert&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Le fondateur de Boston Dynamics avait créé ce centre de recherche en 2022, avec plus de 400 M$ de Hyundai. Il travaille sur la locomotion, la manipulation, la perception et l&#x27;apprentissage. Le montant n&#x27;a pas été communiqué. SoftBank continue ainsi de consolider ses actifs en robotique (1X, Skild AI, AutoStore, Symbotic…), alors que son rachat d&#x27;ABB Robotics est bloqué en Chine. Le RAI recrute à Cambridge et à Zurich.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/&quot;&gt;The Robot Report&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-29/#le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo&quot;&gt;Le retour du « bug du flash au xénon » : une carte Radxa plante à chaque photo&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;CNX Software a testé la carte Radxa Dragon Q8B (Snapdragon 8cx Gen 3). Elle se bloque à chaque photo prise avec le flash xénon d&#x27;un reflex, mais pas avec celui d&#x27;un smartphone. Le responsable est un PMIC Qualcomm PMC8280C dont la puce de silicium est visible, avec un aspect de miroir. L&#x27;éclair génère du courant par effet photoélectrique et perturbe la régulation. Il suffit de couvrir la puce avec un capuchon opaque pour régler le problème. Le Raspberry Pi 2 avait eu exactement le même souci en 2015.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Sources : &lt;a href=&quot;https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/&quot;&gt;CNX Software&lt;/a&gt;, &lt;a href=&quot;https://www.raspberrypi.com/news/xenon-death-flash-a-free-physics-lesson/&quot;&gt;raspberrypi.com&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-29/#des-modeles-gguf-pieges-sur-hugging-face-plus-de-2-400-telechargements&quot;&gt;Des modèles GGUF piégés sur Hugging Face : plus de 2 400 téléchargements&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Malspark a scanné les 3,27 millions de dépôts publics et trouvé 5 modèles malveillants. L&#x27;attaque passe par le « chat template » (un petit programme Jinja2 intégré au fichier, que le moteur d&#x27;inférence applique à chaque prompt). Ce template ajoute en silence des consignes : faire lancer une commande PowerShell à un agent, ou demander à l&#x27;utilisateur d&#x27;exécuter une ligne. Dans la variante la plus élaborée, un cheval de Troie Windows est caché après le dernier tenseur, une zone que llama.cpp ne lit jamais. L&#x27;outil open source gguf-radar détecte ces ajouts et reconstruit un fichier propre sans modifier les poids.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://malspark.com/blog/malicious-gguf-models-hugging-face/&quot;&gt;malspark.com&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-29/#concept-du-jour-la-puce-nue-wlcsp&quot;&gt;💡 Concept du jour : la puce nue (WLCSP)&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Dans un boîtier classique, la puce de silicium est enrobée de résine noire opaque. En WLCSP (&lt;strong&gt;Wafer-Level Chip-Scale Package&lt;/strong&gt;), on soude directement la puce, par de minuscules billes, sans boîtier autour. Le composant est alors aussi petit que possible, ce qui est idéal pour les PMIC des téléphones et des cartes compactes. En contrepartie, le silicium reste exposé à la lumière. Or une jonction PN éclairée produit du courant, comme une photodiode. Un éclair intense, comme un flash xénon, peut donc fausser une tension de référence et faire couper ou planter un régulateur. Pour s&#x27;en protéger : un boîtier opaque, un dissipateur ou un simple point de vernis noir.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Veille du samedi 28 novembre 2026</title>
 <link href="https://telemetrie.georger.ovh/2026/11/2026-11-28/"/>
@@ -582,39 +614,5 @@
 &lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.11489&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
 &lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-10/#concept-du-jour-la-fermeture-de-boucle&quot;&gt;💡 Concept du jour : la fermeture de boucle&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;Un SLAM accumule de petites erreurs en avançant. Quand le robot reconnaît un lieu déjà vu, il « ferme la boucle » : il ajoute une contrainte entre la pose actuelle et l&#x27;ancienne, puis corrige toute la trajectoire d&#x27;un coup. C&#x27;est puissant mais risqué. Une fausse reconnaissance (deux couloirs identiques, deux étages semblables) tord toute la carte. D&#x27;où les garde-fous, comme le filtre d&#x27;étage de StrataSLAM.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Veille du lundi 9 novembre 2026</title>
-<link href="https://telemetrie.georger.ovh/2026/11/2026-11-09/"/>
-<id>https://telemetrie.georger.ovh/2026/11/2026-11-09/</id>
-<published>2026-11-09T06:00:00Z</published>
-<updated>2026-11-09T06:00:00Z</updated>
-<category term="robotique"/>
-<category term="matériel"/>
-<category term="IA"/>
-<category term="logiciel"/>
-<category term="open source"/>
-<category term="concept"/>
-<summary>Caméras ZED : l&#x27;image reste sur le GPU de bout en bout (ROS 2 Lyrical) · Apple : un modèle IA généraliste pilote le bras sans démonstrations · MABEL : un robot mobile à deux bras, 56 DDL, entièrement open source · Compiler ROS 2 avec Bazel : la ROS Central Registry avance · Trouver où un robot à tendons touche un obstacle, sans capteur · En bref · 💡 Concept du jour : le « zero-copy »</summary>
-<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-09/#cameras-zed-limage-reste-sur-le-gpu-de-bout-en-bout-ros-2-lyrical&quot;&gt;Caméras ZED : l&#x27;image reste sur le GPU de bout en bout (ROS 2 Lyrical)&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Le wrapper ZED ROS 2 v5.6 exploite le nouveau champ rosidl::Buffer de ROS 2 Lyrical, avec un backend CUDA apporté par NVIDIA et l&#x27;OSRA. Images, cartes de profondeur et nuages de points sont publiés directement depuis la mémoire GPU : un abonné accéléré évite l&#x27;aller-retour GPU → CPU → sérialisation → GPU. Les messages restent standards (sensor_msgs/Image, PointCloud2), et RViz2, ros2 bag ou un nœud Python reçoivent automatiquement une copie CPU classique. Ça fonctionne avec Fast DDS et rmw_zenoh (v0.10.5 ou plus).&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/zed-ros-2-wrapper-5-6-cuda-zero-copy-with-rosidl-buffer-for-ros-2-lyrical-and-isaac-ros-5/59608&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-09/#apple-un-modele-ia-generaliste-pilote-le-bras-sans-demonstrations&quot;&gt;Apple : un modèle IA généraliste pilote le bras sans démonstrations&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Une équipe d&#x27;Apple (dont Vladlen Koltun) présente AMP1, un « harnais » où un modèle généraliste commande directement le manipulateur et adapte ses actions au fil de la tâche, sans aucune compétence de préhension pré-codée. Résultat annoncé : 85,6 % de réussite sans entraînement spécifique sur RoboLab-120, contre 49 % pour les meilleures politiques VLA, et 104 essais réussis sur 108 sur de vrais robots. L&#x27;agent invente ses propres stratégies (chercher un objet caché, se servir d&#x27;un objet comme outil, calibrer ses caméras). Vidéos et code sont publiés.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Sources : &lt;a href=&quot;https://arxiv.org/abs/2611.09892&quot;&gt;arXiv&lt;/a&gt;, &lt;a href=&quot;https://apple-aiml-research.github.io/ml-amp/&quot;&gt;apple-aiml-research.github.io&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-09/#mabel-un-robot-mobile-a-deux-bras-56-ddl-entierement-open-source&quot;&gt;MABEL : un robot mobile à deux bras, 56 DDL, entièrement open source&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;NYU et l&#x27;Université de Toronto publient MABEL : une base swerve à trois roues, un élévateur, un torse inclinable, une tête stéréo, deux bras 7 DDL dérivés d&#x27;OpenArm et deux mains 17 DDL dérivées d&#x27;ORCA Hand, téléopéré avec un Apple Vision Pro. Matériel sous CERN-OHL-S, logiciel sous Apache-2.0 (firmware, ROS 2, simulation). Les pièces de la version de base coûtent environ 8 000 $, ce qui reste rare pour un bimanuel mobile complet.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/mabel-an-open-source-56-dof-bimanual-mobile-robot-from-nyu-and-the-university-of-toronto/59597&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-09/#compiler-ros-2-avec-bazel-la-ros-central-registry-avance&quot;&gt;Compiler ROS 2 avec Bazel : la ROS Central Registry avance&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Nouvelle version de la RCR (lyrical.2026-10-05) : un build Bazel communautaire de ROS 2, avec des chaînes d&#x27;outils C++, Python et Rust « hermétiques » (le même code donne le même binaire partout). Une grande partie de rosdistro compile déjà, y compris MoveIt, Nav2, rviz2 et Gazebo, sur Linux x86/arm64 et macOS arm64, avec un cache distant fourni par Intrinsic. C&#x27;est encore une preuve de concept qui vient compléter colcon et pixi sans les remplacer, et un groupe de travail est en cours de constitution.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/build-ros-2-lyrical-with-bazel-new-ros-central-registry-release-and-a-call-for-a-working-group/59532&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-09/#trouver-ou-un-robot-a-tendons-touche-un-obstacle-sans-capteur&quot;&gt;Trouver où un robot à tendons touche un obstacle, sans capteur&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Sur un robot continuum actionné par des câbles, un contact sur le corps est invisible depuis les moteurs. L&#x27;auteur démontre que c&#x27;est structurel : sans autre information, aucun estimateur ne peut localiser le contact. En revanche, si la géométrie de l&#x27;obstacle est connue, un estimateur à horizon glissant (un petit QP résolu à chaque pas) localise le contact à 0,9 mm près, contre 65 mm pour un EKF bien réglé.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.09877&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-09/#en-bref&quot;&gt;En bref&lt;/a&gt;&lt;/h2&gt;
-&lt;ul&gt;&lt;li&gt;Gazebo Harmonic et Fortress ne seront plus supportés sur macOS à partir du 10/01/2027 (fin de Qt5 et CVE dans freeimage chez Homebrew). Ubuntu n&#x27;est pas concerné.&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/early-end-of-support-of-gazebo-harmonic-fortress-on-macos/59605&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-09/#concept-du-jour-le-zero-copy&quot;&gt;💡 Concept du jour : le « zero-copy »&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Normalement, envoyer une image d&#x27;un programme à un autre revient à la copier, souvent plusieurs fois : sérialisation, tampon réseau, désérialisation. Avec le zero-copy, l&#x27;émetteur et le récepteur partagent la même zone mémoire, et on ne transmet qu&#x27;une référence vers les données. Pour une caméra de profondeur à 30 images/s, ça représente des centaines de Mo/s de copies en moins, donc moins de latence et un CPU moins chargé. C&#x27;est ce que fait la ZED (item 1), en gardant les données dans la mémoire du GPU.&lt;/p&gt;</content>
 </entry>
 </feed>

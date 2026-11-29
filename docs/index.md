@@ -15,76 +15,76 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/11/2026-11-28.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/11/2026-11-29.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Samedi 28 novembre 2026](2026/11/2026-11-28.md) { .jour }
+## [Dimanche 29 novembre 2026](2026/11/2026-11-29.md) { .jour }
 
 **6 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### DWARL : un contrôleur local Nav2 appris par renforcement { #dwarl-un-controleur-local-nav2-appris-par-renforcement data-fav="2026/11/2026-11-28/#dwarl-un-controleur-local-nav2-appris-par-renforcement" }
+### Sécurité des robots : contrôler le logiciel plutôt que le pays d'origine { #securite-des-robots-controler-le-logiciel-plutot-que-le-pays-dorigine data-fav="2026/11/2026-11-29/#securite-des-robots-controler-le-logiciel-plutot-que-le-pays-dorigine" }
 
-Nobleo publie en open source DWARL, présenté à ROSCon Belgium. Au lieu d'optimiser une trajectoire à chaque cycle (DWB, MPPI), un réseau entraîné par PPO prédit directement la commande à partir des capteurs, ce qui coûte très peu de calcul en ligne. L'apprentissage converge en ~20 min (~150 itérations sur la démo TurtleBot) puis le réseau s'utilise comme plugin contrôleur Nav2. Le projet tourne avec Pixi ou Docker, et son « gym » d'entraînement peut aussi servir à régler les paramètres d'un contrôleur classique. Les auteurs reconnaissent une conduite encore un peu ondulante, due aux fonctions de récompense.
+Dans une tribune, Brain Corp, dont le logiciel pilote plus de 50 000 robots, répond aux restrictions de la FCC américaine sur les robots fabriqués à l'étranger. Selon l'auteur, le lieu d'assemblage dit peu de choses sur qui contrôle le robot une fois déployé. Il propose donc d'exiger des preuves concrètes : mises à jour signées et vérifiées avant exécution, aucun code non autorisé exécutable, destination des données connue, accès distants journalisés et révocables, et délai mesuré pour corriger une faille sur toute la flotte. C'est une bonne liste de contrôle pour concevoir l'OTA d'une flotte.
 
-[GitHub](https://github.com/nobleo/dwarl){ .src target="_blank" rel="noopener" } [Open Robotics Discourse](https://discourse.openrobotics.org/t/introducing-dwarl-a-fast-reinforcement-learning-based-local-controller-for-nav2/60319){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
+[The Robot Report](https://www.therobotreport.com/fcc-should-focus-on-robot-security-not-country-of-origin/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Waymo rappelle ~4 500 robotaxis après 11 entrées sur des voies d'autoroute fermées { #waymo-rappelle-4-500-robotaxis-apres-11-entrees-sur-des-voies-dautoroute-fermees data-fav="2026/11/2026-11-28/#waymo-rappelle-4-500-robotaxis-apres-11-entrees-sur-des-voies-dautoroute-fermees" }
+### Comment la communauté ROS 2 met-elle à jour ses robots ? Un sondage aux résultats publics { #comment-la-communaute-ros-2-met-elle-a-jour-ses-robots-un-sondage-aux-resultats-publics data-fav="2026/11/2026-11-29/#comment-la-communaute-ros-2-met-elle-a-jour-ses-robots-un-sondage-aux-resultats-publics" }
 
-Le nouveau rappel déposé auprès de la NHTSA fait suite à 11 incidents depuis le 1er octobre, dont trois survenus après un premier durcissement des restrictions d'exploitation. La Californie a suspendu la conduite sans chauffeur de Waymo sur autoroute jusqu'à vérification du correctif. Pour une flotte autonome, un « rappel » est en pratique une mise à jour logicielle. Cette affaire montre qu'un correctif doit être validé en conditions réelles avant que le régulateur ne lève la suspension.
+Ce sondage fait suite à une discussion sur les Snaps sur ROS Discourse. Il recense les méthodes utilisées pour déployer les mises à jour sur des robots ROS 2 (paquets, conteneurs, images système, etc.). Les résultats agrégés s'affichent dès qu'on a répondu. Il y a peu de données publiques sur ces pratiques, donc c'est un instantané intéressant.
 
-[reuters.com](https://www.reuters.com/legal/litigation/waymo-says-recall-prompted-by-11-new-incidents-robotaxis-entering-closed-freeway-2026-11-24/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/ros-2-software-update-deployment-survey-open-results/60320){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Tinca : un tableau de bord mobile pour ROS 2, et sa couche réseau en open source { #tinca-un-tableau-de-bord-mobile-pour-ros-2-et-sa-couche-reseau-en-open-source data-fav="2026/11/2026-11-28/#tinca-un-tableau-de-bord-mobile-pour-ros-2-et-sa-couche-reseau-en-open-source" }
+### SoftBank finalise le rachat du RAI Institute de Marc Raibert { #softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert data-fav="2026/11/2026-11-29/#softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert" }
 
-Application Android/iOS conçue à partir d'un sondage auprès de plus de 160 roboticiens : 30 widgets (joysticks, carte 2D avec objectifs Nav2, caméra, courbes, curseurs d'articulations) pour topics, services et actions. Elle se connecte via rosbridge ou foxglove_bridge, donc rien à installer sur le robot (Humble, Jazzy, Kilted). La partie la plus réutilisable est la bibliothèque TypeScript ros-mobile-bridge (Apache 2.0), qui cache les deux protocoles derrière une seule API. Zenoh est prévu.
+Le fondateur de Boston Dynamics avait créé ce centre de recherche en 2022, avec plus de 400 M$ de Hyundai. Il travaille sur la locomotion, la manipulation, la perception et l'apprentissage. Le montant n'a pas été communiqué. SoftBank continue ainsi de consolider ses actifs en robotique (1X, Skild AI, AutoStore, Symbotic…), alors que son rachat d'ABB Robotics est bloqué en Chine. Le RAI recrute à Cambridge et à Zurich.
 
-[GitHub](https://github.com/AuriLabsTech/ros-mobile-bridge){ .src target="_blank" rel="noopener" } [Open Robotics Discourse](https://discourse.openrobotics.org/t/tinca-a-phone-control-panel-for-ros-2-robots-built-from-160-survey-answers-plus-its-open-source-bridge-library/60300){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
+[The Robot Report](https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### usb-rea : générer un driver Linux pour un gadget USB qui n'a qu'un logiciel Windows { #usb-rea-generer-un-driver-linux-pour-un-gadget-usb-qui-na-quun-logiciel-windows data-fav="2026/11/2026-11-28/#usb-rea-generer-un-driver-linux-pour-un-gadget-usb-qui-na-quun-logiciel-windows" }
+### Le retour du « bug du flash au xénon » : une carte Radxa plante à chaque photo { #le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo data-fav="2026/11/2026-11-29/#le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo" }
 
-Outil MIT : on capture le trafic USB (USBPcap ou usbmon) pendant qu'on utilise l'appli constructeur, et on annote chaque action (« mode turbo », « rpm 1180 »). usb-rea en déduit la structure des commandes (constantes, compteurs, champs de valeur, CRC), puis écrit un rapport de protocole, un driver pyusb et même un dissecteur Wireshark en Lua. Testé sur un watercooler NZXT : il retrouve octet pour octet la commande ventilateur déjà connue de liquidctl.
+CNX Software a testé la carte Radxa Dragon Q8B (Snapdragon 8cx Gen 3). Elle se bloque à chaque photo prise avec le flash xénon d'un reflex, mais pas avec celui d'un smartphone. Le responsable est un PMIC Qualcomm PMC8280C dont la puce de silicium est visible, avec un aspect de miroir. L'éclair génère du courant par effet photoélectrique et perturbe la régulation. Il suffit de couvrir la puce avec un capuchon opaque pour régler le problème. Le Raspberry Pi 2 avait eu exactement le même souci en 2015.
 
-[GitHub](https://github.com/emirmrkaljevic/usb-rea){ .src target="_blank" rel="noopener" } [CNX Software](https://www.cnx-software.com/2026/11/27/usb-rea-generates-a-linux-driver-for-your-windows-only-usb-gadget/){ .src target="_blank" rel="noopener" } [logiciel](themes/logiciel.md){ .tag } [open source](themes/open-source.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/){ .src target="_blank" rel="noopener" } [raspberrypi.com](https://www.raspberrypi.com/news/xenon-death-flash-a-free-physics-lesson/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Anthropic réécrit son API Messages de Python en Rust : le dur, c'était la vérification { #anthropic-reecrit-son-api-messages-de-python-en-rust-le-dur-cetait-la-verification data-fav="2026/11/2026-11-28/#anthropic-reecrit-son-api-messages-de-python-en-rust-le-dur-cetait-la-verification" }
+### Des modèles GGUF piégés sur Hugging Face : plus de 2 400 téléchargements { #des-modeles-gguf-pieges-sur-hugging-face-plus-de-2-400-telechargements data-fav="2026/11/2026-11-29/#des-modeles-gguf-pieges-sur-hugging-face-plus-de-2-400-telechargements" }
 
-Claude a écrit le cœur du nouveau chemin de requête en une semaine environ. Il a ensuite fallu des mois pour prouver la parité avec l'API en production. L'audit des ~700 tests d'intégration portés a révélé plus de 100 assertions affaiblies. L'équipe a donc comparé l'ancienne et la nouvelle version sur le trafic réel, puis envoyé des agents corriger chaque divergence. Résultat : ~70 % de CPU en moins par requête et ~20 % de latence médiane en moins avant le premier token, sans coupure de service. Ce retour d'expérience vaut pour toute migration d'un système vivant.
+Malspark a scanné les 3,27 millions de dépôts publics et trouvé 5 modèles malveillants. L'attaque passe par le « chat template » (un petit programme Jinja2 intégré au fichier, que le moteur d'inférence applique à chaque prompt). Ce template ajoute en silence des consignes : faire lancer une commande PowerShell à un agent, ou demander à l'utilisateur d'exécuter une ligne. Dans la variante la plus élaborée, un cheval de Troie Windows est caché après le dernier tenseur, une zone que llama.cpp ne lit jamais. L'outil open source gguf-radar détecte ces ajouts et reconstruit un fichier propre sans modifier les poids.
 
-[anthropic.com](https://www.anthropic.com/research/migrating-api-to-rust){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[malspark.com](https://malspark.com/blog/malicious-gguf-models-hugging-face/){ .src target="_blank" rel="noopener" } [sécurité](themes/securite.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : le « shadowing » (trafic miroir) { #concept-du-jour-le-shadowing-trafic-miroir data-fav="2026/11/2026-11-28/#concept-du-jour-le-shadowing-trafic-miroir" }
+### 💡 Concept du jour : la puce nue (WLCSP) { #concept-du-jour-la-puce-nue-wlcsp data-fav="2026/11/2026-11-29/#concept-du-jour-la-puce-nue-wlcsp" }
 
-On duplique les vraies requêtes de production vers la nouvelle version, qui calcule sa réponse sans jamais la renvoyer à l'utilisateur. On compare ensuite les deux sorties et on enquête sur chaque écart. Cela couvre les cas que les tests n'imaginent pas, sans faire courir de risque aux utilisateurs. La difficulté est de séparer les vrais bugs des différences légitimes (horodatages, aléatoire, sorties non déterministes) et de ne pas déclencher deux fois les effets de bord (facturation, écritures). En robotique, c'est l'équivalent d'un nouveau planificateur qui tourne en parallèle sur le robot, ses commandes étant enregistrées mais jamais envoyées aux moteurs.
+Dans un boîtier classique, la puce de silicium est enrobée de résine noire opaque. En WLCSP (**Wafer-Level Chip-Scale Package**), on soude directement la puce, par de minuscules billes, sans boîtier autour. Le composant est alors aussi petit que possible, ce qui est idéal pour les PMIC des téléphones et des cartes compactes. En contrepartie, le silicium reste exposé à la lumière. Or une jonction PN éclairée produit du courant, comme une photodiode. Un éclair intense, comme un flash xénon, peut donc fausser une tension de référence et faire couper ou planter un régulateur. Pour s'en protéger : un boîtier opaque, un dissipateur ou un simple point de vernis noir.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -94,6 +94,13 @@ On duplique les vraies requêtes de production vers la nouvelle version, qui cal
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Samedi 28 novembre 2026**](2026/11/2026-11-28.md) <span class="carte-meta">6 actus · 3 min</span>
+
+    - DWARL : un contrôleur local Nav2 appris par renforcement
+    - Waymo rappelle ~4 500 robotaxis après 11 entrées sur des voies d'autoroute fermées
+    - Tinca : un tableau de bord mobile pour ROS 2, et sa couche réseau en open source
+    - *et 3 autres…*
 
 - [**Vendredi 27 novembre 2026**](2026/11/2026-11-27.md) <span class="carte-meta">7 actus · 3 min</span>
 
@@ -130,14 +137,9 @@ On duplique les vraies requêtes de production vers la nouvelle version, qui cal
     - Un LLM embarqué qui réfléchit pendant que le robot roule
     - *et 4 autres…*
 
-- [**Dimanche 22 novembre 2026**](2026/11/2026-11-22.md) <span class="carte-meta">3 actus · 2 min</span>
-
-    - 🤖 Robotique & infra
-    - 🔌 Embarqué & tech
-
 </div>
 
-[Les 34 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 35 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

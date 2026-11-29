@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-34 veilles et 204 actus, de la plus récente à la plus ancienne.
+35 veilles et 210 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Novembre 2026
 
 <div class="archives" markdown>
+
+[**Dimanche 29 novembre 2026**](2026/11/2026-11-29.md) <span class="carte-meta">6 actus</span>  
+Sécurité des robots : contrôler le logiciel plutôt que le pays… · Comment la communauté ROS 2 met-elle à jour ses robots ? Un sondage… · SoftBank finalise le rachat du RAI Institute de Marc Raibert · Le retour du « bug du flash au xénon » : une carte Radxa plante à… · Des modèles GGUF piégés sur Hugging Face : plus de 2 400…
 
 [**Samedi 28 novembre 2026**](2026/11/2026-11-28.md) <span class="carte-meta">6 actus</span>  
 DWARL : un contrôleur local Nav2 appris par renforcement · Waymo rappelle ~4 500 robotaxis après 11 entrées sur des voies… · Tinca : un tableau de bord mobile pour ROS 2, et sa couche réseau en… · usb-rea : générer un driver Linux pour un gadget USB qui n'a qu'un… · Anthropic réécrit son API Messages de Python en Rust : le dur…

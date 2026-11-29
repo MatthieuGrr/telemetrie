@@ -8,12 +8,13 @@ search:
 
 # logiciel
 
-29 actus sur ce thème · [tous les thèmes](../tags.md)
+30 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Sécurité des robots : contrôler le logiciel plutôt que le pays d'origine](../2026/11/2026-11-29.md#securite-des-robots-controler-le-logiciel-plutot-que-le-pays-dorigine) <span class="carte-meta">29 nov.</span>
 - [Waymo rappelle ~4 500 robotaxis après 11 entrées sur des voies d'autoroute fermées](../2026/11/2026-11-28.md#waymo-rappelle-4-500-robotaxis-apres-11-entrees-sur-des-voies-dautoroute-fermees) <span class="carte-meta">28 nov.</span>
 - [usb-rea : générer un driver Linux pour un gadget USB qui n'a qu'un logiciel Windows](../2026/11/2026-11-28.md#usb-rea-generer-un-driver-linux-pour-un-gadget-usb-qui-na-quun-logiciel-windows) <span class="carte-meta">28 nov.</span>
 - [Anthropic réécrit son API Messages de Python en Rust : le dur, c'était la vérification](../2026/11/2026-11-28.md#anthropic-reecrit-son-api-messages-de-python-en-rust-le-dur-cetait-la-verification) <span class="carte-meta">28 nov.</span>

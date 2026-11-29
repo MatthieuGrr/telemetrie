@@ -8,12 +8,14 @@ search:
 
 # matériel
 
-50 actus sur ce thème · [tous les thèmes](../tags.md)
+52 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Le retour du « bug du flash au xénon » : une carte Radxa plante à chaque photo](../2026/11/2026-11-29.md#le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo) <span class="carte-meta">29 nov.</span>
+- [Des modèles GGUF piégés sur Hugging Face : plus de 2 400 téléchargements](../2026/11/2026-11-29.md#des-modeles-gguf-pieges-sur-hugging-face-plus-de-2-400-telechargements) <span class="carte-meta">29 nov.</span>
 - [robot_stream : vidéo WebRTC et téléop Nav2 en Flutter, mesures à l'appui](../2026/11/2026-11-27.md#robotstream-video-webrtc-et-teleop-nav2-en-flutter-mesures-a-lappui) <span class="carte-meta">27 nov.</span>
 - [Pixi 0.85 : plateformes repensées, pixi-build-ros progresse](../2026/11/2026-11-27.md#pixi-085-plateformes-repensees-pixi-build-ros-progresse) <span class="carte-meta">27 nov.</span>
 - [Caméras IA STM32N6 en Wi-Fi HaLow](../2026/11/2026-11-27.md#cameras-ia-stm32n6-en-wi-fi-halow) <span class="carte-meta">27 nov.</span>

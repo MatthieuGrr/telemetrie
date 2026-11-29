@@ -8,12 +8,13 @@ search:
 
 # concept
 
-32 actus sur ce thème · [tous les thèmes](../tags.md)
+33 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [💡 Concept du jour : la puce nue (WLCSP)](../2026/11/2026-11-29.md#concept-du-jour-la-puce-nue-wlcsp) <span class="carte-meta">29 nov.</span>
 - [💡 Concept du jour : le « shadowing » (trafic miroir)](../2026/11/2026-11-28.md#concept-du-jour-le-shadowing-trafic-miroir) <span class="carte-meta">28 nov.</span>
 - [💡 Concept du jour : le tampon de gigue (jitter buffer)](../2026/11/2026-11-27.md#concept-du-jour-le-tampon-de-gigue-jitter-buffer) <span class="carte-meta">27 nov.</span>
 - [💡 Concept du jour : l'opérateur de Koopman](../2026/11/2026-11-26.md#concept-du-jour-loperateur-de-koopman) <span class="carte-meta">26 nov.</span>

@@ -8,12 +8,15 @@ search:
 
 # robotique
 
-98 actus sur ce thème · [tous les thèmes](../tags.md)
+101 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Sécurité des robots : contrôler le logiciel plutôt que le pays d'origine](../2026/11/2026-11-29.md#securite-des-robots-controler-le-logiciel-plutot-que-le-pays-dorigine) <span class="carte-meta">29 nov.</span>
+- [Comment la communauté ROS 2 met-elle à jour ses robots ? Un sondage aux résultats publics](../2026/11/2026-11-29.md#comment-la-communaute-ros-2-met-elle-a-jour-ses-robots-un-sondage-aux-resultats-publics) <span class="carte-meta">29 nov.</span>
+- [SoftBank finalise le rachat du RAI Institute de Marc Raibert](../2026/11/2026-11-29.md#softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert) <span class="carte-meta">29 nov.</span>
 - [DWARL : un contrôleur local Nav2 appris par renforcement](../2026/11/2026-11-28.md#dwarl-un-controleur-local-nav2-appris-par-renforcement) <span class="carte-meta">28 nov.</span>
 - [Waymo rappelle ~4 500 robotaxis après 11 entrées sur des voies d'autoroute fermées](../2026/11/2026-11-28.md#waymo-rappelle-4-500-robotaxis-apres-11-entrees-sur-des-voies-dautoroute-fermees) <span class="carte-meta">28 nov.</span>
 - [Tinca : un tableau de bord mobile pour ROS 2, et sa couche réseau en open source](../2026/11/2026-11-28.md#tinca-un-tableau-de-bord-mobile-pour-ros-2-et-sa-couche-reseau-en-open-source) <span class="carte-meta">28 nov.</span>

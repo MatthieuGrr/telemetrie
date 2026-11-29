@@ -11,41 +11,41 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[robotique <small>98</small>](#robotique){ .tag } [embarqué <small>37</small>](#embarque){ .tag } [IA <small>40</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>29</small>](#logiciel){ .tag } [matériel <small>50</small>](#materiel){ .tag } [open source <small>16</small>](#open-source){ .tag } [sécurité <small>13</small>](#securite){ .tag } [recherche <small>23</small>](#recherche){ .tag } [concept <small>32</small>](#concept){ .tag } [tech <small>1</small>](#tech){ .tag }
+[robotique <small>101</small>](#robotique){ .tag } [embarqué <small>38</small>](#embarque){ .tag } [IA <small>41</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>30</small>](#logiciel){ .tag } [matériel <small>52</small>](#materiel){ .tag } [open source <small>16</small>](#open-source){ .tag } [sécurité <small>14</small>](#securite){ .tag } [recherche <small>23</small>](#recherche){ .tag } [concept <small>33</small>](#concept){ .tag } [tech <small>1</small>](#tech){ .tag }
 { .veille-tags }
 
 ## robotique { #robotique }
 
+- [Sécurité des robots : contrôler le logiciel plutôt que le pays d'origine](2026/11/2026-11-29.md#securite-des-robots-controler-le-logiciel-plutot-que-le-pays-dorigine) <span class="carte-meta">29 nov.</span>
+- [Comment la communauté ROS 2 met-elle à jour ses robots ? Un sondage aux résultats publics](2026/11/2026-11-29.md#comment-la-communaute-ros-2-met-elle-a-jour-ses-robots-un-sondage-aux-resultats-publics) <span class="carte-meta">29 nov.</span>
+- [SoftBank finalise le rachat du RAI Institute de Marc Raibert](2026/11/2026-11-29.md#softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert) <span class="carte-meta">29 nov.</span>
 - [DWARL : un contrôleur local Nav2 appris par renforcement](2026/11/2026-11-28.md#dwarl-un-controleur-local-nav2-appris-par-renforcement) <span class="carte-meta">28 nov.</span>
 - [Waymo rappelle ~4 500 robotaxis après 11 entrées sur des voies d'autoroute fermées](2026/11/2026-11-28.md#waymo-rappelle-4-500-robotaxis-apres-11-entrees-sur-des-voies-dautoroute-fermees) <span class="carte-meta">28 nov.</span>
 - [Tinca : un tableau de bord mobile pour ROS 2, et sa couche réseau en open source](2026/11/2026-11-28.md#tinca-un-tableau-de-bord-mobile-pour-ros-2-et-sa-couche-reseau-en-open-source) <span class="carte-meta">28 nov.</span>
-- [robot_stream : vidéo WebRTC et téléop Nav2 en Flutter, mesures à l'appui](2026/11/2026-11-27.md#robotstream-video-webrtc-et-teleop-nav2-en-flutter-mesures-a-lappui) <span class="carte-meta">27 nov.</span>
-- [Liaison instable : pourquoi les nuages de points résistent au streaming](2026/11/2026-11-27.md#liaison-instable-pourquoi-les-nuages-de-points-resistent-au-streaming) <span class="carte-meta">27 nov.</span>
-- [Ramp Autonomy : un AMR chargé sur une rampe avec Nav2 MPPI](2026/11/2026-11-27.md#ramp-autonomy-un-amr-charge-sur-une-rampe-avec-nav2-mppi) <span class="carte-meta">27 nov.</span>
 
-[Les 98 actus « robotique » →](themes/robotique.md){ .lien-suite }
+[Les 101 actus « robotique » →](themes/robotique.md){ .lien-suite }
 
 ## embarqué { #embarque }
 
+- [Le retour du « bug du flash au xénon » : une carte Radxa plante à chaque photo](2026/11/2026-11-29.md#le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo) <span class="carte-meta">29 nov.</span>
 - [Caméras IA STM32N6 en Wi-Fi HaLow](2026/11/2026-11-27.md#cameras-ia-stm32n6-en-wi-fi-halow) <span class="carte-meta">27 nov.</span>
 - [μMPC : une MPC non linéaire en 23 µs grâce à Koopman](2026/11/2026-11-26.md#mpc-une-mpc-non-lineaire-en-23-s-grace-a-koopman) <span class="carte-meta">26 nov.</span>
 - [Pinscope : logs, crashs et OTA avec retour arrière pour ESP32, Zephyr et Pico 2 W](2026/11/2026-11-26.md#pinscope-logs-crashs-et-ota-avec-retour-arriere-pour-esp32-zephyr-et-pico-2-w) <span class="carte-meta">26 nov.</span>
 - [Une profondeur monoculaire à 27 i/s sur Raspberry Pi 5 + Hailo-8L](2026/11/2026-11-25.md#une-profondeur-monoculaire-a-27-is-sur-raspberry-pi-5-hailo-8l) <span class="carte-meta">25 nov.</span>
 - [Piccola CNC : une fraiseuse open hardware à deux RP2350](2026/11/2026-11-25.md#piccola-cnc-une-fraiseuse-open-hardware-a-deux-rp2350) <span class="carte-meta">25 nov.</span>
-- [Un LLM embarqué qui réfléchit pendant que le robot roule](2026/11/2026-11-23.md#un-llm-embarque-qui-reflechit-pendant-que-le-robot-roule) <span class="carte-meta">23 nov.</span>
 
-[Les 37 actus « embarqué » →](themes/embarque.md){ .lien-suite }
+[Les 38 actus « embarqué » →](themes/embarque.md){ .lien-suite }
 
 ## IA { #ia }
 
+- [SoftBank finalise le rachat du RAI Institute de Marc Raibert](2026/11/2026-11-29.md#softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert) <span class="carte-meta">29 nov.</span>
 - [Anthropic réécrit son API Messages de Python en Rust : le dur, c'était la vérification](2026/11/2026-11-28.md#anthropic-reecrit-son-api-messages-de-python-en-rust-le-dur-cetait-la-verification) <span class="carte-meta">28 nov.</span>
 - [Gemini Robotics 2.5 : 96 % de réussite en usine, et un banc de « jailbreak » physique](2026/11/2026-11-26.md#gemini-robotics-25-96-de-reussite-en-usine-et-un-banc-de-jailbreak-physique) <span class="carte-meta">26 nov.</span>
 - [Un miroir suffit à faire échouer les politiques de manipulation](2026/11/2026-11-25.md#un-miroir-suffit-a-faire-echouer-les-politiques-de-manipulation) <span class="carte-meta">25 nov.</span>
 - [🔌 Embarqué & tech](2026/11/2026-11-21.md#embarque-tech) <span class="carte-meta">21 nov.</span>
 - [Un modèle de raisonnement entraîné en simulation pilote de vrais bras](2026/11/2026-11-16.md#un-modele-de-raisonnement-entraine-en-simulation-pilote-de-vrais-bras) <span class="carte-meta">16 nov.</span>
-- [Le NPU d'une carte embarquée détourné pour le GNSS](2026/11/2026-11-16.md#le-npu-dune-carte-embarquee-detourne-pour-le-gnss) <span class="carte-meta">16 nov.</span>
 
-[Les 40 actus « IA » →](themes/ia.md){ .lien-suite }
+[Les 41 actus « IA » →](themes/ia.md){ .lien-suite }
 
 ## spatial { #spatial }
 
@@ -56,25 +56,25 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## logiciel { #logiciel }
 
+- [Sécurité des robots : contrôler le logiciel plutôt que le pays d'origine](2026/11/2026-11-29.md#securite-des-robots-controler-le-logiciel-plutot-que-le-pays-dorigine) <span class="carte-meta">29 nov.</span>
 - [Waymo rappelle ~4 500 robotaxis après 11 entrées sur des voies d'autoroute fermées](2026/11/2026-11-28.md#waymo-rappelle-4-500-robotaxis-apres-11-entrees-sur-des-voies-dautoroute-fermees) <span class="carte-meta">28 nov.</span>
 - [usb-rea : générer un driver Linux pour un gadget USB qui n'a qu'un logiciel Windows](2026/11/2026-11-28.md#usb-rea-generer-un-driver-linux-pour-un-gadget-usb-qui-na-quun-logiciel-windows) <span class="carte-meta">28 nov.</span>
 - [Anthropic réécrit son API Messages de Python en Rust : le dur, c'était la vérification](2026/11/2026-11-28.md#anthropic-reecrit-son-api-messages-de-python-en-rust-le-dur-cetait-la-verification) <span class="carte-meta">28 nov.</span>
 - [Pixi 0.85 : plateformes repensées, pixi-build-ros progresse](2026/11/2026-11-27.md#pixi-085-plateformes-repensees-pixi-build-ros-progresse) <span class="carte-meta">27 nov.</span>
 - [PlotJuggler 4.2 : dans le navigateur, scriptable, pilotable par un agent](2026/11/2026-11-26.md#plotjuggler-42-dans-le-navigateur-scriptable-pilotable-par-un-agent) <span class="carte-meta">26 nov.</span>
-- [Pinscope : logs, crashs et OTA avec retour arrière pour ESP32, Zephyr et Pico 2 W](2026/11/2026-11-26.md#pinscope-logs-crashs-et-ota-avec-retour-arriere-pour-esp32-zephyr-et-pico-2-w) <span class="carte-meta">26 nov.</span>
 
-[Les 29 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
+[Les 30 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
 
 ## matériel { #materiel }
 
+- [Le retour du « bug du flash au xénon » : une carte Radxa plante à chaque photo](2026/11/2026-11-29.md#le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo) <span class="carte-meta">29 nov.</span>
+- [Des modèles GGUF piégés sur Hugging Face : plus de 2 400 téléchargements](2026/11/2026-11-29.md#des-modeles-gguf-pieges-sur-hugging-face-plus-de-2-400-telechargements) <span class="carte-meta">29 nov.</span>
 - [robot_stream : vidéo WebRTC et téléop Nav2 en Flutter, mesures à l'appui](2026/11/2026-11-27.md#robotstream-video-webrtc-et-teleop-nav2-en-flutter-mesures-a-lappui) <span class="carte-meta">27 nov.</span>
 - [Pixi 0.85 : plateformes repensées, pixi-build-ros progresse](2026/11/2026-11-27.md#pixi-085-plateformes-repensees-pixi-build-ros-progresse) <span class="carte-meta">27 nov.</span>
 - [Caméras IA STM32N6 en Wi-Fi HaLow](2026/11/2026-11-27.md#cameras-ia-stm32n6-en-wi-fi-halow) <span class="carte-meta">27 nov.</span>
 - [μMPC : une MPC non linéaire en 23 µs grâce à Koopman](2026/11/2026-11-26.md#mpc-une-mpc-non-lineaire-en-23-s-grace-a-koopman) <span class="carte-meta">26 nov.</span>
-- [xFORM : compresser exactement les facteurs d'une odométrie LiDAR](2026/11/2026-11-26.md#xform-compresser-exactement-les-facteurs-dune-odometrie-lidar) <span class="carte-meta">26 nov.</span>
-- [Caméras de profondeur et imitation : les trous coûtent plus que le bruit](2026/11/2026-11-26.md#cameras-de-profondeur-et-imitation-les-trous-coutent-plus-que-le-bruit) <span class="carte-meta">26 nov.</span>
 
-[Les 50 actus « matériel » →](themes/materiel.md){ .lien-suite }
+[Les 52 actus « matériel » →](themes/materiel.md){ .lien-suite }
 
 ## open source { #open-source }
 
@@ -89,14 +89,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## sécurité { #securite }
 
+- [Des modèles GGUF piégés sur Hugging Face : plus de 2 400 téléchargements](2026/11/2026-11-29.md#des-modeles-gguf-pieges-sur-hugging-face-plus-de-2-400-telechargements) <span class="carte-meta">29 nov.</span>
 - [Ramp Autonomy : un AMR chargé sur une rampe avec Nav2 MPPI](2026/11/2026-11-27.md#ramp-autonomy-un-amr-charge-sur-une-rampe-avec-nav2-mppi) <span class="carte-meta">27 nov.</span>
 - [Une panne d'Outlook, 15 personnes intoxiquées au chlore](2026/11/2026-11-16.md#une-panne-doutlook-15-personnes-intoxiquees-au-chlore) <span class="carte-meta">16 nov.</span>
 - [Applications « vibe-codées » : des données sensibles accessibles sans connexion](2026/11/2026-11-15.md#applications-vibe-codees-des-donnees-sensibles-accessibles-sans-connexion) <span class="carte-meta">15 nov.</span>
 - [Retour d'expérience : la fausse alerte incendie qui a failli noyer un datacenter](2026/11/2026-11-12.md#retour-dexperience-la-fausse-alerte-incendie-qui-a-failli-noyer-un-datacenter) <span class="carte-meta">12 nov.</span>
 - [Thinking Machines sort Inkling 2 Small](2026/11/2026-11-06.md#thinking-machines-sort-inkling-2-small) <span class="carte-meta">6 nov.</span>
-- [Mbed TLS pourrait perdre ses mainteneurs](2026/11/2026-11-05.md#mbed-tls-pourrait-perdre-ses-mainteneurs) <span class="carte-meta">5 nov.</span>
 
-[Les 13 actus « sécurité » →](themes/securite.md){ .lien-suite }
+[Les 14 actus « sécurité » →](themes/securite.md){ .lien-suite }
 
 ## recherche { #recherche }
 
@@ -111,14 +111,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## concept { #concept }
 
+- [💡 Concept du jour : la puce nue (WLCSP)](2026/11/2026-11-29.md#concept-du-jour-la-puce-nue-wlcsp) <span class="carte-meta">29 nov.</span>
 - [💡 Concept du jour : le « shadowing » (trafic miroir)](2026/11/2026-11-28.md#concept-du-jour-le-shadowing-trafic-miroir) <span class="carte-meta">28 nov.</span>
 - [💡 Concept du jour : le tampon de gigue (jitter buffer)](2026/11/2026-11-27.md#concept-du-jour-le-tampon-de-gigue-jitter-buffer) <span class="carte-meta">27 nov.</span>
 - [💡 Concept du jour : l'opérateur de Koopman](2026/11/2026-11-26.md#concept-du-jour-loperateur-de-koopman) <span class="carte-meta">26 nov.</span>
 - [💡 Concept du jour : la distillation de connaissances](2026/11/2026-11-25.md#concept-du-jour-la-distillation-de-connaissances) <span class="carte-meta">25 nov.</span>
 - [💡 Concept du jour : l'alignement d'Umeyama (et ATE vs RPE)](2026/11/2026-11-24.md#concept-du-jour-lalignement-dumeyama-et-ate-vs-rpe) <span class="carte-meta">24 nov.</span>
-- [💡 Concept du jour : le LET (Logical Execution Time)](2026/11/2026-11-23.md#concept-du-jour-le-let-logical-execution-time) <span class="carte-meta">23 nov.</span>
 
-[Les 32 actus « concept » →](themes/concept.md){ .lien-suite }
+[Les 33 actus « concept » →](themes/concept.md){ .lien-suite }
 
 ## tech { #tech }
 
