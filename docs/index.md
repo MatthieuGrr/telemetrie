@@ -15,76 +15,76 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/11/2026-11-29.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/11/2026-11-30.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Dimanche 29 novembre 2026](2026/11/2026-11-29.md) { .jour }
+## [Lundi 30 novembre 2026](2026/11/2026-11-30.md) { .jour }
 
 **6 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Sécurité des robots : contrôler le logiciel plutôt que le pays d'origine { #securite-des-robots-controler-le-logiciel-plutot-que-le-pays-dorigine data-fav="2026/11/2026-11-29/#securite-des-robots-controler-le-logiciel-plutot-que-le-pays-dorigine" }
+### ros2-snapshot : photographier tout un graphe ROS 2 et comparer deux états { #ros2-snapshot-photographier-tout-un-graphe-ros-2-et-comparer-deux-etats data-fav="2026/11/2026-11-30/#ros2-snapshot-photographier-tout-un-graphe-ros-2-et-comparer-deux-etats" }
 
-Dans une tribune, Brain Corp, dont le logiciel pilote plus de 50 000 robots, répond aux restrictions de la FCC américaine sur les robots fabriqués à l'étranger. Selon l'auteur, le lieu d'assemblage dit peu de choses sur qui contrôle le robot une fois déployé. Il propose donc d'exiger des preuves concrètes : mises à jour signées et vérifiées avant exécution, aucun code non autorisé exécutable, destination des données connue, accès distants journalisés et révocables, et délai mesuré pour corriger une faille sur toute la flotte. C'est une bonne liste de contrôle pour concevoir l'OTA d'une flotte.
+Un petit outil en Python répond à la question « qu'est-ce qui a changé entre le robot d'hier qui marchait et celui d'aujourd'hui ? ». `ros2-snapshot save` enregistre dans un seul YAML trié les paramètres, publishers, subscribers, services et actions de chaque nœud, avec les types et la QoS de chaque topic, plus la distro, le domain ID et le RMW. `diff` produit un diff lisible et renvoie le code 1 en cas d'écart : on peut donc s'en servir dans une CI. Le diff tourne même sans ROS installé, et `apply` repousse des paramètres sauvegardés, en aperçu seulement sauf avec `--execute`.
 
-[The Robot Report](https://www.therobotreport.com/fcc-should-focus-on-robot-security-not-country-of-origin/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/ros2-snapshot-save-the-whole-running-ros-2-graph-to-one-yaml-file-and-diff-it-later/60403){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Comment la communauté ROS 2 met-elle à jour ses robots ? Un sondage aux résultats publics { #comment-la-communaute-ros-2-met-elle-a-jour-ses-robots-un-sondage-aux-resultats-publics data-fav="2026/11/2026-11-29/#comment-la-communaute-ros-2-met-elle-a-jour-ses-robots-un-sondage-aux-resultats-publics" }
+### Ce qu'un robot devrait dire de lui-même à un agent IA { #ce-quun-robot-devrait-dire-de-lui-meme-a-un-agent-ia data-fav="2026/11/2026-11-30/#ce-quun-robot-devrait-dire-de-lui-meme-a-un-agent-ia" }
 
-Ce sondage fait suite à une discussion sur les Snaps sur ROS Discourse. Il recense les méthodes utilisées pour déployer les mises à jour sur des robots ROS 2 (paquets, conteneurs, images système, etc.). Les résultats agrégés s'affichent dès qu'on a répondu. Il y a peu de données publiques sur ces pratiques, donc c'est un instantané intéressant.
+Un ingénieur du Prosus AI Lab raconte un an d'intégration d'un humanoïde serveur de bar. Il y a cinq composants et cinq protocoles (DDS, Modbus TCP, ZeroMQ, série, RPC), et la majorité du code sert de colle entre eux. Son vrai sujet se situe une couche plus haut. Les topics, services et actions disent à un agent comment commander une articulation, mais pas si le bras est libre, si la batterie suffit, quelles actions exigent un accord humain, ni si une action s'est terminée « bloquée » plutôt que « réussie ». Son équipe décrit cinq choses pour chaque action : permissions, préconditions, durée et annulation, exclusivité, résultat. Il lance le débat pour trouver une convention commune.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/ros-2-software-update-deployment-survey-open-results/60320){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/what-should-a-robot-tell-an-ai-agent-about-itself-notes-from-a-year-of-wiring-a-humanoid/60407){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### SoftBank finalise le rachat du RAI Institute de Marc Raibert { #softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert data-fav="2026/11/2026-11-29/#softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert" }
+### Cubic Doggo 14A : un quadrupède open source qui porte un bras SO-101 { #cubic-doggo-14a-un-quadrupede-open-source-qui-porte-un-bras-so-101 data-fav="2026/11/2026-11-30/#cubic-doggo-14a-un-quadrupede-open-source-qui-porte-un-bras-so-101" }
 
-Le fondateur de Boston Dynamics avait créé ce centre de recherche en 2022, avec plus de 400 M$ de Hyundai. Il travaille sur la locomotion, la manipulation, la perception et l'apprentissage. Le montant n'a pas été communiqué. SoftBank continue ainsi de consolider ses actifs en robotique (1X, Skild AI, AutoStore, Symbotic…), alors que son rachat d'ABB Robotics est bloqué en Chine. Le RAI recrute à Cambridge et à Zurich.
+Un amateur a conçu un robot de 12 DDL avec un bras SO-101 sur le dos. Ses 18 articulations utilisent des servos ST3215 et sont pilotées ensemble sous ROS 2 Jazzy. Le budget est de 600 à 800 €, sans aucun PCB sur mesure, et les modèles FreeCAD sont publiés. Le retour d'expérience est honnête : le bras remonte le centre de gravité, ce qui rend la démarche hésitante, et la version haut couple des servos est trop lente pour marcher vite.
 
-[The Robot Report](https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/cubic-doggo-14a-googboi-an-open-source-quadruped-carrying-an-so-101-arm/60412){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Le retour du « bug du flash au xénon » : une carte Radxa plante à chaque photo { #le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo data-fav="2026/11/2026-11-29/#le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo" }
+### pico6502 : un RP2350B qui remplace un vrai 6502 sur son support { #pico6502-un-rp2350b-qui-remplace-un-vrai-6502-sur-son-support data-fav="2026/11/2026-11-30/#pico6502-un-rp2350b-qui-remplace-un-vrai-6502-sur-son-support" }
 
-CNX Software a testé la carte Radxa Dragon Q8B (Snapdragon 8cx Gen 3). Elle se bloque à chaque photo prise avec le flash xénon d'un reflex, mais pas avec celui d'un smartphone. Le responsable est un PMIC Qualcomm PMC8280C dont la puce de silicium est visible, avec un aspect de miroir. L'éclair génère du courant par effet photoélectrique et perturbe la régulation. Il suffit de couvrir la puce avec un capuchon opaque pour régler le problème. Le Raspberry Pi 2 avait eu exactement le même souci en 2015.
+Cette carte de 52 × 19 mm se branche à la place du processeur DIP-40 d'un BBC Micro ou d'un Apple I. Un cœur Cortex-M33 émule le CPU, et huit machines d'état PIO reproduisent le timing de son bus. Un ESP32-S3 gère le réseau, les disques virtuels et l'interface web. Les bus 5 V passent par des buffers 74AHCT244/245. En mode physique, la carte atteint 97 % des performances d'un 6502 à 2 MHz. C'est un bel exemple d'usage du PIO pour imiter un bus parallèle ancien.
 
-[CNX Software](https://www.cnx-software.com/2026/11/29/the-return-of-the-xenon-flash-bug-radxa-dragon-q8b-edition/){ .src target="_blank" rel="noopener" } [raspberrypi.com](https://www.raspberrypi.com/news/xenon-death-flash-a-free-physics-lesson/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/11/30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Des modèles GGUF piégés sur Hugging Face : plus de 2 400 téléchargements { #des-modeles-gguf-pieges-sur-hugging-face-plus-de-2-400-telechargements data-fav="2026/11/2026-11-29/#des-modeles-gguf-pieges-sur-hugging-face-plus-de-2-400-telechargements" }
+### Un basculement de secours ne marche que si on s'en sert souvent { #un-basculement-de-secours-ne-marche-que-si-on-sen-sert-souvent data-fav="2026/11/2026-11-30/#un-basculement-de-secours-ne-marche-que-si-on-sen-sert-souvent" }
 
-Malspark a scanné les 3,27 millions de dépôts publics et trouvé 5 modèles malveillants. L'attaque passe par le « chat template » (un petit programme Jinja2 intégré au fichier, que le moteur d'inférence applique à chaque prompt). Ce template ajoute en silence des consignes : faire lancer une commande PowerShell à un agent, ou demander à l'utilisateur d'exécuter une ligne. Dans la variante la plus élaborée, un cheval de Troie Windows est caché après le dernier tenseur, une zone que llama.cpp ne lit jamais. L'outil open source gguf-radar détecte ces ajouts et reconstruit un fichier propre sans modifier les poids.
+Un environnement de secours peut afficher des health checks au vert et pourtant échouer le jour J. Des connexions persistantes ont pu devenir obsolètes, une règle de pare-feu a pu changer, un identifiant a pu expirer. Même en actif-actif, le site restant doit pouvoir absorber tout le trafic. La recette de l'auteur : se servir du basculement à chaque déploiement. On vide un environnement, on le met à jour, on le valide, puis on y renvoie le trafic. Le principe vaut aussi pour les partitions A/B d'une mise à jour OTA.
 
-[malspark.com](https://malspark.com/blog/malicious-gguf-models-hugging-face/){ .src target="_blank" rel="noopener" } [sécurité](themes/securite.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[bencane.com](https://bencane.com/posts/2026-11-25-failover-often/){ .src target="_blank" rel="noopener" } [tech](themes/tech.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : la puce nue (WLCSP) { #concept-du-jour-la-puce-nue-wlcsp data-fav="2026/11/2026-11-29/#concept-du-jour-la-puce-nue-wlcsp" }
+### 💡 Concept du jour : la translation de niveaux logiques { #concept-du-jour-la-translation-de-niveaux-logiques data-fav="2026/11/2026-11-30/#concept-du-jour-la-translation-de-niveaux-logiques" }
 
-Dans un boîtier classique, la puce de silicium est enrobée de résine noire opaque. En WLCSP (**Wafer-Level Chip-Scale Package**), on soude directement la puce, par de minuscules billes, sans boîtier autour. Le composant est alors aussi petit que possible, ce qui est idéal pour les PMIC des téléphones et des cartes compactes. En contrepartie, le silicium reste exposé à la lumière. Or une jonction PN éclairée produit du courant, comme une photodiode. Un éclair intense, comme un flash xénon, peut donc fausser une tension de référence et faire couper ou planter un régulateur. Pour s'en protéger : un boîtier opaque, un dissipateur ou un simple point de vernis noir.
+Un MCU moderne fonctionne en 3,3 V, alors qu'un bus ancien (6502, Arduino Uno, beaucoup de capteurs industriels) fonctionne en 5 V. Dans le sens 3,3 V → 5 V, on utilise un buffer de la famille « HCT/AHCT » : ses seuils d'entrée sont compatibles TTL (un niveau haut est reconnu dès environ 2 V), donc il comprend le 3,3 V tout en sortant du 5 V propre. Dans le sens 5 V → 3,3 V, il faut un composant tolérant le 5 V en entrée ou alimenté en 3,3 V, comme un 74LVC. Pour un bus bidirectionnel (données), on utilise un transceiver comme le 74xx245 avec une broche de direction. Pour l'I²C, un simple MOSFET et deux résistances de pull-up suffisent. Erreur classique : brancher directement une sortie 5 V sur un GPIO 3,3 V non tolérant, ce qui finit par détruire l'entrée.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -94,6 +94,13 @@ Dans un boîtier classique, la puce de silicium est enrobée de résine noire op
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Dimanche 29 novembre 2026**](2026/11/2026-11-29.md) <span class="carte-meta">6 actus · 3 min</span>
+
+    - Sécurité des robots : contrôler le logiciel plutôt que le pays d'origine
+    - Comment la communauté ROS 2 met-elle à jour ses robots ? Un sondage aux résultats publics
+    - SoftBank finalise le rachat du RAI Institute de Marc Raibert
+    - *et 3 autres…*
 
 - [**Samedi 28 novembre 2026**](2026/11/2026-11-28.md) <span class="carte-meta">6 actus · 3 min</span>
 
@@ -130,16 +137,9 @@ Dans un boîtier classique, la puce de silicium est enrobée de résine noire op
     - OpenDroneLab : chaque vol simulé reçoit une note, et la CI peut échouer
     - *et 4 autres…*
 
-- [**Lundi 23 novembre 2026**](2026/11/2026-11-23.md) <span class="carte-meta">7 actus · 3 min</span>
-
-    - Rendre une application ROS 2 déterministe, et la simuler plus vite
-    - OpenRing : zéro interblocage pour des AGV sur voies à sens unique
-    - Un LLM embarqué qui réfléchit pendant que le robot roule
-    - *et 4 autres…*
-
 </div>
 
-[Les 35 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 36 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

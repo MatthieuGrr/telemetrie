@@ -8,12 +8,13 @@ search:
 
 # IA
 
-41 actus sur ce thème · [tous les thèmes](../tags.md)
+42 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [Ce qu'un robot devrait dire de lui-même à un agent IA](../2026/11/2026-11-30.md#ce-quun-robot-devrait-dire-de-lui-meme-a-un-agent-ia) <span class="carte-meta">30 nov.</span>
 - [SoftBank finalise le rachat du RAI Institute de Marc Raibert](../2026/11/2026-11-29.md#softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert) <span class="carte-meta">29 nov.</span>
 - [Anthropic réécrit son API Messages de Python en Rust : le dur, c'était la vérification](../2026/11/2026-11-28.md#anthropic-reecrit-son-api-messages-de-python-en-rust-le-dur-cetait-la-verification) <span class="carte-meta">28 nov.</span>
 - [Gemini Robotics 2.5 : 96 % de réussite en usine, et un banc de « jailbreak » physique](../2026/11/2026-11-26.md#gemini-robotics-25-96-de-reussite-en-usine-et-un-banc-de-jailbreak-physique) <span class="carte-meta">26 nov.</span>

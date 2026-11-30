@@ -8,12 +8,13 @@ search:
 
 # embarqué
 
-38 actus sur ce thème · [tous les thèmes](../tags.md)
+39 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [pico6502 : un RP2350B qui remplace un vrai 6502 sur son support](../2026/11/2026-11-30.md#pico6502-un-rp2350b-qui-remplace-un-vrai-6502-sur-son-support) <span class="carte-meta">30 nov.</span>
 - [Le retour du « bug du flash au xénon » : une carte Radxa plante à chaque photo](../2026/11/2026-11-29.md#le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo) <span class="carte-meta">29 nov.</span>
 - [Caméras IA STM32N6 en Wi-Fi HaLow](../2026/11/2026-11-27.md#cameras-ia-stm32n6-en-wi-fi-halow) <span class="carte-meta">27 nov.</span>
 - [μMPC : une MPC non linéaire en 23 µs grâce à Koopman](../2026/11/2026-11-26.md#mpc-une-mpc-non-lineaire-en-23-s-grace-a-koopman) <span class="carte-meta">26 nov.</span>

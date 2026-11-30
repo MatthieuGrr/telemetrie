@@ -8,12 +8,15 @@ search:
 
 # robotique
 
-101 actus sur ce thème · [tous les thèmes](../tags.md)
+104 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [ros2-snapshot : photographier tout un graphe ROS 2 et comparer deux états](../2026/11/2026-11-30.md#ros2-snapshot-photographier-tout-un-graphe-ros-2-et-comparer-deux-etats) <span class="carte-meta">30 nov.</span>
+- [Ce qu'un robot devrait dire de lui-même à un agent IA](../2026/11/2026-11-30.md#ce-quun-robot-devrait-dire-de-lui-meme-a-un-agent-ia) <span class="carte-meta">30 nov.</span>
+- [Cubic Doggo 14A : un quadrupède open source qui porte un bras SO-101](../2026/11/2026-11-30.md#cubic-doggo-14a-un-quadrupede-open-source-qui-porte-un-bras-so-101) <span class="carte-meta">30 nov.</span>
 - [Sécurité des robots : contrôler le logiciel plutôt que le pays d'origine](../2026/11/2026-11-29.md#securite-des-robots-controler-le-logiciel-plutot-que-le-pays-dorigine) <span class="carte-meta">29 nov.</span>
 - [Comment la communauté ROS 2 met-elle à jour ses robots ? Un sondage aux résultats publics](../2026/11/2026-11-29.md#comment-la-communaute-ros-2-met-elle-a-jour-ses-robots-un-sondage-aux-resultats-publics) <span class="carte-meta">29 nov.</span>
 - [SoftBank finalise le rachat du RAI Institute de Marc Raibert](../2026/11/2026-11-29.md#softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert) <span class="carte-meta">29 nov.</span>

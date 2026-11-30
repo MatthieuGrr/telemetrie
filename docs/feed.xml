@@ -6,7 +6,40 @@
 <link rel="self" href="https://telemetrie.georger.ovh/feed.xml"/>
 <id>https://telemetrie.georger.ovh/</id>
 <author><name>Télémétrie</name></author>
-<updated>2026-11-29T06:00:00Z</updated>
+<updated>2026-11-30T06:00:00Z</updated>
+<entry>
+<title>Veille du lundi 30 novembre 2026</title>
+<link href="https://telemetrie.georger.ovh/2026/11/2026-11-30/"/>
+<id>https://telemetrie.georger.ovh/2026/11/2026-11-30/</id>
+<published>2026-11-30T06:00:00Z</published>
+<updated>2026-11-30T06:00:00Z</updated>
+<category term="robotique"/>
+<category term="embarqué"/>
+<category term="IA"/>
+<category term="logiciel"/>
+<category term="matériel"/>
+<category term="open source"/>
+<category term="concept"/>
+<category term="tech"/>
+<summary>ros2-snapshot : photographier tout un graphe ROS 2 et comparer deux états · Ce qu&#x27;un robot devrait dire de lui-même à un agent IA · Cubic Doggo 14A : un quadrupède open source qui porte un bras SO-101 · pico6502 : un RP2350B qui remplace un vrai 6502 sur son support · Un basculement de secours ne marche que si on s&#x27;en sert souvent · 💡 Concept du jour : la translation de niveaux logiques</summary>
+<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-30/#ros2-snapshot-photographier-tout-un-graphe-ros-2-et-comparer-deux-etats&quot;&gt;ros2-snapshot : photographier tout un graphe ROS 2 et comparer deux états&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Un petit outil en Python répond à la question « qu&#x27;est-ce qui a changé entre le robot d&#x27;hier qui marchait et celui d&#x27;aujourd&#x27;hui ? ». &lt;code&gt;ros2-snapshot save&lt;/code&gt; enregistre dans un seul YAML trié les paramètres, publishers, subscribers, services et actions de chaque nœud, avec les types et la QoS de chaque topic, plus la distro, le domain ID et le RMW. &lt;code&gt;diff&lt;/code&gt; produit un diff lisible et renvoie le code 1 en cas d&#x27;écart : on peut donc s&#x27;en servir dans une CI. Le diff tourne même sans ROS installé, et &lt;code&gt;apply&lt;/code&gt; repousse des paramètres sauvegardés, en aperçu seulement sauf avec &lt;code&gt;--execute&lt;/code&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/ros2-snapshot-save-the-whole-running-ros-2-graph-to-one-yaml-file-and-diff-it-later/60403&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-30/#ce-quun-robot-devrait-dire-de-lui-meme-a-un-agent-ia&quot;&gt;Ce qu&#x27;un robot devrait dire de lui-même à un agent IA&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Un ingénieur du Prosus AI Lab raconte un an d&#x27;intégration d&#x27;un humanoïde serveur de bar. Il y a cinq composants et cinq protocoles (DDS, Modbus TCP, ZeroMQ, série, RPC), et la majorité du code sert de colle entre eux. Son vrai sujet se situe une couche plus haut. Les topics, services et actions disent à un agent comment commander une articulation, mais pas si le bras est libre, si la batterie suffit, quelles actions exigent un accord humain, ni si une action s&#x27;est terminée « bloquée » plutôt que « réussie ». Son équipe décrit cinq choses pour chaque action : permissions, préconditions, durée et annulation, exclusivité, résultat. Il lance le débat pour trouver une convention commune.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/what-should-a-robot-tell-an-ai-agent-about-itself-notes-from-a-year-of-wiring-a-humanoid/60407&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-30/#cubic-doggo-14a-un-quadrupede-open-source-qui-porte-un-bras-so-101&quot;&gt;Cubic Doggo 14A : un quadrupède open source qui porte un bras SO-101&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Un amateur a conçu un robot de 12 DDL avec un bras SO-101 sur le dos. Ses 18 articulations utilisent des servos ST3215 et sont pilotées ensemble sous ROS 2 Jazzy. Le budget est de 600 à 800 €, sans aucun PCB sur mesure, et les modèles FreeCAD sont publiés. Le retour d&#x27;expérience est honnête : le bras remonte le centre de gravité, ce qui rend la démarche hésitante, et la version haut couple des servos est trop lente pour marcher vite.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/cubic-doggo-14a-googboi-an-open-source-quadruped-carrying-an-so-101-arm/60412&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-30/#pico6502-un-rp2350b-qui-remplace-un-vrai-6502-sur-son-support&quot;&gt;pico6502 : un RP2350B qui remplace un vrai 6502 sur son support&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Cette carte de 52 × 19 mm se branche à la place du processeur DIP-40 d&#x27;un BBC Micro ou d&#x27;un Apple I. Un cœur Cortex-M33 émule le CPU, et huit machines d&#x27;état PIO reproduisent le timing de son bus. Un ESP32-S3 gère le réseau, les disques virtuels et l&#x27;interface web. Les bus 5 V passent par des buffers 74AHCT244/245. En mode physique, la carte atteint 97 % des performances d&#x27;un 6502 à 2 MHz. C&#x27;est un bel exemple d&#x27;usage du PIO pour imiter un bus parallèle ancien.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-30/#un-basculement-de-secours-ne-marche-que-si-on-sen-sert-souvent&quot;&gt;Un basculement de secours ne marche que si on s&#x27;en sert souvent&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Un environnement de secours peut afficher des health checks au vert et pourtant échouer le jour J. Des connexions persistantes ont pu devenir obsolètes, une règle de pare-feu a pu changer, un identifiant a pu expirer. Même en actif-actif, le site restant doit pouvoir absorber tout le trafic. La recette de l&#x27;auteur : se servir du basculement à chaque déploiement. On vide un environnement, on le met à jour, on le valide, puis on y renvoie le trafic. Le principe vaut aussi pour les partitions A/B d&#x27;une mise à jour OTA.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://bencane.com/posts/2026-11-25-failover-often/&quot;&gt;bencane.com&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-30/#concept-du-jour-la-translation-de-niveaux-logiques&quot;&gt;💡 Concept du jour : la translation de niveaux logiques&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Un MCU moderne fonctionne en 3,3 V, alors qu&#x27;un bus ancien (6502, Arduino Uno, beaucoup de capteurs industriels) fonctionne en 5 V. Dans le sens 3,3 V → 5 V, on utilise un buffer de la famille « HCT/AHCT » : ses seuils d&#x27;entrée sont compatibles TTL (un niveau haut est reconnu dès environ 2 V), donc il comprend le 3,3 V tout en sortant du 5 V propre. Dans le sens 5 V → 3,3 V, il faut un composant tolérant le 5 V en entrée ou alimenté en 3,3 V, comme un 74LVC. Pour un bus bidirectionnel (données), on utilise un transceiver comme le 74xx245 avec une broche de direction. Pour l&#x27;I²C, un simple MOSFET et deux résistances de pull-up suffisent. Erreur classique : brancher directement une sortie 5 V sur un GPIO 3,3 V non tolérant, ce qui finit par détruire l&#x27;entrée.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Veille du dimanche 29 novembre 2026</title>
 <link href="https://telemetrie.georger.ovh/2026/11/2026-11-29/"/>
@@ -580,39 +613,5 @@
 &lt;p&gt;&lt;small&gt;Sources : &lt;a href=&quot;https://www.cnx-software.com/2026/11/11/renesas-rz-t2n-cortex-a55-r52-industrial-mpu-supports-four-axis-motor-control-tsn-ethernet-ethercat/&quot;&gt;CNX Software&lt;/a&gt;, &lt;a href=&quot;https://discourse.openrobotics.org/t/osrf-adopts-an-updated-policy-on-use-of-genai-llm-tools-in-contributions/59685&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
 &lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-11/#concept-du-jour-le-tsn-time-sensitive-networking&quot;&gt;💡 Concept du jour : le TSN (Time-Sensitive Networking)&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;Ethernet classique fait du « au mieux » : une trame urgente peut attendre derrière un gros transfert. Le TSN est un ensemble de normes IEEE 802.1 qui ajoute à Ethernet une horloge commune (PTP, IEEE 1588), des créneaux de temps réservés pour le trafic critique (802.1Qbv) et la préemption de trames (une grosse trame est coupée pour laisser passer une petite). On obtient une latence bornée et garantie, ce qui permet de faire passer sur le même câble la commande d&#x27;axes et les données ordinaires, comme sur le RZ/T2N ci-dessus.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Veille du mardi 10 novembre 2026</title>
-<link href="https://telemetrie.georger.ovh/2026/11/2026-11-10/"/>
-<id>https://telemetrie.georger.ovh/2026/11/2026-11-10/</id>
-<published>2026-11-10T06:00:00Z</published>
-<updated>2026-11-10T06:00:00Z</updated>
-<category term="robotique"/>
-<category term="embarqué"/>
-<category term="recherche"/>
-<category term="matériel"/>
-<category term="open source"/>
-<category term="concept"/>
-<summary>StrataSLAM : un SLAM ROS 2 qui gère plusieurs étages · Snaps/Ubuntu Core pour une flotte de robots : retours de terrain · STM32G5 : le successeur du G4 pour la commande de moteurs · XIAO STM32C5 : deux CAN FD sur une carte format timbre · ArmedAgent : quand un agent de code pilote un bras · FLAVOR : explorer loin sans saturer la mémoire · 💡 Concept du jour : la fermeture de boucle</summary>
-<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-10/#strataslam-un-slam-ros-2-qui-gere-plusieurs-etages&quot;&gt;StrataSLAM : un SLAM ROS 2 qui gère plusieurs étages&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Le laboratoire Intelligent Robotics Lab (Univ. Rey Juan Carlos) publie un SLAM 3D open source qui garde une sous-carte par étage. Il détecte et classe les passages d&#x27;un étage à l&#x27;autre (escalier, rampe, ascenseur). Dans un ascenseur, la caméra ne voit que la cabine : le déplacement vertical est donc mesuré à l&#x27;IMU. Un « filtre d&#x27;étage » interdit toute fermeture de boucle entre deux étages, ce qui évite de fusionner des étages identiques. Il accepte une caméra RGB-D et/ou un LiDAR 3D, et en option un baromètre et l&#x27;odométrie des roues. Une commande &lt;code&gt;strataslam doctor&lt;/code&gt; vérifie les topics, les fréquences et les TF avant de cartographier. Il tourne sous ROS 2 Jazzy, licence Apache-2.0.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/strataslam-open-source-multi-floor-slam-for-ros-2-stairs-elevators-ramps-identical-floors/59649&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-10/#snapsubuntu-core-pour-une-flotte-de-robots-retours-de-terrain&quot;&gt;Snaps/Ubuntu Core pour une flotte de robots : retours de terrain&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Un fil ROS Discourse demande pourquoi les Snaps restent si rares en production malgré leurs atouts : mises à jour atomiques avec retour arrière automatique, deltas, outillage ROS 2. Un intervenant a déployé un « brand store » privé. Son CI publiait d&#x27;abord sur le canal edge, puis beta (machines internes), candidate (partenaires choisis) et enfin stable (flotte en production). Selon lui, le magasin privé est le principal coût, avec une licence par appareil. Un autre intervenant, de Transitive, a renoncé aux Snaps au profit de conteneurs maison créés avec &lt;code&gt;unshare&lt;/code&gt;, sans sudo, où tout le matériel est accessible par défaut.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/what-happened-to-robot-as-a-snap/59592&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-10/#stm32g5-le-successeur-du-g4-pour-la-commande-de-moteurs&quot;&gt;STM32G5 : le successeur du G4 pour la commande de moteurs&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;ST lance un Cortex-M33 à 280 MHz, soit environ deux fois les performances du STM32G4. Il intègre un timer haute résolution (HRTIM) de 111 ps avec jusqu&#x27;à 12 sorties PWM, des ADC 12 bits à 5 Msps, des interfaces de codeur, des accélérateurs CORDIC/FMAC et un petit réseau logique programmable de 16 éléments. Côté sécurité, il offre TrustZone, le démarrage sécurisé et la cryptographie post-quantique. Ses cibles : onduleurs, chargeurs de VE, robotique.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/10/280-mhz-stmicro-stm32g5-cortex-m33-mixed-signal-mcu-targets-digital-power-and-motor-control-applications/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-10/#xiao-stm32c5-deux-can-fd-sur-une-carte-format-timbre&quot;&gt;XIAO STM32C5 : deux CAN FD sur une carte format timbre&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Seeed sort une carte XIAO à STM32C5 avec deux contrôleurs CAN FD et une IMU 6 axes à chauffage programmable. Chauffer l&#x27;IMU à température constante limite la dérive thermique des gyroscopes. C&#x27;est un format pratique pour un nœud capteur sur un bus CAN de robot.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/09/seeed-studio-xiao-stm32c5-development-board-features-dual-can-fd-and-a-6-axis-imu-with-programmable-heating/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-10/#armedagent-quand-un-agent-de-code-pilote-un-bras&quot;&gt;ArmedAgent : quand un agent de code pilote un bras&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Les modèles de pointe peuvent désormais piloter un bras robotique en écrivant du code, sans démonstrations. Ce banc d&#x27;essai (36 tâches, simulation validée sur un vrai bras) mesure deux risques. Le premier est l&#x27;usage malveillant. Le second est l&#x27;injection de prompt indirecte : une consigne cachée dans une page web ou un e-mail lu par l&#x27;agent se traduit en mouvement physique. Les auteurs relèvent des risques importants sur les systèmes actuels.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.11438&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-10/#flavor-explorer-loin-sans-saturer-la-memoire&quot;&gt;FLAVOR : explorer loin sans saturer la mémoire&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Ce travail concerne l&#x27;exploration 3D par drone. Le système ne garde une carte dense que localement, autour du robot. Le reste est conservé sous une forme compacte : les frontières non explorées deviennent des « tâches en attente » rattachées à des points d&#x27;odométrie, reliés par un graphe topologique. Résultat : une empreinte mémoire réduite de 62 à 93 % sur le terrain (forêt, chantier) par rapport à un ikd-tree.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.11489&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-10/#concept-du-jour-la-fermeture-de-boucle&quot;&gt;💡 Concept du jour : la fermeture de boucle&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Un SLAM accumule de petites erreurs en avançant. Quand le robot reconnaît un lieu déjà vu, il « ferme la boucle » : il ajoute une contrainte entre la pose actuelle et l&#x27;ancienne, puis corrige toute la trajectoire d&#x27;un coup. C&#x27;est puissant mais risqué. Une fausse reconnaissance (deux couloirs identiques, deux étages semblables) tord toute la carte. D&#x27;où les garde-fous, comme le filtre d&#x27;étage de StrataSLAM.&lt;/p&gt;</content>
 </entry>
 </feed>

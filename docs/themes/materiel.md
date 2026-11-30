@@ -8,12 +8,13 @@ search:
 
 # matériel
 
-52 actus sur ce thème · [tous les thèmes](../tags.md)
+53 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [pico6502 : un RP2350B qui remplace un vrai 6502 sur son support](../2026/11/2026-11-30.md#pico6502-un-rp2350b-qui-remplace-un-vrai-6502-sur-son-support) <span class="carte-meta">30 nov.</span>
 - [Le retour du « bug du flash au xénon » : une carte Radxa plante à chaque photo](../2026/11/2026-11-29.md#le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo) <span class="carte-meta">29 nov.</span>
 - [Des modèles GGUF piégés sur Hugging Face : plus de 2 400 téléchargements](../2026/11/2026-11-29.md#des-modeles-gguf-pieges-sur-hugging-face-plus-de-2-400-telechargements) <span class="carte-meta">29 nov.</span>
 - [robot_stream : vidéo WebRTC et téléop Nav2 en Flutter, mesures à l'appui](../2026/11/2026-11-27.md#robotstream-video-webrtc-et-teleop-nav2-en-flutter-mesures-a-lappui) <span class="carte-meta">27 nov.</span>

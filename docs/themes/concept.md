@@ -8,12 +8,13 @@ search:
 
 # concept
 
-33 actus sur ce thème · [tous les thèmes](../tags.md)
+34 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Novembre 2026
 
+- [💡 Concept du jour : la translation de niveaux logiques](../2026/11/2026-11-30.md#concept-du-jour-la-translation-de-niveaux-logiques) <span class="carte-meta">30 nov.</span>
 - [💡 Concept du jour : la puce nue (WLCSP)](../2026/11/2026-11-29.md#concept-du-jour-la-puce-nue-wlcsp) <span class="carte-meta">29 nov.</span>
 - [💡 Concept du jour : le « shadowing » (trafic miroir)](../2026/11/2026-11-28.md#concept-du-jour-le-shadowing-trafic-miroir) <span class="carte-meta">28 nov.</span>
 - [💡 Concept du jour : le tampon de gigue (jitter buffer)](../2026/11/2026-11-27.md#concept-du-jour-le-tampon-de-gigue-jitter-buffer) <span class="carte-meta">27 nov.</span>

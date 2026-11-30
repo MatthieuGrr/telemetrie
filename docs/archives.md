@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-35 veilles et 210 actus, de la plus récente à la plus ancienne.
+36 veilles et 216 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Novembre 2026
 
 <div class="archives" markdown>
+
+[**Lundi 30 novembre 2026**](2026/11/2026-11-30.md) <span class="carte-meta">6 actus</span>  
+ros2-snapshot : photographier tout un graphe ROS 2 et comparer deux… · Ce qu'un robot devrait dire de lui-même à un agent IA · Cubic Doggo 14A : un quadrupède open source qui porte un bras SO-101 · pico6502 : un RP2350B qui remplace un vrai 6502 sur son support · Un basculement de secours ne marche que si on s'en sert souvent
 
 [**Dimanche 29 novembre 2026**](2026/11/2026-11-29.md) <span class="carte-meta">6 actus</span>  
 Sécurité des robots : contrôler le logiciel plutôt que le pays… · Comment la communauté ROS 2 met-elle à jour ses robots ? Un sondage… · SoftBank finalise le rachat du RAI Institute de Marc Raibert · Le retour du « bug du flash au xénon » : une carte Radxa plante à… · Des modèles GGUF piégés sur Hugging Face : plus de 2 400…
