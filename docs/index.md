@@ -15,76 +15,76 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/11/2026-11-30.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-01.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Lundi 30 novembre 2026](2026/11/2026-11-30.md) { .jour }
+## [Mardi 1er décembre 2026](2026/12/2026-12-01.md) { .jour }
 
 **6 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### ros2-snapshot : photographier tout un graphe ROS 2 et comparer deux états { #ros2-snapshot-photographier-tout-un-graphe-ros-2-et-comparer-deux-etats data-fav="2026/11/2026-11-30/#ros2-snapshot-photographier-tout-un-graphe-ros-2-et-comparer-deux-etats" }
+### Un modèle de robot sur trois ne correspond pas à la fiche technique de son fabricant { #un-modele-de-robot-sur-trois-ne-correspond-pas-a-la-fiche-technique-de-son-fabricant data-fav="2026/12/2026-12-01/#un-modele-de-robot-sur-trois-ne-correspond-pas-a-la-fiche-technique-de-son-fabricant" }
 
-Un petit outil en Python répond à la question « qu'est-ce qui a changé entre le robot d'hier qui marchait et celui d'aujourd'hui ? ». `ros2-snapshot save` enregistre dans un seul YAML trié les paramètres, publishers, subscribers, services et actions de chaque nœud, avec les types et la QoS de chaque topic, plus la distro, le domain ID et le RMW. `diff` produit un diff lisible et renvoie le code 1 en cas d'écart : on peut donc s'en servir dans une CI. Le diff tourne même sans ROS installé, et `apply` repousse des paramètres sauvegardés, en aperçu seulement sauf avec `--execute`.
+Un développeur a écrit un petit outil, lockwire, qui compare les masses et inerties d'un modèle URDF à la fiche technique dont il est censé venir. Il l'a passé sur les modèles publiés par 395 entreprises : 121 ne collent pas. Exemples : une base mobile modélisée à 84,2 kg pour 67 kg réels, un bras livré avec deux fichiers totalisant 2,74 kg et 4,93 kg, l'inertie physiquement impossible d'un drone. Plusieurs correctifs ont été fusionnés en amont. Un modèle 60 % trop lourd se charge et tourne sans erreur : c'est juste le contrôleur qui se retrouve réglé pour un autre robot. Autre constat : pour la plupart des robots, la masse réelle n'est publiée nulle part.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/ros2-snapshot-save-the-whole-running-ros-2-graph-to-one-yaml-file-and-diff-it-later/60403){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/robot-models-vs-their-makers-own-specs-121-of-nearly-400-companies-models-didnt-match-and-some-fixes-are-merged-upstream/60428){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/Shivansh2703/lockwire/blob/main/docs/reports/webots-masses.md){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Ce qu'un robot devrait dire de lui-même à un agent IA { #ce-quun-robot-devrait-dire-de-lui-meme-a-un-agent-ia data-fav="2026/11/2026-11-30/#ce-quun-robot-devrait-dire-de-lui-meme-a-un-agent-ia" }
+### ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2 Jazzy) { #ros-fairy-une-dashcam-pour-les-missions-terrain-ros-2-jazzy data-fav="2026/12/2026-12-01/#ros-fairy-une-dashcam-pour-les-missions-terrain-ros-2-jazzy" }
 
-Un ingénieur du Prosus AI Lab raconte un an d'intégration d'un humanoïde serveur de bar. Il y a cinq composants et cinq protocoles (DDS, Modbus TCP, ZeroMQ, série, RPC), et la majorité du code sert de colle entre eux. Son vrai sujet se situe une couche plus haut. Les topics, services et actions disent à un agent comment commander une articulation, mais pas si le bras est libre, si la batterie suffit, quelles actions exigent un accord humain, ni si une action s'est terminée « bloquée » plutôt que « réussie ». Son équipe décrit cinq choses pour chaque action : permissions, préconditions, durée et annulation, exclusivité, résultat. Il lance le débat pour trouver une convention commune.
+Un rosbag seul ne dit pas, six mois plus tard, quel robot, quelles calibrations, quels paramètres ni quelles images Docker étaient en jeu. Ce paquet détecte chaque enregistrement (y compris `ros2 bag record` lancé dans un conteneur) et capture en parallèle le graphe ROS avec tous les paramètres, l'URDF et `/tf_static`, les versions des paquets, les périphériques USB et les règles udev. À la clôture, il contrôle la santé de l'enregistrement (trous, débits faibles, sauts d'horloge, capteurs déclarés mais muets) et note la mission ok, dégradée ou mauvaise. Chaque mission devient un dossier RO-Crate autodécrit, avec les bags intacts.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/what-should-a-robot-tell-an-ai-agent-about-itself-notes-from-a-year-of-wiring-a-humanoid/60407){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/ros-f-a-i-r-y-a-dashcam-for-your-robots-field-missions-ros-2-jazzy/60430){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/mlisi1/ros_fairy){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Cubic Doggo 14A : un quadrupède open source qui porte un bras SO-101 { #cubic-doggo-14a-un-quadrupede-open-source-qui-porte-un-bras-so-101 data-fav="2026/11/2026-11-30/#cubic-doggo-14a-un-quadrupede-open-source-qui-porte-un-bras-so-101" }
+### La Chine soumet à licence l'export de robots à pattes, d'articulations et de mains { #la-chine-soumet-a-licence-lexport-de-robots-a-pattes-darticulations-et-de-mains data-fav="2026/12/2026-12-01/#la-chine-soumet-a-licence-lexport-de-robots-a-pattes-darticulations-et-de-mains" }
 
-Un amateur a conçu un robot de 12 DDL avec un bras SO-101 sur le dos. Ses 18 articulations utilisent des servos ST3215 et sont pilotées ensemble sous ROS 2 Jazzy. Le budget est de 600 à 800 €, sans aucun PCB sur mesure, et les modèles FreeCAD sont publiés. Le retour d'expérience est honnête : le bras remonte le centre de gravité, ce qui rend la démarche hésitante, et la version haut couple des servos est trop lente pour marcher vite.
+À partir du 29 décembre, exporter certains robots à pattes ou roues-pattes, des articulations intégrées et des mains dextres exigera une licence du ministère chinois du Commerce, au motif d'un usage dual (reconnaissance, déminage). Les seuils matériels portent sur la masse, la température de fonctionnement, la vitesse, les communications et la mobilité. Certains bipèdes sont exemptés pour le matériel, mais le volet logiciel et technologique est plus large : OS robotiques, simulation, collecte de données et entraînement, commande de mouvement, navigation, coordination multi-robots. La mesure arrive quatre mois après les restrictions de la FCC américaine sur les robots importés.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/cubic-doggo-14a-googboi-an-open-source-quadruped-carrying-an-so-101-arm/60412){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
+[The Robot Report](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### pico6502 : un RP2350B qui remplace un vrai 6502 sur son support { #pico6502-un-rp2350b-qui-remplace-un-vrai-6502-sur-son-support data-fav="2026/11/2026-11-30/#pico6502-un-rp2350b-qui-remplace-un-vrai-6502-sur-son-support" }
+### Pourquoi un humanoïde a besoin de capteurs d'effort, et comment les lire { #pourquoi-un-humanoide-a-besoin-de-capteurs-deffort-et-comment-les-lire data-fav="2026/12/2026-12-01/#pourquoi-un-humanoide-a-besoin-de-capteurs-deffort-et-comment-les-lire" }
 
-Cette carte de 52 × 19 mm se branche à la place du processeur DIP-40 d'un BBC Micro ou d'un Apple I. Un cœur Cortex-M33 émule le CPU, et huit machines d'état PIO reproduisent le timing de son bus. Un ESP32-S3 gère le réseau, les disques virtuels et l'interface web. Les bus 5 V passent par des buffers 74AHCT244/245. En mode physique, la carte atteint 97 % des performances d'un 6502 à 2 MHz. C'est un bel exemple d'usage du PIO pour imiter un bus parallèle ancien.
+Un article de Texas Instruments rappelle que les codeurs de position sont aveugles aux charges extérieures : dans un réducteur à fort rapport (planétaire, harmonique), le frottement et l'inertie rotor noient l'effort, et l'estimer par le courant moteur est trop lent pour la marche, où les efforts au sol varient en moins d'une milliseconde. D'où les jauges de contrainte en pont de Wheatstone, dont le signal va de quelques µV à quelques mV. Pour un capteur 6 axes, il faut un ADC à échantillonnage simultané : multiplexer les voies décale les axes dans le temps et fausse le vecteur d'effort en mouvement rapide.
 
-[CNX Software](https://www.cnx-software.com/2026/11/30/pico6502-board-replaces-mos-6502-dip-processor-with-rp2350b-mcu-adds-virtual-storage-and-networking-via-esp32-s3/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[The Robot Report](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Un basculement de secours ne marche que si on s'en sert souvent { #un-basculement-de-secours-ne-marche-que-si-on-sen-sert-souvent data-fav="2026/11/2026-11-30/#un-basculement-de-secours-ne-marche-que-si-on-sen-sert-souvent" }
+### Linux : un débit TCP qui s'effondre à cause d'une cgroup… sans aucune limite mémoire { #linux-un-debit-tcp-qui-seffondre-a-cause-dune-cgroup-sans-aucune-limite-memoire data-fav="2026/12/2026-12-01/#linux-un-debit-tcp-qui-seffondre-a-cause-dune-cgroup-sans-aucune-limite-memoire" }
 
-Un environnement de secours peut afficher des health checks au vert et pourtant échouer le jour J. Des connexions persistantes ont pu devenir obsolètes, une règle de pare-feu a pu changer, un identifiant a pu expirer. Même en actif-actif, le site restant doit pouvoir absorber tout le trafic. La recette de l'auteur : se servir du basculement à chaque déploiement. On vide un environnement, on le met à jour, on le valide, puis on y renvoie le trafic. Le principe vaut aussi pour les partitions A/B d'une mise à jour OTA.
+CDN77 raconte la traque d'un bug : par moments, nginx téléchargeait très lentement pendant des heures, alors que curl sur la même machine allait vite. Avec bpftrace dans `tcp_rcv_established`, l'équipe a vu la fenêtre de réception bloquée par une « pression mémoire » que les compteurs système ne montraient pas. La cause : systemd place chaque service dans une cgroup avec le contrôleur mémoire chargé. Si la récupération de pages libère moins d'environ 40 % de ce qu'elle parcourt sur une fenêtre fixe de 2 Mo, toutes les sockets de la cgroup sont bridées pendant une seconde, même avec des centaines de Go libres. Le problème a été signalé en amont.
 
-[bencane.com](https://bencane.com/posts/2026-11-25-failover-often/){ .src target="_blank" rel="noopener" } [tech](themes/tech.md){ .tag }
+[cdn77.com](https://www.cdn77.com/blog/debugging-nginx-linux-contribution){ .src target="_blank" rel="noopener" } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : la translation de niveaux logiques { #concept-du-jour-la-translation-de-niveaux-logiques data-fav="2026/11/2026-11-30/#concept-du-jour-la-translation-de-niveaux-logiques" }
+### 💡 Concept du jour : la mesure ratiométrique { #concept-du-jour-la-mesure-ratiometrique data-fav="2026/12/2026-12-01/#concept-du-jour-la-mesure-ratiometrique" }
 
-Un MCU moderne fonctionne en 3,3 V, alors qu'un bus ancien (6502, Arduino Uno, beaucoup de capteurs industriels) fonctionne en 5 V. Dans le sens 3,3 V → 5 V, on utilise un buffer de la famille « HCT/AHCT » : ses seuils d'entrée sont compatibles TTL (un niveau haut est reconnu dès environ 2 V), donc il comprend le 3,3 V tout en sortant du 5 V propre. Dans le sens 5 V → 3,3 V, il faut un composant tolérant le 5 V en entrée ou alimenté en 3,3 V, comme un 74LVC. Pour un bus bidirectionnel (données), on utilise un transceiver comme le 74xx245 avec une broche de direction. Pour l'I²C, un simple MOSFET et deux résistances de pull-up suffisent. Erreur classique : brancher directement une sortie 5 V sur un GPIO 3,3 V non tolérant, ce qui finit par détruire l'entrée.
+Un pont de Wheatstone donne une tension proportionnelle à sa tension d'alimentation : si celle-ci dérive de 1 %, la mesure dérive aussi de 1 %. L'astuce consiste à prendre cette même tension d'excitation comme référence de l'ADC. Le convertisseur mesure alors un rapport (signal / référence), et les variations d'alimentation s'annulent. On évite ainsi une référence de tension de précision coûteuse. Il reste à gérer la dérive thermique de la jauge, l'hystérésis mécanique et la résistance des fils. Le même principe sert pour un potentiomètre lu par l'ADC d'un microcontrôleur alimenté par le même 3,3 V.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -94,6 +94,13 @@ Un MCU moderne fonctionne en 3,3 V, alors qu'un bus ancien (6502, Arduino Uno, b
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Lundi 30 novembre 2026**](2026/11/2026-11-30.md) <span class="carte-meta">6 actus · 3 min</span>
+
+    - ros2-snapshot : photographier tout un graphe ROS 2 et comparer deux états
+    - Ce qu'un robot devrait dire de lui-même à un agent IA
+    - Cubic Doggo 14A : un quadrupède open source qui porte un bras SO-101
+    - *et 3 autres…*
 
 - [**Dimanche 29 novembre 2026**](2026/11/2026-11-29.md) <span class="carte-meta">6 actus · 3 min</span>
 
@@ -130,16 +137,9 @@ Un MCU moderne fonctionne en 3,3 V, alors qu'un bus ancien (6502, Arduino Uno, b
     - Une profondeur monoculaire à 27 i/s sur Raspberry Pi 5 + Hailo-8L
     - *et 4 autres…*
 
-- [**Mardi 24 novembre 2026**](2026/11/2026-11-24.md) <span class="carte-meta">7 actus · 3 min</span>
-
-    - MOLA cloud : une carte LiDAR à partir d'un rosbag, dans le navigateur
-    - Enregistrer des images CUDA dans rosbag2 sans pénaliser l'éditeur
-    - OpenDroneLab : chaque vol simulé reçoit une note, et la CI peut échouer
-    - *et 4 autres…*
-
 </div>
 
-[Les 36 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 37 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

@@ -8,9 +8,13 @@ search:
 
 # open source
 
-17 actus sur ce thème · [tous les thèmes](../tags.md)
+18 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [Un modèle de robot sur trois ne correspond pas à la fiche technique de son fabricant](../2026/12/2026-12-01.md#un-modele-de-robot-sur-trois-ne-correspond-pas-a-la-fiche-technique-de-son-fabricant) <span class="carte-meta">1er déc.</span>
 
 ## Novembre 2026
 

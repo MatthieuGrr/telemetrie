@@ -8,9 +8,16 @@ search:
 
 # robotique
 
-104 actus sur ce thème · [tous les thèmes](../tags.md)
+108 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [Un modèle de robot sur trois ne correspond pas à la fiche technique de son fabricant](../2026/12/2026-12-01.md#un-modele-de-robot-sur-trois-ne-correspond-pas-a-la-fiche-technique-de-son-fabricant) <span class="carte-meta">1er déc.</span>
+- [ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2 Jazzy)](../2026/12/2026-12-01.md#ros-fairy-une-dashcam-pour-les-missions-terrain-ros-2-jazzy) <span class="carte-meta">1er déc.</span>
+- [La Chine soumet à licence l'export de robots à pattes, d'articulations et de mains](../2026/12/2026-12-01.md#la-chine-soumet-a-licence-lexport-de-robots-a-pattes-darticulations-et-de-mains) <span class="carte-meta">1er déc.</span>
+- [Pourquoi un humanoïde a besoin de capteurs d'effort, et comment les lire](../2026/12/2026-12-01.md#pourquoi-un-humanoide-a-besoin-de-capteurs-deffort-et-comment-les-lire) <span class="carte-meta">1er déc.</span>
 
 ## Novembre 2026
 

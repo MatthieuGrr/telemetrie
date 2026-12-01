@@ -8,9 +8,13 @@ search:
 
 # concept
 
-34 actus sur ce thème · [tous les thèmes](../tags.md)
+35 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [💡 Concept du jour : la mesure ratiométrique](../2026/12/2026-12-01.md#concept-du-jour-la-mesure-ratiometrique) <span class="carte-meta">1er déc.</span>
 
 ## Novembre 2026
 

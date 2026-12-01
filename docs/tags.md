@@ -11,19 +11,19 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[robotique <small>104</small>](#robotique){ .tag } [embarqué <small>39</small>](#embarque){ .tag } [IA <small>42</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>31</small>](#logiciel){ .tag } [matériel <small>53</small>](#materiel){ .tag } [open source <small>17</small>](#open-source){ .tag } [sécurité <small>14</small>](#securite){ .tag } [recherche <small>23</small>](#recherche){ .tag } [concept <small>34</small>](#concept){ .tag } [tech <small>2</small>](#tech){ .tag }
+[robotique <small>108</small>](#robotique){ .tag } [embarqué <small>39</small>](#embarque){ .tag } [IA <small>42</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>33</small>](#logiciel){ .tag } [matériel <small>55</small>](#materiel){ .tag } [open source <small>18</small>](#open-source){ .tag } [sécurité <small>14</small>](#securite){ .tag } [recherche <small>23</small>](#recherche){ .tag } [concept <small>35</small>](#concept){ .tag } [tech <small>2</small>](#tech){ .tag }
 { .veille-tags }
 
 ## robotique { #robotique }
 
+- [Un modèle de robot sur trois ne correspond pas à la fiche technique de son fabricant](2026/12/2026-12-01.md#un-modele-de-robot-sur-trois-ne-correspond-pas-a-la-fiche-technique-de-son-fabricant) <span class="carte-meta">1er déc.</span>
+- [ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2 Jazzy)](2026/12/2026-12-01.md#ros-fairy-une-dashcam-pour-les-missions-terrain-ros-2-jazzy) <span class="carte-meta">1er déc.</span>
+- [La Chine soumet à licence l'export de robots à pattes, d'articulations et de mains](2026/12/2026-12-01.md#la-chine-soumet-a-licence-lexport-de-robots-a-pattes-darticulations-et-de-mains) <span class="carte-meta">1er déc.</span>
+- [Pourquoi un humanoïde a besoin de capteurs d'effort, et comment les lire](2026/12/2026-12-01.md#pourquoi-un-humanoide-a-besoin-de-capteurs-deffort-et-comment-les-lire) <span class="carte-meta">1er déc.</span>
 - [ros2-snapshot : photographier tout un graphe ROS 2 et comparer deux états](2026/11/2026-11-30.md#ros2-snapshot-photographier-tout-un-graphe-ros-2-et-comparer-deux-etats) <span class="carte-meta">30 nov.</span>
 - [Ce qu'un robot devrait dire de lui-même à un agent IA](2026/11/2026-11-30.md#ce-quun-robot-devrait-dire-de-lui-meme-a-un-agent-ia) <span class="carte-meta">30 nov.</span>
-- [Cubic Doggo 14A : un quadrupède open source qui porte un bras SO-101](2026/11/2026-11-30.md#cubic-doggo-14a-un-quadrupede-open-source-qui-porte-un-bras-so-101) <span class="carte-meta">30 nov.</span>
-- [Sécurité des robots : contrôler le logiciel plutôt que le pays d'origine](2026/11/2026-11-29.md#securite-des-robots-controler-le-logiciel-plutot-que-le-pays-dorigine) <span class="carte-meta">29 nov.</span>
-- [Comment la communauté ROS 2 met-elle à jour ses robots ? Un sondage aux résultats publics](2026/11/2026-11-29.md#comment-la-communaute-ros-2-met-elle-a-jour-ses-robots-un-sondage-aux-resultats-publics) <span class="carte-meta">29 nov.</span>
-- [SoftBank finalise le rachat du RAI Institute de Marc Raibert](2026/11/2026-11-29.md#softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert) <span class="carte-meta">29 nov.</span>
 
-[Les 104 actus « robotique » →](themes/robotique.md){ .lien-suite }
+[Les 108 actus « robotique » →](themes/robotique.md){ .lien-suite }
 
 ## embarqué { #embarque }
 
@@ -56,36 +56,36 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## logiciel { #logiciel }
 
+- [La Chine soumet à licence l'export de robots à pattes, d'articulations et de mains](2026/12/2026-12-01.md#la-chine-soumet-a-licence-lexport-de-robots-a-pattes-darticulations-et-de-mains) <span class="carte-meta">1er déc.</span>
+- [Linux : un débit TCP qui s'effondre à cause d'une cgroup… sans aucune limite mémoire](2026/12/2026-12-01.md#linux-un-debit-tcp-qui-seffondre-a-cause-dune-cgroup-sans-aucune-limite-memoire) <span class="carte-meta">1er déc.</span>
 - [ros2-snapshot : photographier tout un graphe ROS 2 et comparer deux états](2026/11/2026-11-30.md#ros2-snapshot-photographier-tout-un-graphe-ros-2-et-comparer-deux-etats) <span class="carte-meta">30 nov.</span>
 - [Sécurité des robots : contrôler le logiciel plutôt que le pays d'origine](2026/11/2026-11-29.md#securite-des-robots-controler-le-logiciel-plutot-que-le-pays-dorigine) <span class="carte-meta">29 nov.</span>
 - [Waymo rappelle ~4 500 robotaxis après 11 entrées sur des voies d'autoroute fermées](2026/11/2026-11-28.md#waymo-rappelle-4-500-robotaxis-apres-11-entrees-sur-des-voies-dautoroute-fermees) <span class="carte-meta">28 nov.</span>
 - [usb-rea : générer un driver Linux pour un gadget USB qui n'a qu'un logiciel Windows](2026/11/2026-11-28.md#usb-rea-generer-un-driver-linux-pour-un-gadget-usb-qui-na-quun-logiciel-windows) <span class="carte-meta">28 nov.</span>
-- [Anthropic réécrit son API Messages de Python en Rust : le dur, c'était la vérification](2026/11/2026-11-28.md#anthropic-reecrit-son-api-messages-de-python-en-rust-le-dur-cetait-la-verification) <span class="carte-meta">28 nov.</span>
-- [Pixi 0.85 : plateformes repensées, pixi-build-ros progresse](2026/11/2026-11-27.md#pixi-085-plateformes-repensees-pixi-build-ros-progresse) <span class="carte-meta">27 nov.</span>
 
-[Les 31 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
+[Les 33 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
 
 ## matériel { #materiel }
 
+- [ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2 Jazzy)](2026/12/2026-12-01.md#ros-fairy-une-dashcam-pour-les-missions-terrain-ros-2-jazzy) <span class="carte-meta">1er déc.</span>
+- [Pourquoi un humanoïde a besoin de capteurs d'effort, et comment les lire](2026/12/2026-12-01.md#pourquoi-un-humanoide-a-besoin-de-capteurs-deffort-et-comment-les-lire) <span class="carte-meta">1er déc.</span>
 - [pico6502 : un RP2350B qui remplace un vrai 6502 sur son support](2026/11/2026-11-30.md#pico6502-un-rp2350b-qui-remplace-un-vrai-6502-sur-son-support) <span class="carte-meta">30 nov.</span>
 - [Le retour du « bug du flash au xénon » : une carte Radxa plante à chaque photo](2026/11/2026-11-29.md#le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo) <span class="carte-meta">29 nov.</span>
 - [Des modèles GGUF piégés sur Hugging Face : plus de 2 400 téléchargements](2026/11/2026-11-29.md#des-modeles-gguf-pieges-sur-hugging-face-plus-de-2-400-telechargements) <span class="carte-meta">29 nov.</span>
 - [robot_stream : vidéo WebRTC et téléop Nav2 en Flutter, mesures à l'appui](2026/11/2026-11-27.md#robotstream-video-webrtc-et-teleop-nav2-en-flutter-mesures-a-lappui) <span class="carte-meta">27 nov.</span>
-- [Pixi 0.85 : plateformes repensées, pixi-build-ros progresse](2026/11/2026-11-27.md#pixi-085-plateformes-repensees-pixi-build-ros-progresse) <span class="carte-meta">27 nov.</span>
-- [Caméras IA STM32N6 en Wi-Fi HaLow](2026/11/2026-11-27.md#cameras-ia-stm32n6-en-wi-fi-halow) <span class="carte-meta">27 nov.</span>
 
-[Les 53 actus « matériel » →](themes/materiel.md){ .lien-suite }
+[Les 55 actus « matériel » →](themes/materiel.md){ .lien-suite }
 
 ## open source { #open-source }
 
+- [Un modèle de robot sur trois ne correspond pas à la fiche technique de son fabricant](2026/12/2026-12-01.md#un-modele-de-robot-sur-trois-ne-correspond-pas-a-la-fiche-technique-de-son-fabricant) <span class="carte-meta">1er déc.</span>
 - [Cubic Doggo 14A : un quadrupède open source qui porte un bras SO-101](2026/11/2026-11-30.md#cubic-doggo-14a-un-quadrupede-open-source-qui-porte-un-bras-so-101) <span class="carte-meta">30 nov.</span>
 - [DWARL : un contrôleur local Nav2 appris par renforcement](2026/11/2026-11-28.md#dwarl-un-controleur-local-nav2-appris-par-renforcement) <span class="carte-meta">28 nov.</span>
 - [Tinca : un tableau de bord mobile pour ROS 2, et sa couche réseau en open source](2026/11/2026-11-28.md#tinca-un-tableau-de-bord-mobile-pour-ros-2-et-sa-couche-reseau-en-open-source) <span class="carte-meta">28 nov.</span>
 - [usb-rea : générer un driver Linux pour un gadget USB qui n'a qu'un logiciel Windows](2026/11/2026-11-28.md#usb-rea-generer-un-driver-linux-pour-un-gadget-usb-qui-na-quun-logiciel-windows) <span class="carte-meta">28 nov.</span>
 - [OpenDroneLab : chaque vol simulé reçoit une note, et la CI peut échouer](2026/11/2026-11-24.md#opendronelab-chaque-vol-simule-recoit-une-note-et-la-ci-peut-echouer) <span class="carte-meta">24 nov.</span>
-- [🤖 Robotique & infra](2026/11/2026-11-22.md#robotique-infra) <span class="carte-meta">22 nov.</span>
 
-[Les 17 actus « open source » →](themes/open-source.md){ .lien-suite }
+[Les 18 actus « open source » →](themes/open-source.md){ .lien-suite }
 
 ## sécurité { #securite }
 
@@ -111,14 +111,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## concept { #concept }
 
+- [💡 Concept du jour : la mesure ratiométrique](2026/12/2026-12-01.md#concept-du-jour-la-mesure-ratiometrique) <span class="carte-meta">1er déc.</span>
 - [💡 Concept du jour : la translation de niveaux logiques](2026/11/2026-11-30.md#concept-du-jour-la-translation-de-niveaux-logiques) <span class="carte-meta">30 nov.</span>
 - [💡 Concept du jour : la puce nue (WLCSP)](2026/11/2026-11-29.md#concept-du-jour-la-puce-nue-wlcsp) <span class="carte-meta">29 nov.</span>
 - [💡 Concept du jour : le « shadowing » (trafic miroir)](2026/11/2026-11-28.md#concept-du-jour-le-shadowing-trafic-miroir) <span class="carte-meta">28 nov.</span>
 - [💡 Concept du jour : le tampon de gigue (jitter buffer)](2026/11/2026-11-27.md#concept-du-jour-le-tampon-de-gigue-jitter-buffer) <span class="carte-meta">27 nov.</span>
 - [💡 Concept du jour : l'opérateur de Koopman](2026/11/2026-11-26.md#concept-du-jour-loperateur-de-koopman) <span class="carte-meta">26 nov.</span>
-- [💡 Concept du jour : la distillation de connaissances](2026/11/2026-11-25.md#concept-du-jour-la-distillation-de-connaissances) <span class="carte-meta">25 nov.</span>
 
-[Les 34 actus « concept » →](themes/concept.md){ .lien-suite }
+[Les 35 actus « concept » →](themes/concept.md){ .lien-suite }
 
 ## tech { #tech }
 

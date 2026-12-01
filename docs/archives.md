@@ -6,8 +6,17 @@ hide:
 
 # Archives
 
-36 veilles et 216 actus, de la plus récente à la plus ancienne.
+37 veilles et 222 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
+
+## Décembre 2026
+
+<div class="archives" markdown>
+
+[**Mardi 1er décembre 2026**](2026/12/2026-12-01.md) <span class="carte-meta">6 actus</span>  
+Un modèle de robot sur trois ne correspond pas à la fiche technique… · ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2… · La Chine soumet à licence l'export de robots à pattes… · Pourquoi un humanoïde a besoin de capteurs d'effort, et comment les… · Linux : un débit TCP qui s'effondre à cause d'une cgroup… sans…
+
+</div>
 
 ## Novembre 2026
 

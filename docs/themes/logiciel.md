@@ -8,9 +8,14 @@ search:
 
 # logiciel
 
-31 actus sur ce thème · [tous les thèmes](../tags.md)
+33 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [La Chine soumet à licence l'export de robots à pattes, d'articulations et de mains](../2026/12/2026-12-01.md#la-chine-soumet-a-licence-lexport-de-robots-a-pattes-darticulations-et-de-mains) <span class="carte-meta">1er déc.</span>
+- [Linux : un débit TCP qui s'effondre à cause d'une cgroup… sans aucune limite mémoire](../2026/12/2026-12-01.md#linux-un-debit-tcp-qui-seffondre-a-cause-dune-cgroup-sans-aucune-limite-memoire) <span class="carte-meta">1er déc.</span>
 
 ## Novembre 2026
 
