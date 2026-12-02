@@ -8,12 +8,15 @@ search:
 
 # matériel
 
-55 actus sur ce thème · [tous les thèmes](../tags.md)
+58 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau](../2026/12/2026-12-02.md#un-adaptateur-poe-qui-transforme-une-camera-usb-en-nud-ros-2-reseau) <span class="carte-meta">2 déc.</span>
+- [Proception Pro-1 : un robot de recherche construit autour des mains](../2026/12/2026-12-02.md#proception-pro-1-un-robot-de-recherche-construit-autour-des-mains) <span class="carte-meta">2 déc.</span>
+- [Achat de lidar : tous les Ouster Rev 8 ne voient pas en couleur](../2026/12/2026-12-02.md#achat-de-lidar-tous-les-ouster-rev-8-ne-voient-pas-en-couleur) <span class="carte-meta">2 déc.</span>
 - [ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2 Jazzy)](../2026/12/2026-12-01.md#ros-fairy-une-dashcam-pour-les-missions-terrain-ros-2-jazzy) <span class="carte-meta">1er déc.</span>
 - [Pourquoi un humanoïde a besoin de capteurs d'effort, et comment les lire](../2026/12/2026-12-01.md#pourquoi-un-humanoide-a-besoin-de-capteurs-deffort-et-comment-les-lire) <span class="carte-meta">1er déc.</span>
 

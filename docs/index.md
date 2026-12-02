@@ -15,76 +15,81 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-01.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-02.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mardi 1er décembre 2026](2026/12/2026-12-01.md) { .jour }
+## [Mercredi 2 décembre 2026](2026/12/2026-12-02.md) { .jour }
 
-**6 actus** · 3 min de lecture
+**6 actus** · 2 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Un modèle de robot sur trois ne correspond pas à la fiche technique de son fabricant { #un-modele-de-robot-sur-trois-ne-correspond-pas-a-la-fiche-technique-de-son-fabricant data-fav="2026/12/2026-12-01/#un-modele-de-robot-sur-trois-ne-correspond-pas-a-la-fiche-technique-de-son-fabricant" }
+### ros2_pulse 0.9 : la fréquence de tous les topics, sans s'abonner { #ros2pulse-09-la-frequence-de-tous-les-topics-sans-sabonner data-fav="2026/12/2026-12-02/#ros2pulse-09-la-frequence-de-tous-les-topics-sans-sabonner" }
 
-Un développeur a écrit un petit outil, lockwire, qui compare les masses et inerties d'un modèle URDF à la fiche technique dont il est censé venir. Il l'a passé sur les modèles publiés par 395 entreprises : 121 ne collent pas. Exemples : une base mobile modélisée à 84,2 kg pour 67 kg réels, un bras livré avec deux fichiers totalisant 2,74 kg et 4,93 kg, l'inertie physiquement impossible d'un drone. Plusieurs correctifs ont été fusionnés en amont. Un modèle 60 % trop lourd se charge et tourne sans erreur : c'est juste le contrôleur qui se retrouve réglé pour un autre robot. Autre constat : pour la plupart des robots, la masse réelle n'est publiée nulle part.
+- ros2_pulse mesure le débit de chaque topic directement à l'intérieur des nœuds existants, via une sonde chargée par LD_PRELOAD : pas de subscriber supplémentaire, donc pas de trafic ni de charge DDS en plus, et l'intra-process est aussi compté.
+- La 0.9 arrive dans le dépôt apt (Humble à Lyrical, `ros-$ROS_DISTRO-ros2-pulse`) : chaque mesure porte désormais le ROS_DOMAIN_ID réel du processus (utile quand plusieurs robots partagent un réseau), un exporteur Prometheus avec règles d'alerte testées, et un mode `pulse-check` adapté à la CI.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/robot-models-vs-their-makers-own-specs-121-of-nearly-400-companies-models-didnt-match-and-some-fixes-are-merged-upstream/60428){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/Shivansh2703/lockwire/blob/main/docs/reports/webots-masses.md){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/ros2-pulse-0-9-topic-rates-per-dds-domain-now-in-apt-testing-for-humble-to-lyrical/60453){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2 Jazzy) { #ros-fairy-une-dashcam-pour-les-missions-terrain-ros-2-jazzy data-fav="2026/12/2026-12-01/#ros-fairy-une-dashcam-pour-les-missions-terrain-ros-2-jazzy" }
+### ROS 2 Kilted Kaiju est en fin de vie { #ros-2-kilted-kaiju-est-en-fin-de-vie data-fav="2026/12/2026-12-02/#ros-2-kilted-kaiju-est-en-fin-de-vie" }
 
-Un rosbag seul ne dit pas, six mois plus tard, quel robot, quelles calibrations, quels paramètres ni quelles images Docker étaient en jeu. Ce paquet détecte chaque enregistrement (y compris `ros2 bag record` lancé dans un conteneur) et capture en parallèle le graphe ROS avec tous les paramètres, l'URDF et `/tf_static`, les versions des paquets, les périphériques USB et les règles udev. À la clôture, il contrôle la santé de l'enregistrement (trous, débits faibles, sauts d'horloge, capteurs déclarés mais muets) et note la mission ok, dégradée ou mauvaise. Chaque mission devient un dossier RO-Crate autodécrit, avec les bags intacts.
+- Sortie en mai 2025 comme distribution courte (18 mois), Kilted n'aura plus aucun correctif ni nouveau paquet binaire après la dernière synchro du 30/11 ; les binaires existants restent téléchargeables.
+- Open Robotics recommande de migrer vers Lyrical Luth. Rappel utile : seules les distributions LTS (Humble, Jazzy, Lyrical) conviennent à un robot qu'on veut maintenir plusieurs années.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/ros-f-a-i-r-y-a-dashcam-for-your-robots-field-missions-ros-2-jazzy/60430){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/mlisi1/ros_fairy){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/kilted-kaiju-officially-end-of-life-swag-sale/60473){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### La Chine soumet à licence l'export de robots à pattes, d'articulations et de mains { #la-chine-soumet-a-licence-lexport-de-robots-a-pattes-darticulations-et-de-mains data-fav="2026/12/2026-12-01/#la-chine-soumet-a-licence-lexport-de-robots-a-pattes-darticulations-et-de-mains" }
+### Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau { #un-adaptateur-poe-qui-transforme-une-camera-usb-en-nud-ros-2-reseau data-fav="2026/12/2026-12-02/#un-adaptateur-poe-qui-transforme-une-camera-usb-en-nud-ros-2-reseau" }
 
-À partir du 29 décembre, exporter certains robots à pattes ou roues-pattes, des articulations intégrées et des mains dextres exigera une licence du ministère chinois du Commerce, au motif d'un usage dual (reconnaissance, déminage). Les seuils matériels portent sur la masse, la température de fonctionnement, la vitesse, les communications et la mobilité. Certains bipèdes sont exemptés pour le matériel, mais le volet logiciel et technologique est plus large : OS robotiques, simulation, collecte de données et entraînement, commande de mouvement, navigation, coordination multi-robots. La mesure arrive quatre mois après les restrictions de la FCC américaine sur les robots importés.
+- Un développeur a construit un petit boîtier alimenté en Power over Ethernet qui alimente une RealSense D4xx et publie directement couleur, profondeur et IMU sur des topics ROS 2, sans PC hôte. Variantes : IMU seule, et caméra RGB avec détection YOLO et profondeur monoculaire embarquées.
+- L'idée de fond : un câble unique pour l'énergie et les données, et des capteurs « intelligents » branchés sur un switch, comme sur la D555 d'Intel.
 
-[The Robot Report](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/i-spent-thanksgiving-break-turning-ordinary-sensors-into-intelligent-ros-2-network-nodes/60442){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Pourquoi un humanoïde a besoin de capteurs d'effort, et comment les lire { #pourquoi-un-humanoide-a-besoin-de-capteurs-deffort-et-comment-les-lire data-fav="2026/12/2026-12-01/#pourquoi-un-humanoide-a-besoin-de-capteurs-deffort-et-comment-les-lire" }
+### Proception Pro-1 : un robot de recherche construit autour des mains { #proception-pro-1-un-robot-de-recherche-construit-autour-des-mains data-fav="2026/12/2026-12-02/#proception-pro-1-un-robot-de-recherche-construit-autour-des-mains" }
 
-Un article de Texas Instruments rappelle que les codeurs de position sont aveugles aux charges extérieures : dans un réducteur à fort rapport (planétaire, harmonique), le frottement et l'inertie rotor noient l'effort, et l'estimer par le courant moteur est trop lent pour la marche, où les efforts au sol varient en moins d'une milliseconde. D'où les jauges de contrainte en pont de Wheatstone, dont le signal va de quelques µV à quelques mV. Pour un capteur 6 axes, il faut un ADC à échantillonnage simultané : multiplexer les voies décale les axes dans le temps et fausse le vecteur d'effort en mouvement rapide.
+- Torse bimanuel de 59 degrés de liberté (20 par main), vendu 65 000 $ dont 50 000 $ pour les deux mains à tendons : les moteurs sont logés dans l'avant-bras, ce qui libère la place pour du refroidissement actif.
+- Côté architecture : contrôle en couple compliant, bus EtherCAT à 1 kHz, Jetson Orin pour le contrôle articulaire, l'inférence des politiques tournant sur un calculateur externe. Les mains annoncent 2 millions de cycles de test.
 
-[The Robot Report](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag } [robotique](themes/robotique.md){ .tag }
+[The Robot Report](https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Linux : un débit TCP qui s'effondre à cause d'une cgroup… sans aucune limite mémoire { #linux-un-debit-tcp-qui-seffondre-a-cause-dune-cgroup-sans-aucune-limite-memoire data-fav="2026/12/2026-12-01/#linux-un-debit-tcp-qui-seffondre-a-cause-dune-cgroup-sans-aucune-limite-memoire" }
+### Achat de lidar : tous les Ouster Rev 8 ne voient pas en couleur { #achat-de-lidar-tous-les-ouster-rev-8-ne-voient-pas-en-couleur data-fav="2026/12/2026-12-02/#achat-de-lidar-tous-les-ouster-rev-8-ne-voient-pas-en-couleur" }
 
-CDN77 raconte la traque d'un bug : par moments, nginx téléchargeait très lentement pendant des heures, alors que curl sur la même machine allait vite. Avec bpftrace dans `tcp_rcv_established`, l'équipe a vu la fenêtre de réception bloquée par une « pression mémoire » que les compteurs système ne montraient pas. La cause : systemd place chaque service dans une cgroup avec le contrôleur mémoire chargé. Si la récupération de pages libère moins d'environ 40 % de ce qu'elle parcourt sur une fenêtre fixe de 2 Mo, toutes les sockets de la cgroup sont bridées pendant une seconde, même avec des centaines de Go libres. Le problème a été signalé en amont.
+- Retour d'utilisateur : la communication d'Ouster présente la Rev 8 comme « lidar couleur », mais commander une simple « Rev 8 » livre un lidar classique sans capteur RGB. Seul le catalogue détaillé mentionne ces versions. À vérifier ligne par ligne avant toute commande.
 
-[cdn77.com](https://www.cdn77.com/blog/debugging-nginx-linux-contribution){ .src target="_blank" rel="noopener" } [logiciel](themes/logiciel.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/beware-not-all-ouster-rev-8-are-with-color-sensing/60445){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : la mesure ratiométrique { #concept-du-jour-la-mesure-ratiometrique data-fav="2026/12/2026-12-01/#concept-du-jour-la-mesure-ratiometrique" }
+### Concept du jour : LD_PRELOAD (l'interposition de bibliothèque) { #concept-du-jour-ldpreload-linterposition-de-bibliotheque data-fav="2026/12/2026-12-02/#concept-du-jour-ldpreload-linterposition-de-bibliotheque" }
 
-Un pont de Wheatstone donne une tension proportionnelle à sa tension d'alimentation : si celle-ci dérive de 1 %, la mesure dérive aussi de 1 %. L'astuce consiste à prendre cette même tension d'excitation comme référence de l'ADC. Le convertisseur mesure alors un rapport (signal / référence), et les variations d'alimentation s'annulent. On évite ainsi une référence de tension de précision coûteuse. Il reste à gérer la dérive thermique de la jauge, l'hystérésis mécanique et la résistance des fils. Le même principe sert pour un potentiomètre lu par l'ADC d'un microcontrôleur alimenté par le même 3,3 V.
+- Sous Linux, la variable d'environnement LD_PRELOAD demande au chargeur dynamique de charger une bibliothèque avant toutes les autres. Si elle définit une fonction portant le même nom qu'une fonction d'une autre bibliothèque (par exemple une fonction de publication de rcl), c'est sa version qui est appelée : elle peut compter, mesurer ou journaliser, puis appeler l'original.
+- Intérêt : instrumenter un programme déjà compilé sans le modifier ni le recompiler, c'est le principe de ros2_pulse. Limites : ne marche que sur les appels qui passent par une bibliothèque partagée (pas les fonctions liées statiquement ou inlinées), et c'est ignoré pour les binaires setuid.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -94,6 +99,13 @@ Un pont de Wheatstone donne une tension proportionnelle à sa tension d'alimenta
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mardi 1er décembre 2026**](2026/12/2026-12-01.md) <span class="carte-meta">6 actus · 3 min</span>
+
+    - Un modèle de robot sur trois ne correspond pas à la fiche technique de son fabricant
+    - ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2 Jazzy)
+    - La Chine soumet à licence l'export de robots à pattes, d'articulations et de mains
+    - *et 3 autres…*
 
 - [**Lundi 30 novembre 2026**](2026/11/2026-11-30.md) <span class="carte-meta">6 actus · 3 min</span>
 
@@ -130,16 +142,9 @@ Un pont de Wheatstone donne une tension proportionnelle à sa tension d'alimenta
     - μMPC : une MPC non linéaire en 23 µs grâce à Koopman
     - *et 4 autres…*
 
-- [**Mercredi 25 novembre 2026**](2026/11/2026-11-25.md) <span class="carte-meta">7 actus · 3 min</span>
-
-    - ROS 2 Kilted : dernière synchronisation le 30 novembre
-    - pnc-diag-mcp : auditer le timing d'un rosbag sans installer ROS 2
-    - Une profondeur monoculaire à 27 i/s sur Raspberry Pi 5 + Hailo-8L
-    - *et 4 autres…*
-
 </div>
 
-[Les 37 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 38 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-37 veilles et 222 actus, de la plus récente à la plus ancienne.
+38 veilles et 228 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mercredi 2 décembre 2026**](2026/12/2026-12-02.md) <span class="carte-meta">6 actus</span>  
+ros2_pulse 0.9 : la fréquence de tous les topics, sans s'abonner · ROS 2 Kilted Kaiju est en fin de vie · Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau · Proception Pro-1 : un robot de recherche construit autour des mains · Achat de lidar : tous les Ouster Rev 8 ne voient pas en couleur
 
 [**Mardi 1er décembre 2026**](2026/12/2026-12-01.md) <span class="carte-meta">6 actus</span>  
 Un modèle de robot sur trois ne correspond pas à la fiche technique… · ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2… · La Chine soumet à licence l'export de robots à pattes… · Pourquoi un humanoïde a besoin de capteurs d'effort, et comment les… · Linux : un débit TCP qui s'effondre à cause d'une cgroup… sans…

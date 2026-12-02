@@ -8,12 +8,17 @@ search:
 
 # robotique
 
-108 actus sur ce thème · [tous les thèmes](../tags.md)
+113 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [ros2_pulse 0.9 : la fréquence de tous les topics, sans s'abonner](../2026/12/2026-12-02.md#ros2pulse-09-la-frequence-de-tous-les-topics-sans-sabonner) <span class="carte-meta">2 déc.</span>
+- [ROS 2 Kilted Kaiju est en fin de vie](../2026/12/2026-12-02.md#ros-2-kilted-kaiju-est-en-fin-de-vie) <span class="carte-meta">2 déc.</span>
+- [Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau](../2026/12/2026-12-02.md#un-adaptateur-poe-qui-transforme-une-camera-usb-en-nud-ros-2-reseau) <span class="carte-meta">2 déc.</span>
+- [Proception Pro-1 : un robot de recherche construit autour des mains](../2026/12/2026-12-02.md#proception-pro-1-un-robot-de-recherche-construit-autour-des-mains) <span class="carte-meta">2 déc.</span>
+- [Achat de lidar : tous les Ouster Rev 8 ne voient pas en couleur](../2026/12/2026-12-02.md#achat-de-lidar-tous-les-ouster-rev-8-ne-voient-pas-en-couleur) <span class="carte-meta">2 déc.</span>
 - [Un modèle de robot sur trois ne correspond pas à la fiche technique de son fabricant](../2026/12/2026-12-01.md#un-modele-de-robot-sur-trois-ne-correspond-pas-a-la-fiche-technique-de-son-fabricant) <span class="carte-meta">1er déc.</span>
 - [ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2 Jazzy)](../2026/12/2026-12-01.md#ros-fairy-une-dashcam-pour-les-missions-terrain-ros-2-jazzy) <span class="carte-meta">1er déc.</span>
 - [La Chine soumet à licence l'export de robots à pattes, d'articulations et de mains](../2026/12/2026-12-01.md#la-chine-soumet-a-licence-lexport-de-robots-a-pattes-darticulations-et-de-mains) <span class="carte-meta">1er déc.</span>

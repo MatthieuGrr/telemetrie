@@ -8,12 +8,13 @@ search:
 
 # concept
 
-35 actus sur ce thème · [tous les thèmes](../tags.md)
+36 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Concept du jour : LD_PRELOAD (l'interposition de bibliothèque)](../2026/12/2026-12-02.md#concept-du-jour-ldpreload-linterposition-de-bibliotheque) <span class="carte-meta">2 déc.</span>
 - [💡 Concept du jour : la mesure ratiométrique](../2026/12/2026-12-01.md#concept-du-jour-la-mesure-ratiometrique) <span class="carte-meta">1er déc.</span>
 
 ## Novembre 2026

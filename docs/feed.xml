@@ -6,7 +6,35 @@
 <link rel="self" href="https://telemetrie.georger.ovh/feed.xml"/>
 <id>https://telemetrie.georger.ovh/</id>
 <author><name>Télémétrie</name></author>
-<updated>2026-12-01T06:00:00Z</updated>
+<updated>2026-12-02T06:00:00Z</updated>
+<entry>
+<title>Veille du mercredi 2 décembre 2026</title>
+<link href="https://telemetrie.georger.ovh/2026/12/2026-12-02/"/>
+<id>https://telemetrie.georger.ovh/2026/12/2026-12-02/</id>
+<published>2026-12-02T06:00:00Z</published>
+<updated>2026-12-02T06:00:00Z</updated>
+<category term="robotique"/>
+<category term="matériel"/>
+<category term="concept"/>
+<summary>ros2_pulse 0.9 : la fréquence de tous les topics, sans s&#x27;abonner · ROS 2 Kilted Kaiju est en fin de vie · Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau · Proception Pro-1 : un robot de recherche construit autour des mains · Achat de lidar : tous les Ouster Rev 8 ne voient pas en couleur · Concept du jour : LD_PRELOAD (l&#x27;interposition de bibliothèque)</summary>
+<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-02/#ros2pulse-09-la-frequence-de-tous-les-topics-sans-sabonner&quot;&gt;ros2_pulse 0.9 : la fréquence de tous les topics, sans s&#x27;abonner&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;ros2_pulse mesure le débit de chaque topic directement à l&#x27;intérieur des nœuds existants, via une sonde chargée par LD_PRELOAD : pas de subscriber supplémentaire, donc pas de trafic ni de charge DDS en plus, et l&#x27;intra-process est aussi compté.&lt;/li&gt;&lt;li&gt;La 0.9 arrive dans le dépôt apt (Humble à Lyrical, &lt;code&gt;ros-$ROS_DISTRO-ros2-pulse&lt;/code&gt;) : chaque mesure porte désormais le ROS_DOMAIN_ID réel du processus (utile quand plusieurs robots partagent un réseau), un exporteur Prometheus avec règles d&#x27;alerte testées, et un mode &lt;code&gt;pulse-check&lt;/code&gt; adapté à la CI.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/ros2-pulse-0-9-topic-rates-per-dds-domain-now-in-apt-testing-for-humble-to-lyrical/60453&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-02/#ros-2-kilted-kaiju-est-en-fin-de-vie&quot;&gt;ROS 2 Kilted Kaiju est en fin de vie&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Sortie en mai 2025 comme distribution courte (18 mois), Kilted n&#x27;aura plus aucun correctif ni nouveau paquet binaire après la dernière synchro du 30/11 ; les binaires existants restent téléchargeables.&lt;/li&gt;&lt;li&gt;Open Robotics recommande de migrer vers Lyrical Luth. Rappel utile : seules les distributions LTS (Humble, Jazzy, Lyrical) conviennent à un robot qu&#x27;on veut maintenir plusieurs années.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/kilted-kaiju-officially-end-of-life-swag-sale/60473&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-02/#un-adaptateur-poe-qui-transforme-une-camera-usb-en-nud-ros-2-reseau&quot;&gt;Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Un développeur a construit un petit boîtier alimenté en Power over Ethernet qui alimente une RealSense D4xx et publie directement couleur, profondeur et IMU sur des topics ROS 2, sans PC hôte. Variantes : IMU seule, et caméra RGB avec détection YOLO et profondeur monoculaire embarquées.&lt;/li&gt;&lt;li&gt;L&#x27;idée de fond : un câble unique pour l&#x27;énergie et les données, et des capteurs « intelligents » branchés sur un switch, comme sur la D555 d&#x27;Intel.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/i-spent-thanksgiving-break-turning-ordinary-sensors-into-intelligent-ros-2-network-nodes/60442&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-02/#proception-pro-1-un-robot-de-recherche-construit-autour-des-mains&quot;&gt;Proception Pro-1 : un robot de recherche construit autour des mains&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Torse bimanuel de 59 degrés de liberté (20 par main), vendu 65 000 $ dont 50 000 $ pour les deux mains à tendons : les moteurs sont logés dans l&#x27;avant-bras, ce qui libère la place pour du refroidissement actif.&lt;/li&gt;&lt;li&gt;Côté architecture : contrôle en couple compliant, bus EtherCAT à 1 kHz, Jetson Orin pour le contrôle articulaire, l&#x27;inférence des politiques tournant sur un calculateur externe. Les mains annoncent 2 millions de cycles de test.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/&quot;&gt;The Robot Report&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-02/#achat-de-lidar-tous-les-ouster-rev-8-ne-voient-pas-en-couleur&quot;&gt;Achat de lidar : tous les Ouster Rev 8 ne voient pas en couleur&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Retour d&#x27;utilisateur : la communication d&#x27;Ouster présente la Rev 8 comme « lidar couleur », mais commander une simple « Rev 8 » livre un lidar classique sans capteur RGB. Seul le catalogue détaillé mentionne ces versions. À vérifier ligne par ligne avant toute commande.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/beware-not-all-ouster-rev-8-are-with-color-sensing/60445&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-02/#concept-du-jour-ldpreload-linterposition-de-bibliotheque&quot;&gt;Concept du jour : LD_PRELOAD (l&#x27;interposition de bibliothèque)&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Sous Linux, la variable d&#x27;environnement LD_PRELOAD demande au chargeur dynamique de charger une bibliothèque avant toutes les autres. Si elle définit une fonction portant le même nom qu&#x27;une fonction d&#x27;une autre bibliothèque (par exemple une fonction de publication de rcl), c&#x27;est sa version qui est appelée : elle peut compter, mesurer ou journaliser, puis appeler l&#x27;original.&lt;/li&gt;&lt;li&gt;Intérêt : instrumenter un programme déjà compilé sans le modifier ni le recompiler, c&#x27;est le principe de ros2_pulse. Limites : ne marche que sur les appels qui passent par une bibliothèque partagée (pas les fonctions liées statiquement ou inlinées), et c&#x27;est ignoré pour les binaires setuid.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
 <entry>
 <title>Veille du mardi 1er décembre 2026</title>
 <link href="https://telemetrie.georger.ovh/2026/12/2026-12-01/"/>
@@ -580,37 +608,5 @@
 &lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.16422&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
 &lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-13/#concept-du-jour-luprobe-ebpf&quot;&gt;💡 Concept du jour : l&#x27;uprobe eBPF&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;eBPF permet de charger de petits programmes vérifiés dans le noyau Linux. Une uprobe en est un usage : elle accroche un de ces programmes à l&#x27;entrée d&#x27;une fonction d&#x27;une bibliothèque en espace utilisateur. À chaque appel de cette fonction, dans n&#x27;importe quel processus qui charge la bibliothèque, le noyau exécute le programme. Celui-ci incrémente par exemple un compteur dans une table partagée (une « map »). On instrumente ainsi un binaire déjà compilé sans le modifier, ce que fait ros2ebpf. Chaque appel coûte un aller-retour vers le noyau, donc on active l&#x27;uprobe pour diagnostiquer, pas en permanence.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Veille du jeudi 12 novembre 2026</title>
-<link href="https://telemetrie.georger.ovh/2026/11/2026-11-12/"/>
-<id>https://telemetrie.georger.ovh/2026/11/2026-11-12/</id>
-<published>2026-11-12T06:00:00Z</published>
-<updated>2026-11-12T06:00:00Z</updated>
-<category term="robotique"/>
-<category term="embarqué"/>
-<category term="logiciel"/>
-<category term="matériel"/>
-<category term="sécurité"/>
-<category term="recherche"/>
-<category term="concept"/>
-<summary>LabWired : tester son firmware sans carte, en CI · WeAct Logic Analyzer V2 : 16 voies à 200 MHz pour ~10 $ · Détecter un robot qui « tourne en rond » dans sa recherche d&#x27;information · spot_basic : une API Python simple pour Spot sous ROS 2 · Retour d&#x27;expérience : la fausse alerte incendie qui a failli noyer un datacenter · 💡 Concept du jour : le test SIL (Software-in-the-Loop)</summary>
-<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-12/#labwired-tester-son-firmware-sans-carte-en-ci&quot;&gt;LabWired : tester son firmware sans carte, en CI&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;LabWired est un simulateur open source (MIT, en Rust) qui exécute le binaire compilé sur un modèle de carte complète : cœur Cortex-M0+/M3/M4/M7/M33, RISC-V ou Xtensa (ESP32), mais aussi périphériques et composants externes (capteurs, écrans). On peut vérifier les trames I2C/SPI, la sortie UART ou les registres, et lancer des tests Unity via PlatformIO sans sonde ni carte (3 tests en 1,2 s dans l&#x27;exemple). Point honnête : un « registre de fidélité » documente où le modèle simplifie le vrai matériel (STM32L476, RP2040, nRF52840, ESP32…). Le cœur est libre, l&#x27;interface web et le service hébergé sont payants.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Sources : &lt;a href=&quot;https://www.cnx-software.com/2026/11/10/labwired-allows-engineers-to-test-compiled-firmware-on-simulated-mcu-boards-cpu-and-peripherals/&quot;&gt;CNX Software&lt;/a&gt;, &lt;a href=&quot;https://github.com/w1ne/labwired-core&quot;&gt;GitHub&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-12/#weact-logic-analyzer-v2-16-voies-a-200-mhz-pour-10&quot;&gt;WeAct Logic Analyzer V2 : 16 voies à 200 MHz pour ~10 $&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Petite carte basée sur le WCH CH32H417 (RISC-V jusqu&#x27;à 400 MHz) avec un port USB 3.0 : 16 voies échantillonnées jusqu&#x27;à 200 MHz en USB 3.0 (20 MHz en USB 2.0), entrées 1,0-3,3 V, compatible avec un fork de sigrok/PulseView et ses 132 décodeurs (UART, I2C, SPI, CAN…). Un appui de 2 s sur le bouton bascule vers un second firmware : 3 ports série + sonde SWD CMSIS-DAP v2. Un troisième emplacement accueille son propre firmware.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/12/weact-logic-analyzer-v2-a-10-usb-3-0-logic-analyzer-board-compatible-with-sigrok-pulseview/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-12/#detecter-un-robot-qui-tourne-en-rond-dans-sa-recherche-dinformation&quot;&gt;Détecter un robot qui « tourne en rond » dans sa recherche d&#x27;information&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Un papier propose un moniteur qui ne juge pas le mouvement du robot mais le &lt;strong&gt;processus de collecte d&#x27;information&lt;/strong&gt; : à partir des observations, il émet en continu deux signaux, la progression vers les exigences encore non résolues et une « friction » quand de nouvelles observations n&#x27;apportent presque rien. Testé sans réglage sur huit domaines (exploration de grille, manipulation, dialogue de recherche et sauvetage…), le canal de friction distingue la stagnation de l&#x27;exploration utile avant la fin de la tâche. L&#x27;idée rejoint la supervision de flotte : un système peut être « vivant » sans avancer.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.14111&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-12/#spotbasic-une-api-python-simple-pour-spot-sous-ros-2&quot;&gt;spot_basic : une API Python simple pour Spot sous ROS 2&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Le RAI Institute publie spot_basic, une couche au-dessus de son driver spot_ros2 qui cache la plomberie des topics, services et actions. Locomotion, bras, pince, transformées et caméras passent par une API cohérente, synchrone ou asynchrone, avec un « leash » qui encadre la prise de contrôle du robot. Un bon exemple de conception d&#x27;API haut niveau au-dessus d&#x27;un driver ROS 2 bavard.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Sources : &lt;a href=&quot;https://discourse.openrobotics.org/t/introducing-spot-basic-a-simpler-interface-for-spot-in-ros-2/59696&quot;&gt;Open Robotics Discourse&lt;/a&gt;, &lt;a href=&quot;https://github.com/rai-opensource/spot_basic&quot;&gt;GitHub&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-12/#retour-dexperience-la-fausse-alerte-incendie-qui-a-failli-noyer-un-datacenter&quot;&gt;Retour d&#x27;expérience : la fausse alerte incendie qui a failli noyer un datacenter&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Un ancien de l&#x27;équipe systèmes de Jane Street raconte : de la poussière de travaux déclenche le détecteur de fumée, qui met les sprinklers sous pression &lt;strong&gt;et&lt;/strong&gt; coupe la climatisation par sécurité. La température monte vers le seuil de déclenchement des têtes ; il faut débrancher toute la salle à la main (arrêt à 143 °F, soit environ 62 °C). La leçon d&#x27;observabilité : aucun serveur n&#x27;alertait seul, mais la hausse simultanée sur tout le parc trahissait une panne de refroidissement. Ils ont donc ajouté une alerte sur la température &lt;strong&gt;moyenne&lt;/strong&gt; de la flotte, plus fiable que la télémétrie des équipements du bâtiment.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/&quot;&gt;michael.bacarella.com&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-12/#concept-du-jour-le-test-sil-software-in-the-loop&quot;&gt;💡 Concept du jour : le test SIL (Software-in-the-Loop)&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Tester un logiciel embarqué « dans la boucle » consiste à le faire tourner face à un environnement qui lui répond. En &lt;strong&gt;HIL&lt;/strong&gt; (Hardware-in-the-Loop), le vrai microcontrôleur est branché à un banc qui simule capteurs et actionneurs : très réaliste, mais coûteux et lent. En &lt;strong&gt;SIL&lt;/strong&gt;, le firmware s&#x27;exécute sur un modèle logiciel de la puce et de son environnement, comme avec LabWired : moins fidèle, mais gratuit à dupliquer et assez rapide pour chaque commit en CI. On combine en général les deux : beaucoup de SIL pour attraper vite les régressions, un peu de HIL pour valider ce que le modèle simplifie.&lt;/p&gt;</content>
 </entry>
 </feed>

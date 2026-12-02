@@ -11,19 +11,19 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[robotique <small>108</small>](#robotique){ .tag } [embarqué <small>39</small>](#embarque){ .tag } [IA <small>42</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>33</small>](#logiciel){ .tag } [matériel <small>55</small>](#materiel){ .tag } [open source <small>18</small>](#open-source){ .tag } [sécurité <small>14</small>](#securite){ .tag } [recherche <small>23</small>](#recherche){ .tag } [concept <small>35</small>](#concept){ .tag } [tech <small>2</small>](#tech){ .tag }
+[robotique <small>113</small>](#robotique){ .tag } [embarqué <small>39</small>](#embarque){ .tag } [IA <small>42</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>33</small>](#logiciel){ .tag } [matériel <small>58</small>](#materiel){ .tag } [open source <small>18</small>](#open-source){ .tag } [sécurité <small>14</small>](#securite){ .tag } [recherche <small>23</small>](#recherche){ .tag } [concept <small>36</small>](#concept){ .tag } [tech <small>2</small>](#tech){ .tag }
 { .veille-tags }
 
 ## robotique { #robotique }
 
+- [ros2_pulse 0.9 : la fréquence de tous les topics, sans s'abonner](2026/12/2026-12-02.md#ros2pulse-09-la-frequence-de-tous-les-topics-sans-sabonner) <span class="carte-meta">2 déc.</span>
+- [ROS 2 Kilted Kaiju est en fin de vie](2026/12/2026-12-02.md#ros-2-kilted-kaiju-est-en-fin-de-vie) <span class="carte-meta">2 déc.</span>
+- [Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau](2026/12/2026-12-02.md#un-adaptateur-poe-qui-transforme-une-camera-usb-en-nud-ros-2-reseau) <span class="carte-meta">2 déc.</span>
+- [Proception Pro-1 : un robot de recherche construit autour des mains](2026/12/2026-12-02.md#proception-pro-1-un-robot-de-recherche-construit-autour-des-mains) <span class="carte-meta">2 déc.</span>
+- [Achat de lidar : tous les Ouster Rev 8 ne voient pas en couleur](2026/12/2026-12-02.md#achat-de-lidar-tous-les-ouster-rev-8-ne-voient-pas-en-couleur) <span class="carte-meta">2 déc.</span>
 - [Un modèle de robot sur trois ne correspond pas à la fiche technique de son fabricant](2026/12/2026-12-01.md#un-modele-de-robot-sur-trois-ne-correspond-pas-a-la-fiche-technique-de-son-fabricant) <span class="carte-meta">1er déc.</span>
-- [ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2 Jazzy)](2026/12/2026-12-01.md#ros-fairy-une-dashcam-pour-les-missions-terrain-ros-2-jazzy) <span class="carte-meta">1er déc.</span>
-- [La Chine soumet à licence l'export de robots à pattes, d'articulations et de mains](2026/12/2026-12-01.md#la-chine-soumet-a-licence-lexport-de-robots-a-pattes-darticulations-et-de-mains) <span class="carte-meta">1er déc.</span>
-- [Pourquoi un humanoïde a besoin de capteurs d'effort, et comment les lire](2026/12/2026-12-01.md#pourquoi-un-humanoide-a-besoin-de-capteurs-deffort-et-comment-les-lire) <span class="carte-meta">1er déc.</span>
-- [ros2-snapshot : photographier tout un graphe ROS 2 et comparer deux états](2026/11/2026-11-30.md#ros2-snapshot-photographier-tout-un-graphe-ros-2-et-comparer-deux-etats) <span class="carte-meta">30 nov.</span>
-- [Ce qu'un robot devrait dire de lui-même à un agent IA](2026/11/2026-11-30.md#ce-quun-robot-devrait-dire-de-lui-meme-a-un-agent-ia) <span class="carte-meta">30 nov.</span>
 
-[Les 108 actus « robotique » →](themes/robotique.md){ .lien-suite }
+[Les 113 actus « robotique » →](themes/robotique.md){ .lien-suite }
 
 ## embarqué { #embarque }
 
@@ -67,14 +67,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## matériel { #materiel }
 
+- [Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau](2026/12/2026-12-02.md#un-adaptateur-poe-qui-transforme-une-camera-usb-en-nud-ros-2-reseau) <span class="carte-meta">2 déc.</span>
+- [Proception Pro-1 : un robot de recherche construit autour des mains](2026/12/2026-12-02.md#proception-pro-1-un-robot-de-recherche-construit-autour-des-mains) <span class="carte-meta">2 déc.</span>
+- [Achat de lidar : tous les Ouster Rev 8 ne voient pas en couleur](2026/12/2026-12-02.md#achat-de-lidar-tous-les-ouster-rev-8-ne-voient-pas-en-couleur) <span class="carte-meta">2 déc.</span>
 - [ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2 Jazzy)](2026/12/2026-12-01.md#ros-fairy-une-dashcam-pour-les-missions-terrain-ros-2-jazzy) <span class="carte-meta">1er déc.</span>
 - [Pourquoi un humanoïde a besoin de capteurs d'effort, et comment les lire](2026/12/2026-12-01.md#pourquoi-un-humanoide-a-besoin-de-capteurs-deffort-et-comment-les-lire) <span class="carte-meta">1er déc.</span>
 - [pico6502 : un RP2350B qui remplace un vrai 6502 sur son support](2026/11/2026-11-30.md#pico6502-un-rp2350b-qui-remplace-un-vrai-6502-sur-son-support) <span class="carte-meta">30 nov.</span>
-- [Le retour du « bug du flash au xénon » : une carte Radxa plante à chaque photo](2026/11/2026-11-29.md#le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo) <span class="carte-meta">29 nov.</span>
-- [Des modèles GGUF piégés sur Hugging Face : plus de 2 400 téléchargements](2026/11/2026-11-29.md#des-modeles-gguf-pieges-sur-hugging-face-plus-de-2-400-telechargements) <span class="carte-meta">29 nov.</span>
-- [robot_stream : vidéo WebRTC et téléop Nav2 en Flutter, mesures à l'appui](2026/11/2026-11-27.md#robotstream-video-webrtc-et-teleop-nav2-en-flutter-mesures-a-lappui) <span class="carte-meta">27 nov.</span>
 
-[Les 55 actus « matériel » →](themes/materiel.md){ .lien-suite }
+[Les 58 actus « matériel » →](themes/materiel.md){ .lien-suite }
 
 ## open source { #open-source }
 
@@ -111,14 +111,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## concept { #concept }
 
+- [Concept du jour : LD_PRELOAD (l'interposition de bibliothèque)](2026/12/2026-12-02.md#concept-du-jour-ldpreload-linterposition-de-bibliotheque) <span class="carte-meta">2 déc.</span>
 - [💡 Concept du jour : la mesure ratiométrique](2026/12/2026-12-01.md#concept-du-jour-la-mesure-ratiometrique) <span class="carte-meta">1er déc.</span>
 - [💡 Concept du jour : la translation de niveaux logiques](2026/11/2026-11-30.md#concept-du-jour-la-translation-de-niveaux-logiques) <span class="carte-meta">30 nov.</span>
 - [💡 Concept du jour : la puce nue (WLCSP)](2026/11/2026-11-29.md#concept-du-jour-la-puce-nue-wlcsp) <span class="carte-meta">29 nov.</span>
 - [💡 Concept du jour : le « shadowing » (trafic miroir)](2026/11/2026-11-28.md#concept-du-jour-le-shadowing-trafic-miroir) <span class="carte-meta">28 nov.</span>
 - [💡 Concept du jour : le tampon de gigue (jitter buffer)](2026/11/2026-11-27.md#concept-du-jour-le-tampon-de-gigue-jitter-buffer) <span class="carte-meta">27 nov.</span>
-- [💡 Concept du jour : l'opérateur de Koopman](2026/11/2026-11-26.md#concept-du-jour-loperateur-de-koopman) <span class="carte-meta">26 nov.</span>
 
-[Les 35 actus « concept » →](themes/concept.md){ .lien-suite }
+[Les 36 actus « concept » →](themes/concept.md){ .lien-suite }
 
 ## tech { #tech }
 
