@@ -11,41 +11,41 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[robotique <small>113</small>](#robotique){ .tag } [embarqué <small>39</small>](#embarque){ .tag } [IA <small>42</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>33</small>](#logiciel){ .tag } [matériel <small>58</small>](#materiel){ .tag } [open source <small>18</small>](#open-source){ .tag } [sécurité <small>14</small>](#securite){ .tag } [recherche <small>23</small>](#recherche){ .tag } [concept <small>36</small>](#concept){ .tag } [tech <small>2</small>](#tech){ .tag }
+[robotique <small>117</small>](#robotique){ .tag } [embarqué <small>41</small>](#embarque){ .tag } [IA <small>43</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>33</small>](#logiciel){ .tag } [matériel <small>60</small>](#materiel){ .tag } [open source <small>18</small>](#open-source){ .tag } [sécurité <small>15</small>](#securite){ .tag } [recherche <small>24</small>](#recherche){ .tag } [concept <small>37</small>](#concept){ .tag } [tech <small>2</small>](#tech){ .tag }
 { .veille-tags }
 
 ## robotique { #robotique }
 
+- [Flottes de robots : le Wi-Fi partagé synchronise les embouteillages](2026/12/2026-12-03.md#flottes-de-robots-le-wi-fi-partage-synchronise-les-embouteillages) <span class="carte-meta">3 déc.</span>
+- [Humanoïde fait maison : ce qui compte pour le sim-to-real](2026/12/2026-12-03.md#humanoide-fait-maison-ce-qui-compte-pour-le-sim-to-real) <span class="carte-meta">3 déc.</span>
+- [LiDAR dans un couloir : rééquilibrer l'information](2026/12/2026-12-03.md#lidar-dans-un-couloir-reequilibrer-linformation) <span class="carte-meta">3 déc.</span>
+- [LeBox : un banc de test qui se remet à zéro tout seul](2026/12/2026-12-03.md#lebox-un-banc-de-test-qui-se-remet-a-zero-tout-seul) <span class="carte-meta">3 déc.</span>
 - [ros2_pulse 0.9 : la fréquence de tous les topics, sans s'abonner](2026/12/2026-12-02.md#ros2pulse-09-la-frequence-de-tous-les-topics-sans-sabonner) <span class="carte-meta">2 déc.</span>
 - [ROS 2 Kilted Kaiju est en fin de vie](2026/12/2026-12-02.md#ros-2-kilted-kaiju-est-en-fin-de-vie) <span class="carte-meta">2 déc.</span>
-- [Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau](2026/12/2026-12-02.md#un-adaptateur-poe-qui-transforme-une-camera-usb-en-nud-ros-2-reseau) <span class="carte-meta">2 déc.</span>
-- [Proception Pro-1 : un robot de recherche construit autour des mains](2026/12/2026-12-02.md#proception-pro-1-un-robot-de-recherche-construit-autour-des-mains) <span class="carte-meta">2 déc.</span>
-- [Achat de lidar : tous les Ouster Rev 8 ne voient pas en couleur](2026/12/2026-12-02.md#achat-de-lidar-tous-les-ouster-rev-8-ne-voient-pas-en-couleur) <span class="carte-meta">2 déc.</span>
-- [Un modèle de robot sur trois ne correspond pas à la fiche technique de son fabricant](2026/12/2026-12-01.md#un-modele-de-robot-sur-trois-ne-correspond-pas-a-la-fiche-technique-de-son-fabricant) <span class="carte-meta">1er déc.</span>
 
-[Les 113 actus « robotique » →](themes/robotique.md){ .lien-suite }
+[Les 117 actus « robotique » →](themes/robotique.md){ .lien-suite }
 
 ## embarqué { #embarque }
 
+- [Comment lire cet avis (Filippo Valsorda)](2026/12/2026-12-03.md#comment-lire-cet-avis-filippo-valsorda) <span class="carte-meta">3 déc.</span>
+- [Humanoïde fait maison : ce qui compte pour le sim-to-real](2026/12/2026-12-03.md#humanoide-fait-maison-ce-qui-compte-pour-le-sim-to-real) <span class="carte-meta">3 déc.</span>
 - [pico6502 : un RP2350B qui remplace un vrai 6502 sur son support](2026/11/2026-11-30.md#pico6502-un-rp2350b-qui-remplace-un-vrai-6502-sur-son-support) <span class="carte-meta">30 nov.</span>
 - [Le retour du « bug du flash au xénon » : une carte Radxa plante à chaque photo](2026/11/2026-11-29.md#le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo) <span class="carte-meta">29 nov.</span>
 - [Caméras IA STM32N6 en Wi-Fi HaLow](2026/11/2026-11-27.md#cameras-ia-stm32n6-en-wi-fi-halow) <span class="carte-meta">27 nov.</span>
 - [μMPC : une MPC non linéaire en 23 µs grâce à Koopman](2026/11/2026-11-26.md#mpc-une-mpc-non-lineaire-en-23-s-grace-a-koopman) <span class="carte-meta">26 nov.</span>
-- [Pinscope : logs, crashs et OTA avec retour arrière pour ESP32, Zephyr et Pico 2 W](2026/11/2026-11-26.md#pinscope-logs-crashs-et-ota-avec-retour-arriere-pour-esp32-zephyr-et-pico-2-w) <span class="carte-meta">26 nov.</span>
-- [Une profondeur monoculaire à 27 i/s sur Raspberry Pi 5 + Hailo-8L](2026/11/2026-11-25.md#une-profondeur-monoculaire-a-27-is-sur-raspberry-pi-5-hailo-8l) <span class="carte-meta">25 nov.</span>
 
-[Les 39 actus « embarqué » →](themes/embarque.md){ .lien-suite }
+[Les 41 actus « embarqué » →](themes/embarque.md){ .lien-suite }
 
 ## IA { #ia }
 
+- [La NSA demande de passer « immédiatement » à la cryptographie post-quantique](2026/12/2026-12-03.md#la-nsa-demande-de-passer-immediatement-a-la-cryptographie-post-quantique) <span class="carte-meta">3 déc.</span>
 - [Ce qu'un robot devrait dire de lui-même à un agent IA](2026/11/2026-11-30.md#ce-quun-robot-devrait-dire-de-lui-meme-a-un-agent-ia) <span class="carte-meta">30 nov.</span>
 - [SoftBank finalise le rachat du RAI Institute de Marc Raibert](2026/11/2026-11-29.md#softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert) <span class="carte-meta">29 nov.</span>
 - [Anthropic réécrit son API Messages de Python en Rust : le dur, c'était la vérification](2026/11/2026-11-28.md#anthropic-reecrit-son-api-messages-de-python-en-rust-le-dur-cetait-la-verification) <span class="carte-meta">28 nov.</span>
 - [Gemini Robotics 2.5 : 96 % de réussite en usine, et un banc de « jailbreak » physique](2026/11/2026-11-26.md#gemini-robotics-25-96-de-reussite-en-usine-et-un-banc-de-jailbreak-physique) <span class="carte-meta">26 nov.</span>
 - [Un miroir suffit à faire échouer les politiques de manipulation](2026/11/2026-11-25.md#un-miroir-suffit-a-faire-echouer-les-politiques-de-manipulation) <span class="carte-meta">25 nov.</span>
-- [🔌 Embarqué & tech](2026/11/2026-11-21.md#embarque-tech) <span class="carte-meta">21 nov.</span>
 
-[Les 42 actus « IA » →](themes/ia.md){ .lien-suite }
+[Les 43 actus « IA » →](themes/ia.md){ .lien-suite }
 
 ## spatial { #spatial }
 
@@ -67,14 +67,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## matériel { #materiel }
 
+- [Flottes de robots : le Wi-Fi partagé synchronise les embouteillages](2026/12/2026-12-03.md#flottes-de-robots-le-wi-fi-partage-synchronise-les-embouteillages) <span class="carte-meta">3 déc.</span>
+- [LiDAR dans un couloir : rééquilibrer l'information](2026/12/2026-12-03.md#lidar-dans-un-couloir-reequilibrer-linformation) <span class="carte-meta">3 déc.</span>
 - [Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau](2026/12/2026-12-02.md#un-adaptateur-poe-qui-transforme-une-camera-usb-en-nud-ros-2-reseau) <span class="carte-meta">2 déc.</span>
 - [Proception Pro-1 : un robot de recherche construit autour des mains](2026/12/2026-12-02.md#proception-pro-1-un-robot-de-recherche-construit-autour-des-mains) <span class="carte-meta">2 déc.</span>
 - [Achat de lidar : tous les Ouster Rev 8 ne voient pas en couleur](2026/12/2026-12-02.md#achat-de-lidar-tous-les-ouster-rev-8-ne-voient-pas-en-couleur) <span class="carte-meta">2 déc.</span>
 - [ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2 Jazzy)](2026/12/2026-12-01.md#ros-fairy-une-dashcam-pour-les-missions-terrain-ros-2-jazzy) <span class="carte-meta">1er déc.</span>
-- [Pourquoi un humanoïde a besoin de capteurs d'effort, et comment les lire](2026/12/2026-12-01.md#pourquoi-un-humanoide-a-besoin-de-capteurs-deffort-et-comment-les-lire) <span class="carte-meta">1er déc.</span>
-- [pico6502 : un RP2350B qui remplace un vrai 6502 sur son support](2026/11/2026-11-30.md#pico6502-un-rp2350b-qui-remplace-un-vrai-6502-sur-son-support) <span class="carte-meta">30 nov.</span>
 
-[Les 58 actus « matériel » →](themes/materiel.md){ .lien-suite }
+[Les 60 actus « matériel » →](themes/materiel.md){ .lien-suite }
 
 ## open source { #open-source }
 
@@ -89,36 +89,36 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## sécurité { #securite }
 
+- [WireGuard prépare une v2](2026/12/2026-12-03.md#wireguard-prepare-une-v2) <span class="carte-meta">3 déc.</span>
 - [Des modèles GGUF piégés sur Hugging Face : plus de 2 400 téléchargements](2026/11/2026-11-29.md#des-modeles-gguf-pieges-sur-hugging-face-plus-de-2-400-telechargements) <span class="carte-meta">29 nov.</span>
 - [Ramp Autonomy : un AMR chargé sur une rampe avec Nav2 MPPI](2026/11/2026-11-27.md#ramp-autonomy-un-amr-charge-sur-une-rampe-avec-nav2-mppi) <span class="carte-meta">27 nov.</span>
 - [Une panne d'Outlook, 15 personnes intoxiquées au chlore](2026/11/2026-11-16.md#une-panne-doutlook-15-personnes-intoxiquees-au-chlore) <span class="carte-meta">16 nov.</span>
 - [Applications « vibe-codées » : des données sensibles accessibles sans connexion](2026/11/2026-11-15.md#applications-vibe-codees-des-donnees-sensibles-accessibles-sans-connexion) <span class="carte-meta">15 nov.</span>
 - [Retour d'expérience : la fausse alerte incendie qui a failli noyer un datacenter](2026/11/2026-11-12.md#retour-dexperience-la-fausse-alerte-incendie-qui-a-failli-noyer-un-datacenter) <span class="carte-meta">12 nov.</span>
-- [Thinking Machines sort Inkling 2 Small](2026/11/2026-11-06.md#thinking-machines-sort-inkling-2-small) <span class="carte-meta">6 nov.</span>
 
-[Les 14 actus « sécurité » →](themes/securite.md){ .lien-suite }
+[Les 15 actus « sécurité » →](themes/securite.md){ .lien-suite }
 
 ## recherche { #recherche }
 
+- [LeBox : un banc de test qui se remet à zéro tout seul](2026/12/2026-12-03.md#lebox-un-banc-de-test-qui-se-remet-a-zero-tout-seul) <span class="carte-meta">3 déc.</span>
 - [Caméras de profondeur et imitation : les trous coûtent plus que le bruit](2026/11/2026-11-26.md#cameras-de-profondeur-et-imitation-les-trous-coutent-plus-que-le-bruit) <span class="carte-meta">26 nov.</span>
 - [Une profondeur monoculaire à 27 i/s sur Raspberry Pi 5 + Hailo-8L](2026/11/2026-11-25.md#une-profondeur-monoculaire-a-27-is-sur-raspberry-pi-5-hailo-8l) <span class="carte-meta">25 nov.</span>
 - [Rendre une application ROS 2 déterministe, et la simuler plus vite](2026/11/2026-11-23.md#rendre-une-application-ros-2-deterministe-et-la-simuler-plus-vite) <span class="carte-meta">23 nov.</span>
 - [OpenRing : zéro interblocage pour des AGV sur voies à sens unique](2026/11/2026-11-23.md#openring-zero-interblocage-pour-des-agv-sur-voies-a-sens-unique) <span class="carte-meta">23 nov.</span>
 - [Instant-LIVO : odométrie LiDAR-inertielle-visuelle légère](2026/11/2026-11-23.md#instant-livo-odometrie-lidar-inertielle-visuelle-legere) <span class="carte-meta">23 nov.</span>
-- [Fauteuil roulant téléopéré : une architecture de sûreté bien documentée](2026/11/2026-11-17.md#fauteuil-roulant-teleopere-une-architecture-de-surete-bien-documentee) <span class="carte-meta">17 nov.</span>
 
-[Les 23 actus « recherche » →](themes/recherche.md){ .lien-suite }
+[Les 24 actus « recherche » →](themes/recherche.md){ .lien-suite }
 
 ## concept { #concept }
 
+- [Concept du jour : l'échange de clés hybride](2026/12/2026-12-03.md#concept-du-jour-lechange-de-cles-hybride) <span class="carte-meta">3 déc.</span>
 - [Concept du jour : LD_PRELOAD (l'interposition de bibliothèque)](2026/12/2026-12-02.md#concept-du-jour-ldpreload-linterposition-de-bibliotheque) <span class="carte-meta">2 déc.</span>
 - [💡 Concept du jour : la mesure ratiométrique](2026/12/2026-12-01.md#concept-du-jour-la-mesure-ratiometrique) <span class="carte-meta">1er déc.</span>
 - [💡 Concept du jour : la translation de niveaux logiques](2026/11/2026-11-30.md#concept-du-jour-la-translation-de-niveaux-logiques) <span class="carte-meta">30 nov.</span>
 - [💡 Concept du jour : la puce nue (WLCSP)](2026/11/2026-11-29.md#concept-du-jour-la-puce-nue-wlcsp) <span class="carte-meta">29 nov.</span>
 - [💡 Concept du jour : le « shadowing » (trafic miroir)](2026/11/2026-11-28.md#concept-du-jour-le-shadowing-trafic-miroir) <span class="carte-meta">28 nov.</span>
-- [💡 Concept du jour : le tampon de gigue (jitter buffer)](2026/11/2026-11-27.md#concept-du-jour-le-tampon-de-gigue-jitter-buffer) <span class="carte-meta">27 nov.</span>
 
-[Les 36 actus « concept » →](themes/concept.md){ .lien-suite }
+[Les 37 actus « concept » →](themes/concept.md){ .lien-suite }
 
 ## tech { #tech }
 

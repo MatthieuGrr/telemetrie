@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-38 veilles et 228 actus, de la plus récente à la plus ancienne.
+39 veilles et 236 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Jeudi 3 décembre 2026**](2026/12/2026-12-03.md) <span class="carte-meta">8 actus</span>  
+La NSA demande de passer « immédiatement » à la cryptographie… · Comment lire cet avis (Filippo Valsorda) · WireGuard prépare une v2 · Flottes de robots : le Wi-Fi partagé synchronise les embouteillages · Humanoïde fait maison : ce qui compte pour le sim-to-real · LiDAR dans un couloir : rééquilibrer l'information · LeBox : un banc de test qui se remet à zéro tout seul
 
 [**Mercredi 2 décembre 2026**](2026/12/2026-12-02.md) <span class="carte-meta">6 actus</span>  
 ros2_pulse 0.9 : la fréquence de tous les topics, sans s'abonner · ROS 2 Kilted Kaiju est en fin de vie · Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau · Proception Pro-1 : un robot de recherche construit autour des mains · Achat de lidar : tous les Ouster Rev 8 ne voient pas en couleur

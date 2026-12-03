@@ -8,9 +8,14 @@ search:
 
 # embarqué
 
-39 actus sur ce thème · [tous les thèmes](../tags.md)
+41 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [Comment lire cet avis (Filippo Valsorda)](../2026/12/2026-12-03.md#comment-lire-cet-avis-filippo-valsorda) <span class="carte-meta">3 déc.</span>
+- [Humanoïde fait maison : ce qui compte pour le sim-to-real](../2026/12/2026-12-03.md#humanoide-fait-maison-ce-qui-compte-pour-le-sim-to-real) <span class="carte-meta">3 déc.</span>
 
 ## Novembre 2026
 

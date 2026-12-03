@@ -8,12 +8,14 @@ search:
 
 # matériel
 
-58 actus sur ce thème · [tous les thèmes](../tags.md)
+60 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Flottes de robots : le Wi-Fi partagé synchronise les embouteillages](../2026/12/2026-12-03.md#flottes-de-robots-le-wi-fi-partage-synchronise-les-embouteillages) <span class="carte-meta">3 déc.</span>
+- [LiDAR dans un couloir : rééquilibrer l'information](../2026/12/2026-12-03.md#lidar-dans-un-couloir-reequilibrer-linformation) <span class="carte-meta">3 déc.</span>
 - [Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau](../2026/12/2026-12-02.md#un-adaptateur-poe-qui-transforme-une-camera-usb-en-nud-ros-2-reseau) <span class="carte-meta">2 déc.</span>
 - [Proception Pro-1 : un robot de recherche construit autour des mains](../2026/12/2026-12-02.md#proception-pro-1-un-robot-de-recherche-construit-autour-des-mains) <span class="carte-meta">2 déc.</span>
 - [Achat de lidar : tous les Ouster Rev 8 ne voient pas en couleur](../2026/12/2026-12-02.md#achat-de-lidar-tous-les-ouster-rev-8-ne-voient-pas-en-couleur) <span class="carte-meta">2 déc.</span>

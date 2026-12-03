@@ -8,9 +8,13 @@ search:
 
 # sécurité
 
-14 actus sur ce thème · [tous les thèmes](../tags.md)
+15 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [WireGuard prépare une v2](../2026/12/2026-12-03.md#wireguard-prepare-une-v2) <span class="carte-meta">3 déc.</span>
 
 ## Novembre 2026
 

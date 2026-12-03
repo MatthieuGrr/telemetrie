@@ -8,9 +8,13 @@ search:
 
 # IA
 
-42 actus sur ce thème · [tous les thèmes](../tags.md)
+43 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [La NSA demande de passer « immédiatement » à la cryptographie post-quantique](../2026/12/2026-12-03.md#la-nsa-demande-de-passer-immediatement-a-la-cryptographie-post-quantique) <span class="carte-meta">3 déc.</span>
 
 ## Novembre 2026
 

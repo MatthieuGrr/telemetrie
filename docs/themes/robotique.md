@@ -8,12 +8,16 @@ search:
 
 # robotique
 
-113 actus sur ce thème · [tous les thèmes](../tags.md)
+117 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Flottes de robots : le Wi-Fi partagé synchronise les embouteillages](../2026/12/2026-12-03.md#flottes-de-robots-le-wi-fi-partage-synchronise-les-embouteillages) <span class="carte-meta">3 déc.</span>
+- [Humanoïde fait maison : ce qui compte pour le sim-to-real](../2026/12/2026-12-03.md#humanoide-fait-maison-ce-qui-compte-pour-le-sim-to-real) <span class="carte-meta">3 déc.</span>
+- [LiDAR dans un couloir : rééquilibrer l'information](../2026/12/2026-12-03.md#lidar-dans-un-couloir-reequilibrer-linformation) <span class="carte-meta">3 déc.</span>
+- [LeBox : un banc de test qui se remet à zéro tout seul](../2026/12/2026-12-03.md#lebox-un-banc-de-test-qui-se-remet-a-zero-tout-seul) <span class="carte-meta">3 déc.</span>
 - [ros2_pulse 0.9 : la fréquence de tous les topics, sans s'abonner](../2026/12/2026-12-02.md#ros2pulse-09-la-frequence-de-tous-les-topics-sans-sabonner) <span class="carte-meta">2 déc.</span>
 - [ROS 2 Kilted Kaiju est en fin de vie](../2026/12/2026-12-02.md#ros-2-kilted-kaiju-est-en-fin-de-vie) <span class="carte-meta">2 déc.</span>
 - [Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau](../2026/12/2026-12-02.md#un-adaptateur-poe-qui-transforme-une-camera-usb-en-nud-ros-2-reseau) <span class="carte-meta">2 déc.</span>

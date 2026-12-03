@@ -6,7 +6,45 @@
 <link rel="self" href="https://telemetrie.georger.ovh/feed.xml"/>
 <id>https://telemetrie.georger.ovh/</id>
 <author><name>Télémétrie</name></author>
-<updated>2026-12-02T06:00:00Z</updated>
+<updated>2026-12-03T06:00:00Z</updated>
+<entry>
+<title>Veille du jeudi 3 décembre 2026</title>
+<link href="https://telemetrie.georger.ovh/2026/12/2026-12-03/"/>
+<id>https://telemetrie.georger.ovh/2026/12/2026-12-03/</id>
+<published>2026-12-03T06:00:00Z</published>
+<updated>2026-12-03T06:00:00Z</updated>
+<category term="robotique"/>
+<category term="embarqué"/>
+<category term="matériel"/>
+<category term="IA"/>
+<category term="sécurité"/>
+<category term="recherche"/>
+<category term="concept"/>
+<summary>La NSA demande de passer « immédiatement » à la cryptographie post-quantique · Comment lire cet avis (Filippo Valsorda) · WireGuard prépare une v2 · Flottes de robots : le Wi-Fi partagé synchronise les embouteillages · Humanoïde fait maison : ce qui compte pour le sim-to-real · LiDAR dans un couloir : rééquilibrer l&#x27;information · LeBox : un banc de test qui se remet à zéro tout seul · Concept du jour : l&#x27;échange de clés hybride</summary>
+<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-03/#la-nsa-demande-de-passer-immediatement-a-la-cryptographie-post-quantique&quot;&gt;La NSA demande de passer « immédiatement » à la cryptographie post-quantique&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Le 1er décembre, la NSA, la CISA et l&#x27;ONCD ont publié un avis inhabituellement pressant : accélérer tout de suite la migration vers ML-KEM (échange de clés) et ML-DSA (signatures). Le texte précise que des entreprises d&#x27;IA de pointe ont signalé au gouvernement américain des « découvertes récentes » touchant certains systèmes cryptographiques en service. L&#x27;avis demande d&#x27;inventorier les courbes elliptiques autres que P-384/P-521 et EdDSA, et autorise même l&#x27;échange hybride X25519MLKEM768 pour aller vite.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/&quot;&gt;nsa.gov&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-03/#comment-lire-cet-avis-filippo-valsorda&quot;&gt;Comment lire cet avis (Filippo Valsorda)&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Le cryptographe en tire une lecture « entre les lignes » : les courbes de 256 bits (P-256, Curve25519/X25519/Ed25519) seraient cassées ou nettement affaiblies, probablement par une attaque classique et non quantique. RSA et P-384 serviraient au mieux de solution transitoire. Le conseil pratique s&#x27;applique à tout système embarqué : pouvoir mettre à jour sa crypto sur le terrain.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://words.filippo.io/nsa-advisory/&quot;&gt;words.filippo.io&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-03/#wireguard-prepare-une-v2&quot;&gt;WireGuard prépare une v2&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Jason Donenfeld rappelle que la clé pré-partagée de 256 bits de WireGuard ramène la sécurité au chiffrement symétrique ChaCha20, hors de portée de ces attaques. À défaut, on peut faire tourner un échange post-quantique dans le tunnel et injecter le résultat dans cet emplacement. Une version 2 du protocole est à l&#x27;étude, en reconnaissant que les primitives post-quantiques sont bien moins élégantes que les courbes elliptiques.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html&quot;&gt;lists.zx2c4.com&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-03/#flottes-de-robots-le-wi-fi-partage-synchronise-les-embouteillages&quot;&gt;Flottes de robots : le Wi-Fi partagé synchronise les embouteillages&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Quand plusieurs robots partagent un GPU en périphérie, le traitement par lots vide leurs tampons d&#x27;actions au même moment, et tous renvoient leurs images en même temps. En simulation 802.11ax avec huit robots, un ordonnanceur qui suppose un délai réseau fixe affame les robots 28,8 % du temps, alors que le canal n&#x27;est occupé qu&#x27;à 21 %. Les auteurs proposent de désynchroniser les envois en servant d&#x27;abord le robot le plus « affamé ».&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2612.03963&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-03/#humanoide-fait-maison-ce-qui-compte-pour-le-sim-to-real&quot;&gt;Humanoïde fait maison : ce qui compte pour le sim-to-real&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Sur Asimov 1, un humanoïde open source, l&#x27;équipe a écrit firmware et pipeline d&#x27;entraînement de zéro et documente chaque choix d&#x27;interface. Point clé : certains écarts entre simulation et réalité doivent être modélisés explicitement, pas seulement randomisés. Une même politique marche sur trois robots assemblés séparément, sans réglage individuel. Code publié.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2612.03747&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-03/#lidar-dans-un-couloir-reequilibrer-linformation&quot;&gt;LiDAR dans un couloir : rééquilibrer l&#x27;information&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;En recalage point-à-plan, des milliers de normales orientées dans la même direction (murs d&#x27;un couloir) écrasent les rares contraintes dans l&#x27;autre axe, et l&#x27;estimation dérive. La pondération par densité inverse (IDW) donne moins de poids aux directions surreprésentées, sans capteur supplémentaire. Validé sur 16 séquences, en LIO optimisé ou filtré, et en temps réel.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2612.03804&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-03/#lebox-un-banc-de-test-qui-se-remet-a-zero-tout-seul&quot;&gt;LeBox : un banc de test qui se remet à zéro tout seul&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Pour l&#x27;écosystème LeRobot et le bras SO-101, chaque élément manipulable (tuile modulaire) contient le même servo série que le bras. Couple coupé, c&#x27;est une articulation passive ; son codeur absolu donne la vérité terrain pour noter l&#x27;essai ; couple activé, il remet l&#x27;élément en position initiale. Plus besoin d&#x27;un humain pour réinitialiser et juger chaque essai.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2612.02474&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-03/#concept-du-jour-lechange-de-cles-hybride&quot;&gt;Concept du jour : l&#x27;échange de clés hybride&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;On combine deux échanges de clés, un classique (X25519) et un post-quantique (ML-KEM), puis on dérive la clé de session à partir des deux secrets. Un attaquant doit casser les deux pour lire le trafic. C&#x27;est une assurance : si l&#x27;un des algorithmes tombe, l&#x27;autre tient encore. C&#x27;est ce que font déjà TLS dans Chrome et Firefox et OpenSSH par défaut.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Veille du mercredi 2 décembre 2026</title>
 <link href="https://telemetrie.georger.ovh/2026/12/2026-12-02/"/>
@@ -577,36 +615,5 @@
 &lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/10/kicad-10-now-unofficially-runs-in-a-web-browser-or-android/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
 &lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-14/#concept-du-jour-la-synchronisation-materielle-capteurs&quot;&gt;💡 Concept du jour : la synchronisation matérielle capteurs&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;Pour fusionner une image et une mesure d&#x27;IMU, il faut savoir exactement à quel instant chacune a été prise. Un horodatage logiciel (à l&#x27;arrivée sur l&#x27;USB, par exemple) ajoute une latence variable de quelques millisecondes. C&#x27;est assez pour fausser un estimateur VIO lors d&#x27;un mouvement rapide. La solution matérielle consiste à faire générer un signal par la caméra au début de l&#x27;exposition (ou à la déclencher de l&#x27;extérieur) et à capturer ce front sur la même horloge que l&#x27;IMU. Les deux flux partagent alors une base de temps commune, à la microseconde près.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Veille du vendredi 13 novembre 2026</title>
-<link href="https://telemetrie.georger.ovh/2026/11/2026-11-13/"/>
-<id>https://telemetrie.georger.ovh/2026/11/2026-11-13/</id>
-<published>2026-11-13T06:00:00Z</published>
-<updated>2026-11-13T06:00:00Z</updated>
-<category term="robotique"/>
-<category term="embarqué"/>
-<category term="IA"/>
-<category term="logiciel"/>
-<category term="matériel"/>
-<category term="concept"/>
-<summary>ros2ebpf : observer tout le graphe ROS 2 sans toucher aux nœuds · PLEM : des servovariateurs EtherCAT sous ros2_control sur Jetson · RTAB-Map contre ORB-SLAM3 sur Raspberry Pi 5 · Reins : des LLM généralistes pilotent un robot à deux bras · BlinkMimic : un contrôleur de suivi de mouvement pour humanoïde entraîné en 3,4 minutes · 💡 Concept du jour : l&#x27;uprobe eBPF</summary>
-<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-13/#ros2ebpf-observer-tout-le-graphe-ros-2-sans-toucher-aux-nuds&quot;&gt;ros2ebpf : observer tout le graphe ROS 2 sans toucher aux nœuds&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Un mainteneur de ROS 2 publie ros2ebpf : des sondes eBPF accrochées aux fonctions de &lt;code&gt;librmw_implementation.so&lt;/code&gt; (&lt;code&gt;rmw_publish&lt;/code&gt;, &lt;code&gt;rmw_take_with_info&lt;/code&gt;…) comptent chaque publication et chaque réception dans le noyau. Un petit démon exporte ces compteurs vers Prometheus : débits par topic, indicateurs de pertes, histogrammes d&#x27;intervalles entre publications. Pas de recompilation, pas de redémarrage, pas de &lt;code&gt;LD_PRELOAD&lt;/code&gt;, et ça marche sur les paquets Debian de Humble à Rolling, quel que soit le RMW, même dans des conteneurs. Le démon se lance à la demande, car chaque appel sondé coûte un peu.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Sources : &lt;a href=&quot;https://discourse.openrobotics.org/t/ros2ebpf-topic-service-rates-and-drop-indicators-for-every-ros-2-process-on-a-host-via-ebpf-no-rebuild-or-restart/59744&quot;&gt;Open Robotics Discourse&lt;/a&gt;, &lt;a href=&quot;https://github.com/fujitatomoya/ros2ebpf&quot;&gt;GitHub&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-13/#plem-des-servovariateurs-ethercat-sous-ros2control-sur-jetson&quot;&gt;PLEM : des servovariateurs EtherCAT sous ros2_control sur Jetson&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;WIM publie en Apache-2.0 la couche variateurs de PLEM : un fichier YAML par bus, vérifié par &lt;code&gt;plem drive check&lt;/code&gt; avant tout mouvement, puis une boucle temps réel à 1 kHz (PREEMPT_RT, maître IgH) sous ros2_control. Elle gère jusqu&#x27;à 8 axes CiA 402 en position, vitesse ou couple. Leur retour d&#x27;expérience est le plus instructif : l&#x27;option par défaut de la Jetson qui verrouille l&#x27;horloge PTP sur le TSC (nvpps) faisait dériver la synchronisation EtherCAT jusqu&#x27;à 328 µs toutes les 110 s. Une fois l&#x27;option désactivée, la dérive tombe à 3,5 µs.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Sources : &lt;a href=&quot;https://discourse.openrobotics.org/t/plem-drive-layer-v0-11-0-ethercat-cia-402-drives-under-ros2-control-on-jetson-agx-orin-jazzy/59740&quot;&gt;Open Robotics Discourse&lt;/a&gt;, &lt;a href=&quot;https://www.wimcorp.co.kr/tech/en/posts/embedded/jetson-nvpps-ethercat-dc-drift/&quot;&gt;wimcorp.co.kr&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-13/#rtab-map-contre-orb-slam3-sur-raspberry-pi-5&quot;&gt;RTAB-Map contre ORB-SLAM3 sur Raspberry Pi 5&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Un banc d&#x27;essai mesure le temps par image, la mémoire, le CPU et la température des deux SLAM RGB-D sur Pi 5. Avec un traitement à chaque image, RTAB-Map met 150 à 462 ms par image, contre 26 à 62 ms pour ORB-SLAM3. Le coût vient du graphe de poses, qui grossit sans limite par défaut. Côté méthode, l&#x27;erreur de trajectoire varie jusqu&#x27;à 27 % entre deux exécutions identiques : une seule exécution ne suffit pas à départager deux SLAM. Et une exécution qui perd le suivi affiche une erreur plus faible sur les poses qui lui restent.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.16472&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-13/#reins-des-llm-generalistes-pilotent-un-robot-a-deux-bras&quot;&gt;Reins : des LLM généralistes pilotent un robot à deux bras&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Ce harnais donne à un modèle du commerce des outils de perception 3D et des actions atomiques qui signalent contact et prise. Chaque action porte une condition à vérifier, et l&#x27;enchaînement s&#x27;arrête à la première qui échoue. Une seconde instance du modèle surveille les caméras en continu et décrit ce qui a changé pendant que la première réfléchit. Sans code propre à la tâche, le taux de réussite atteint 88 % sur cinq tâches réelles de longue durée. Sans le harnais, le même modèle échoue à chaque partie de bonneteau.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.16632&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-13/#blinkmimic-un-controleur-de-suivi-de-mouvement-pour-humanoide-entraine-en-34-minutes&quot;&gt;BlinkMimic : un contrôleur de suivi de mouvement pour humanoïde entraîné en 3,4 minutes&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Sur un Unitree G1 simulé, une seule politique apprend à reproduire les 40 séquences de mouvement LAFAN1 en 3,4 minutes sur une RTX 4090, contre plusieurs heures habituellement. L&#x27;article décompose le temps d&#x27;entraînement en trois termes : coût d&#x27;une itération, itérations pour apprendre les mouvements, itérations pour éliminer les derniers échecs. Une ablation montre quel terme chaque astuce réduit, par exemple la capture de toute l&#x27;itération en graphe GPU. Le code est publié.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.16422&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-13/#concept-du-jour-luprobe-ebpf&quot;&gt;💡 Concept du jour : l&#x27;uprobe eBPF&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;eBPF permet de charger de petits programmes vérifiés dans le noyau Linux. Une uprobe en est un usage : elle accroche un de ces programmes à l&#x27;entrée d&#x27;une fonction d&#x27;une bibliothèque en espace utilisateur. À chaque appel de cette fonction, dans n&#x27;importe quel processus qui charge la bibliothèque, le noyau exécute le programme. Celui-ci incrémente par exemple un compteur dans une table partagée (une « map »). On instrumente ainsi un binaire déjà compilé sans le modifier, ce que fait ros2ebpf. Chaque appel coûte un aller-retour vers le noyau, donc on active l&#x27;uprobe pour diagnostiquer, pas en permanence.&lt;/p&gt;</content>
 </entry>
 </feed>
