@@ -8,12 +8,13 @@ search:
 
 # embarqué
 
-41 actus sur ce thème · [tous les thèmes](../tags.md)
+42 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [PalmEV : un drone de la taille d'une paume, piloté par caméra événementielle](../2026/12/2026-12-04.md#palmev-un-drone-de-la-taille-dune-paume-pilote-par-camera-evenementielle) <span class="carte-meta">4 déc.</span>
 - [Comment lire cet avis (Filippo Valsorda)](../2026/12/2026-12-03.md#comment-lire-cet-avis-filippo-valsorda) <span class="carte-meta">3 déc.</span>
 - [Humanoïde fait maison : ce qui compte pour le sim-to-real](../2026/12/2026-12-03.md#humanoide-fait-maison-ce-qui-compte-pour-le-sim-to-real) <span class="carte-meta">3 déc.</span>
 

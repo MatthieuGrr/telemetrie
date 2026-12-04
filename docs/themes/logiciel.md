@@ -8,12 +8,14 @@ search:
 
 # logiciel
 
-33 actus sur ce thème · [tous les thèmes](../tags.md)
+35 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Images et nuages de points en mémoire partagée, sans toucher au DDS](../2026/12/2026-12-04.md#images-et-nuages-de-points-en-memoire-partagee-sans-toucher-au-dds) <span class="carte-meta">4 déc.</span>
+- [REP 159 : des distributions ROS qui en étendent d'autres](../2026/12/2026-12-04.md#rep-159-des-distributions-ros-qui-en-etendent-dautres) <span class="carte-meta">4 déc.</span>
 - [La Chine soumet à licence l'export de robots à pattes, d'articulations et de mains](../2026/12/2026-12-01.md#la-chine-soumet-a-licence-lexport-de-robots-a-pattes-darticulations-et-de-mains) <span class="carte-meta">1er déc.</span>
 - [Linux : un débit TCP qui s'effondre à cause d'une cgroup… sans aucune limite mémoire](../2026/12/2026-12-01.md#linux-un-debit-tcp-qui-seffondre-a-cause-dune-cgroup-sans-aucune-limite-memoire) <span class="carte-meta">1er déc.</span>
 

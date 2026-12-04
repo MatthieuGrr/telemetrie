@@ -6,7 +6,41 @@
 <link rel="self" href="https://telemetrie.georger.ovh/feed.xml"/>
 <id>https://telemetrie.georger.ovh/</id>
 <author><name>Télémétrie</name></author>
-<updated>2026-12-03T06:00:00Z</updated>
+<updated>2026-12-04T06:00:00Z</updated>
+<entry>
+<title>Veille du vendredi 4 décembre 2026</title>
+<link href="https://telemetrie.georger.ovh/2026/12/2026-12-04/"/>
+<id>https://telemetrie.georger.ovh/2026/12/2026-12-04/</id>
+<published>2026-12-04T06:00:00Z</published>
+<updated>2026-12-04T06:00:00Z</updated>
+<category term="robotique"/>
+<category term="logiciel"/>
+<category term="embarqué"/>
+<category term="open source"/>
+<category term="recherche"/>
+<category term="concept"/>
+<summary>Images et nuages de points en mémoire partagée, sans toucher au DDS · REP 159 : des distributions ROS qui en étendent d&#x27;autres · Robot Monitor : un diagnostic ROS 2 en une commande · PalmEV : un drone de la taille d&#x27;une paume, piloté par caméra événementielle · Wand3D : le bras retrouve lui-même sa caméra déplacée · RealSense rachetée par Cognex · Concept du jour : le seqlock (verrou par numéro de séquence)</summary>
+<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-04/#images-et-nuages-de-points-en-memoire-partagee-sans-toucher-au-dds&quot;&gt;Images et nuages de points en mémoire partagée, sans toucher au DDS&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;ros2_shm_sensor_transport fait passer les gros messages (images, nuages de points) par un tampon circulaire en mémoire partagée POSIX, tandis qu&#x27;un petit message ROS de métadonnées (nom du segment, case, taille, numéro de séquence) circule normalement sur un sous-topic &lt;code&gt;_shm&lt;/code&gt;.&lt;/li&gt;&lt;li&gt;L&#x27;intérêt : on garde le middleware ROS habituel, y compris entre plusieurs machines, sans dépendre des réglages de mémoire partagée propres à un DDS. Le lecteur relit le numéro de séquence avant et après sa copie et jette l&#x27;image si le producteur l&#x27;a écrasée entre-temps (voir le concept du jour). C++ et Python, benchmarks fournis.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Sources : &lt;a href=&quot;https://discourse.openrobotics.org/t/shared-memory-transport-for-ros-2-images-and-point-clouds/60535&quot;&gt;Open Robotics Discourse&lt;/a&gt;, &lt;a href=&quot;https://github.com/Maik13579/ros2_shm_sensor_transport&quot;&gt;GitHub&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-04/#rep-159-des-distributions-ros-qui-en-etendent-dautres&quot;&gt;REP 159 : des distributions ROS qui en étendent d&#x27;autres&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Open Robotics soumet aux commentaires un projet de REP permettant à une « rosdistro » d&#x27;en étendre une autre. Le but : que Gazebo et ROS partagent le même buildfarm, supprimer des imports manuels et des paquets « vendor », et permettre à une entreprise de bâtir sa propre extension de la distribution publique, avec son propre calendrier.&lt;/li&gt;&lt;li&gt;Une brique d&#x27;infrastructure discrète mais structurante pour qui empaquette et distribue du logiciel robotique.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/rfc-draft-rep-159-rosdistro-extensions/60557&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-04/#robot-monitor-un-diagnostic-ros-2-en-une-commande&quot;&gt;Robot Monitor : un diagnostic ROS 2 en une commande&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Outil open source (Apache-2.0) qui tourne sur le robot et affiche dans le navigateur ce qui cloche : QoS incompatibles, noms de topics mal tapés, topics qui ralentissent par rapport à un débit appris, nœud qui sature un cœur, TF à deux parents, dérive d&#x27;horloge entre machines, sous-tension d&#x27;un Pi.&lt;/li&gt;&lt;li&gt;Les premiers retours rappellent un piège : s&#x27;abonner à tous les topics coûte cher en bande passante sur un vrai robot.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/robot-monitor-see-what-your-ros-2-robot-is-really-doing-in-one-command-open-source-zero-config/60542&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-04/#palmev-un-drone-de-la-taille-dune-paume-pilote-par-camera-evenementielle&quot;&gt;PalmEV : un drone de la taille d&#x27;une paume, piloté par caméra événementielle&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Une caméra à événements Prophesee GENX320 et une carte microcontrôleur avec NPU (OpenMV Cam N6) estiment la profondeur à environ 10 Hz, entièrement à bord ; le drone tourne simplement vers la zone la plus profonde. 100 % de réussite dans des virages de couloir de 45 à 135°.&lt;/li&gt;&lt;li&gt;Une démonstration concrète de vision embarquée sur MCU sous contrainte de taille, de poids et d&#x27;énergie.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2612.05193&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-04/#wand3d-le-bras-retrouve-lui-meme-sa-camera-deplacee&quot;&gt;Wand3D : le bras retrouve lui-même sa caméra déplacée&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Quand on déplace la caméra externe d&#x27;un poste, une politique de manipulation apprise s&#x27;effondre. Wand3D fait balayer le bras devant la caméra pour en retrouver la pose, puis projette les images dans une grille 3D liée au repère du robot : la politique fonctionne sans réentraînement (72,8 % de réussite sur 40 placements inédits, en simulation).&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2612.04817&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-04/#realsense-rachetee-par-cognex&quot;&gt;RealSense rachetée par Cognex&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;17 mois après sa sortie d&#x27;Intel, le fabricant de caméras de profondeur passe chez Cognex (environ 500 M$), spécialiste de la vision industrielle, et renonce à son projet d&#x27;introduction en bourse. Cognex s&#x27;ouvre ainsi la perception pour la robotique mobile ; reste à voir ce que deviendra la feuille de route des caméras.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/&quot;&gt;The Robot Report&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-04/#concept-du-jour-le-seqlock-verrou-par-numero-de-sequence&quot;&gt;Concept du jour : le seqlock (verrou par numéro de séquence)&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Comment lire une donnée qu&#x27;un autre processus peut réécrire à tout moment, sans verrou qui bloquerait l&#x27;écrivain ? L&#x27;écrivain incrémente un compteur avant d&#x27;écrire (il devient impair) et après (il redevient pair). Le lecteur lit le compteur, copie la donnée, relit le compteur : s&#x27;il a changé ou s&#x27;il était impair, la copie est peut-être corrompue et il recommence (ou abandonne).&lt;/li&gt;&lt;li&gt;L&#x27;écrivain n&#x27;attend jamais : idéal pour un capteur rapide et des lecteurs lents. Le noyau Linux l&#x27;utilise pour l&#x27;heure système, et c&#x27;est exactement le mécanisme du transport en mémoire partagée ci-dessus.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
 <entry>
 <title>Veille du jeudi 3 décembre 2026</title>
 <link href="https://telemetrie.georger.ovh/2026/12/2026-12-03/"/>
@@ -583,37 +617,5 @@
 &lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.crissyfield.de/research/lovable-en/&quot;&gt;crissyfield.de&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
 &lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-15/#concept-du-jour-lobservateur-de-moment&quot;&gt;💡 Concept du jour : l&#x27;observateur de moment&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;Pour estimer une force extérieure sur un bras, on pourrait dériver deux fois la position pour obtenir l&#x27;accélération, mais le résultat est très bruité. L&#x27;observateur de moment compare plutôt le moment généralisé du bras (masse × vitesse, articulation par articulation) avec ce que les couples moteurs, la gravité et la dynamique connue auraient dû produire. L&#x27;écart, filtré, converge vers le couple dû au contact extérieur. Il suffit des encodeurs et des couples moteurs, sans accéléromètre ni capteur d&#x27;effort : c&#x27;est la base de la détection de collision sur beaucoup de cobots, et c&#x27;est ce qu&#x27;utilise FORGE ci-dessus.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Veille du samedi 14 novembre 2026</title>
-<link href="https://telemetrie.georger.ovh/2026/11/2026-11-14/"/>
-<id>https://telemetrie.georger.ovh/2026/11/2026-11-14/</id>
-<published>2026-11-14T06:00:00Z</published>
-<updated>2026-11-14T06:00:00Z</updated>
-<category term="robotique"/>
-<category term="IA"/>
-<category term="matériel"/>
-<category term="embarqué"/>
-<category term="open source"/>
-<category term="recherche"/>
-<category term="concept"/>
-<summary>RoboBaton Neo : un module VIO de 15,5 g synchronisé en matériel · FlexiTac : la peau tactile open source à 2,5 $ la pièce · Berkeley : des agents IA qui programment des cellules robotisées · InneR : rendre l&#x27;apprentissage par imitation moins fragile · KiCad 10 dans le navigateur · 💡 Concept du jour : la synchronisation matérielle capteurs</summary>
-<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-14/#robobaton-neo-un-module-vio-de-155-g-synchronise-en-materiel&quot;&gt;RoboBaton Neo : un module VIO de 15,5 g synchronisé en matériel&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Une équipe présente un module d&#x27;odométrie visuelle-inertielle monoculaire de 40 × 20 mm, 0,6 W en pointe (3,3–5 V), pensé pour les micro-drones de moins de 250 g. Le point intéressant est le connecteur SH1.0 6 broches : sortie EXPOSURE_OUT, entrée TRIGGER_IN (1,8 V) et UART vers PX4/ArduPilot. Caméra et IMU sont horodatées sur la même horloge au lieu de passer par l&#x27;USB. Sur EuRoC, l&#x27;erreur relative va de 0,26 % à 0,67 % selon la séquence. L&#x27;estimateur embarqué est un EKF avec des points d&#x27;intérêt de type ORB. L&#x27;auteur demande à la communauté si elle préfère recevoir l&#x27;odométrie toute faite ou les données brutes.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/building-a-15-5g-monocular-vio-module-robobaton-neo-hardware-sync-0-6w-power-and-euroc-benchmarks/59731&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-14/#flexitac-la-peau-tactile-open-source-a-25-la-piece&quot;&gt;FlexiTac : la peau tactile open source à 2,5 $ la pièce&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Présenté à CoRL 2026 par Columbia, FlexiTac est un capteur tactile matriciel souple. La V2 est sur circuit flexible : grille de 2 mm, 32 × 12 taxels, environ 3 minutes de fabrication. La lecture se fait avec une simple Arduino Nano et une carte d&#x27;interface. Le projet fournit aussi une simulation tactile dans Isaac Sim.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://flexitac.github.io/&quot;&gt;flexitac.github.io&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-14/#berkeley-des-agents-ia-qui-programment-des-cellules-robotisees&quot;&gt;Berkeley : des agents IA qui programment des cellules robotisées&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;UC Berkeley et NVIDIA publient Graph-as-Policy (GaP). Le cadre découpe une tâche en briques (perception, planification de saisie, trajectoire sans collision) que des agents LLM génèrent, assemblent puis testent en simulation. Le résultat reste du code lisible et vérifiable par un ingénieur, pas un réseau opaque. Ils publient aussi VABAR, un banc d&#x27;essai de six tâches industrielles (engrenages, insertion et routage de câbles…) construit sur Isaac Lab et Newton.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Sources : &lt;a href=&quot;https://www.therobotreport.com/can-ai-agents-program-industrial-robots-without-training-data-berkeley-says-yes/&quot;&gt;The Robot Report&lt;/a&gt;, &lt;a href=&quot;https://graph-robots.github.io/gap/&quot;&gt;graph-robots.github.io&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-14/#inner-rendre-lapprentissage-par-imitation-moins-fragile&quot;&gt;InneR : rendre l&#x27;apprentissage par imitation moins fragile&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Ce papier propose de régulariser une politique apprise pour qu&#x27;elle réagisse de la même façon à une perturbation, quel que soit l&#x27;état voisin où elle survient. Exemple : si déplacer un objet sans rapport ne change rien à un endroit, cela ne doit rien changer juste à côté non plus. La méthode s&#x27;ajoute à un pipeline existant sans données supplémentaires. Sur un vrai bras, elle fait passer une diffusion policy de 18 % à 57 % de réussite moyenne.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.17159&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-14/#kicad-10-dans-le-navigateur&quot;&gt;KiCad 10 dans le navigateur&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Le projet ZiroEDA, sans lien avec l&#x27;équipe KiCad, traduit KiCad 10.0.6 en TypeScript, fichier par fichier. Éditeur de schéma, éditeur de PCB, routeur interactif et ERC/DRC tournent dans un onglet et lisent les projets KiCad normaux, y compris depuis GitHub. Un autre projet porte KiCad sur Android.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/10/kicad-10-now-unofficially-runs-in-a-web-browser-or-android/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-14/#concept-du-jour-la-synchronisation-materielle-capteurs&quot;&gt;💡 Concept du jour : la synchronisation matérielle capteurs&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Pour fusionner une image et une mesure d&#x27;IMU, il faut savoir exactement à quel instant chacune a été prise. Un horodatage logiciel (à l&#x27;arrivée sur l&#x27;USB, par exemple) ajoute une latence variable de quelques millisecondes. C&#x27;est assez pour fausser un estimateur VIO lors d&#x27;un mouvement rapide. La solution matérielle consiste à faire générer un signal par la caméra au début de l&#x27;exposition (ou à la déclencher de l&#x27;extérieur) et à capturer ce front sur la même horloge que l&#x27;IMU. Les deux flux partagent alors une base de temps commune, à la microseconde près.&lt;/p&gt;</content>
 </entry>
 </feed>

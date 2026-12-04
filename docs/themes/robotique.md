@@ -8,12 +8,18 @@ search:
 
 # robotique
 
-117 actus sur ce thème · [tous les thèmes](../tags.md)
+123 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Images et nuages de points en mémoire partagée, sans toucher au DDS](../2026/12/2026-12-04.md#images-et-nuages-de-points-en-memoire-partagee-sans-toucher-au-dds) <span class="carte-meta">4 déc.</span>
+- [REP 159 : des distributions ROS qui en étendent d'autres](../2026/12/2026-12-04.md#rep-159-des-distributions-ros-qui-en-etendent-dautres) <span class="carte-meta">4 déc.</span>
+- [Robot Monitor : un diagnostic ROS 2 en une commande](../2026/12/2026-12-04.md#robot-monitor-un-diagnostic-ros-2-en-une-commande) <span class="carte-meta">4 déc.</span>
+- [PalmEV : un drone de la taille d'une paume, piloté par caméra événementielle](../2026/12/2026-12-04.md#palmev-un-drone-de-la-taille-dune-paume-pilote-par-camera-evenementielle) <span class="carte-meta">4 déc.</span>
+- [Wand3D : le bras retrouve lui-même sa caméra déplacée](../2026/12/2026-12-04.md#wand3d-le-bras-retrouve-lui-meme-sa-camera-deplacee) <span class="carte-meta">4 déc.</span>
+- [RealSense rachetée par Cognex](../2026/12/2026-12-04.md#realsense-rachetee-par-cognex) <span class="carte-meta">4 déc.</span>
 - [Flottes de robots : le Wi-Fi partagé synchronise les embouteillages](../2026/12/2026-12-03.md#flottes-de-robots-le-wi-fi-partage-synchronise-les-embouteillages) <span class="carte-meta">3 déc.</span>
 - [Humanoïde fait maison : ce qui compte pour le sim-to-real](../2026/12/2026-12-03.md#humanoide-fait-maison-ce-qui-compte-pour-le-sim-to-real) <span class="carte-meta">3 déc.</span>
 - [LiDAR dans un couloir : rééquilibrer l'information](../2026/12/2026-12-03.md#lidar-dans-un-couloir-reequilibrer-linformation) <span class="carte-meta">3 déc.</span>

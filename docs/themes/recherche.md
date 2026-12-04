@@ -8,12 +8,13 @@ search:
 
 # recherche
 
-24 actus sur ce thème · [tous les thèmes](../tags.md)
+25 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Wand3D : le bras retrouve lui-même sa caméra déplacée](../2026/12/2026-12-04.md#wand3d-le-bras-retrouve-lui-meme-sa-camera-deplacee) <span class="carte-meta">4 déc.</span>
 - [LeBox : un banc de test qui se remet à zéro tout seul](../2026/12/2026-12-03.md#lebox-un-banc-de-test-qui-se-remet-a-zero-tout-seul) <span class="carte-meta">3 déc.</span>
 
 ## Novembre 2026
