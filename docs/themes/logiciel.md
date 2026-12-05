@@ -8,12 +8,13 @@ search:
 
 # logiciel
 
-35 actus sur ce thème · [tous les thèmes](../tags.md)
+36 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [BetterSPICE : simuler le circuit ET le firmware du microcontrôleur](../2026/12/2026-12-05.md#betterspice-simuler-le-circuit-et-le-firmware-du-microcontroleur) <span class="carte-meta">5 déc.</span>
 - [Images et nuages de points en mémoire partagée, sans toucher au DDS](../2026/12/2026-12-04.md#images-et-nuages-de-points-en-memoire-partagee-sans-toucher-au-dds) <span class="carte-meta">4 déc.</span>
 - [REP 159 : des distributions ROS qui en étendent d'autres](../2026/12/2026-12-04.md#rep-159-des-distributions-ros-qui-en-etendent-dautres) <span class="carte-meta">4 déc.</span>
 - [La Chine soumet à licence l'export de robots à pattes, d'articulations et de mains](../2026/12/2026-12-01.md#la-chine-soumet-a-licence-lexport-de-robots-a-pattes-darticulations-et-de-mains) <span class="carte-meta">1er déc.</span>

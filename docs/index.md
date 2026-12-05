@@ -15,92 +15,94 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-04.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-05.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Vendredi 4 décembre 2026](2026/12/2026-12-04.md) { .jour }
+## [Samedi 5 décembre 2026](2026/12/2026-12-05.md) { .jour }
 
 **7 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Images et nuages de points en mémoire partagée, sans toucher au DDS { #images-et-nuages-de-points-en-memoire-partagee-sans-toucher-au-dds data-fav="2026/12/2026-12-04/#images-et-nuages-de-points-en-memoire-partagee-sans-toucher-au-dds" }
+### NavRl : qui passe en premier quand plusieurs flottes partagent un couloir { #navrl-qui-passe-en-premier-quand-plusieurs-flottes-partagent-un-couloir data-fav="2026/12/2026-12-05/#navrl-qui-passe-en-premier-quand-plusieurs-flottes-partagent-un-couloir" }
 
-- ros2_shm_sensor_transport fait passer les gros messages (images, nuages de points) par un tampon circulaire en mémoire partagée POSIX, tandis qu'un petit message ROS de métadonnées (nom du segment, case, taille, numéro de séquence) circule normalement sur un sous-topic `_shm`.
-- L'intérêt : on garde le middleware ROS habituel, y compris entre plusieurs machines, sans dépendre des réglages de mémoire partagée propres à un DDS. Le lecteur relit le numéro de séquence avant et après sa copie et jette l'image si le producteur l'a écrasée entre-temps (voir le concept du jour). C++ et Python, benchmarks fournis.
+- Une couche apprise s'insère entre Nav2 et la base de chaque robot et décide, pour ce robot seul, d'avancer, céder, reculer ou s'écarter. Nav2 reste inchangé et il n'y a pas de serveur central.
+- La différence avec Open-RMF et la plupart des travaux : l'entraînement suppose des robots hétérogènes (tailles, vitesses), 15 % de robots qui ne coopèrent pas du tout et jusqu'à 30 % de messages perdus. Dans Gazebo, 4 robots face à face dans un couloir de 1,1 m : 0 mission sur 10 avec Nav2 seul, 9 sur 10 avec NavRl. Code et politiques pré-entraînées fournis, démo de 3 minutes sur CPU.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/shared-memory-transport-for-ros-2-images-and-point-clouds/60535){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/Maik13579/ros2_shm_sensor_transport){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/navrl-who-goes-first-when-fleets-share-corridors/60583){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### REP 159 : des distributions ROS qui en étendent d'autres { #rep-159-des-distributions-ros-qui-en-etendent-dautres data-fav="2026/12/2026-12-04/#rep-159-des-distributions-ros-qui-en-etendent-dautres" }
+### ROS 2 : une politique de gestion des exceptions dans l'executor ? { #ros-2-une-politique-de-gestion-des-exceptions-dans-lexecutor data-fav="2026/12/2026-12-05/#ros-2-une-politique-de-gestion-des-exceptions-dans-lexecutor" }
 
-- Open Robotics soumet aux commentaires un projet de REP permettant à une « rosdistro » d'en étendre une autre. Le but : que Gazebo et ROS partagent le même buildfarm, supprimer des imports manuels et des paquets « vendor », et permettre à une entreprise de bâtir sa propre extension de la distribution publique, avec son propre calendrier.
-- Une brique d'infrastructure discrète mais structurante pour qui empaquette et distribue du logiciel robotique.
+- Point de départ : un ticket de message_filters où un message avec un horodatage invalide lève une exception qui fait tomber tout le pipeline du robot. Aujourd'hui, les options sont de filtrer chaque flux en entrée ou d'entourer `spin()` d'un try/catch.
+- La proposition : déclarer, à la création du nœud ou de l'executor, une politique (ignorer, journaliser, relancer, arrêter) qui intercepte les exceptions des callbacks. Bonne discussion de conception, notamment sur le niveau où la placer : un executor fait tourner plusieurs nœuds qui n'ont pas forcément les mêmes besoins.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/rfc-draft-rep-159-rosdistro-extensions/60557){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/why-not-add-some-kind-of-exception-handling-policy-to-rclcpp-and-rclpy-executoris/60530){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Robot Monitor : un diagnostic ROS 2 en une commande { #robot-monitor-un-diagnostic-ros-2-en-une-commande data-fav="2026/12/2026-12-04/#robot-monitor-un-diagnostic-ros-2-en-une-commande" }
+### Primvaria : des objets « difficiles » pour la simulation, tous différents { #primvaria-des-objets-difficiles-pour-la-simulation-tous-differents data-fav="2026/12/2026-12-05/#primvaria-des-objets-difficiles-pour-la-simulation-tous-differents" }
 
-- Outil open source (Apache-2.0) qui tourne sur le robot et affiche dans le navigateur ce qui cloche : QoS incompatibles, noms de topics mal tapés, topics qui ralentissent par rapport à un débit appris, nœud qui sature un cœur, TF à deux parents, dérive d'horloge entre machines, sous-tension d'un Pi.
-- Les premiers retours rappellent un piège : s'abonner à tous les topics coûte cher en bande passante sur un vrai robot.
+- Générateur open source (MIT) de modèles OpenUSD avec physique pour ce que les robots manipulent mal : câbles et leurs connecteurs (USB-C, RJ45, M12…), visserie ISO, tissus, matériaux granulaires. Chaque fichier est une instance unique : dimensions, raideur, frottement et usure sont tirés dans des tolérances publiées, et les valeurs tirées sont livrées avec le fichier.
+- Couches pour MuJoCo et Newton, export optionnel vers Isaac Sim ; le site précise ce qui est testé et ce qui ne l'est pas encore. Une bonne application de la « domain randomization » au niveau des objets.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/robot-monitor-see-what-your-ros-2-robot-is-really-doing-in-one-command-open-source-zero-config/60542){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
+[primvaria.com](https://primvaria.com){ .src target="_blank" rel="noopener" } [Open Robotics Discourse](https://discourse.openrobotics.org/t/primvaria-varied-physics-ready-openusd-assets-for-robot-simulation-cables-fasteners-cloth-grains/60596){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### PalmEV : un drone de la taille d'une paume, piloté par caméra événementielle { #palmev-un-drone-de-la-taille-dune-paume-pilote-par-camera-evenementielle data-fav="2026/12/2026-12-04/#palmev-un-drone-de-la-taille-dune-paume-pilote-par-camera-evenementielle" }
+### Cogless : un ESC brushless open source sur un seul MCU RISC-V { #cogless-un-esc-brushless-open-source-sur-un-seul-mcu-risc-v data-fav="2026/12/2026-12-05/#cogless-un-esc-brushless-open-source-sur-un-seul-mcu-risc-v" }
 
-- Une caméra à événements Prophesee GENX320 et une carte microcontrôleur avec NPU (OpenMV Cam N6) estiment la profondeur à environ 10 Hz, entièrement à bord ; le drone tourne simplement vers la zone la plus profonde. 100 % de réussite dans des virages de couloir de 45 à 135°.
-- Une démonstration concrète de vision embarquée sur MCU sous contrainte de taille, de poids et d'énergie.
+- Carte de 45 × 40 mm (4 couches, 2S à 4S) construite autour du WCH CH32M007, un microcontrôleur de commande moteur qui intègre le pré-driver de grilles triphasé 48 V, l'amplificateur de courant et des comparateurs reliés directement à l'entrée de coupure du timer PWM (voir le concept du jour). Il ne reste à côté que six MOSFET et quelques passifs.
+- KiCad sous CERN-OHL-S v2, firmware GPL-3.0. Projet encore en cours : les essais à pleine puissance avec hélice restent à faire et le DShot est prévu.
 
-[arXiv](https://arxiv.org/abs/2612.05193){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [embarqué](themes/embarque.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/04/cogless-an-open-source-hardware-brushless-esc-based-on-wch-ch32m007-risc-v-motor-control-mcu/){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/rmingon/Cogless){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [open source](themes/open-source.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Wand3D : le bras retrouve lui-même sa caméra déplacée { #wand3d-le-bras-retrouve-lui-meme-sa-camera-deplacee data-fav="2026/12/2026-12-04/#wand3d-le-bras-retrouve-lui-meme-sa-camera-deplacee" }
+### BetterSPICE : simuler le circuit ET le firmware du microcontrôleur { #betterspice-simuler-le-circuit-et-le-firmware-du-microcontroleur data-fav="2026/12/2026-12-05/#betterspice-simuler-le-circuit-et-le-firmware-du-microcontroleur" }
 
-- Quand on déplace la caméra externe d'un poste, une politique de manipulation apprise s'effondre. Wand3D fait balayer le bras devant la caméra pour en retrouver la pose, puis projette les images dans une grille 3D liée au repère du robot : la politique fonctionne sans réentraînement (72,8 % de réussite sur 40 placements inédits, en simulation).
+- Simulateur de circuits open source (Windows, Linux, macOS, plus une version navigateur) : on dessine le schéma, on écrit le code du MCU, et le firmware tourne contre les vraies tensions des broches (GPIO, ADC, DAC, PWM, timers, UART, I2C, SPI, CAN). Import de schémas KiCad, EasyEDA, LTspice, Altium.
+- La version de bureau ajoute ngspice et une bibliothèque de plus de 160 000 modèles constructeurs ; à l'essai, l'import d'un gros schéma KiCad remplace encore certains composants par des boîtes noires.
 
-[arXiv](https://arxiv.org/abs/2612.04817){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [recherche](themes/recherche.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/04/betterspice-an-open-source-circuit-editor-and-simulator-with-mcu-code-support/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### RealSense rachetée par Cognex { #realsense-rachetee-par-cognex data-fav="2026/12/2026-12-04/#realsense-rachetee-par-cognex" }
+### TNY-360 V2 : un quadrupède ESP32-S3 avec des servos de loisir rendus asservis { #tny-360-v2-un-quadrupede-esp32-s3-avec-des-servos-de-loisir-rendus-asservis data-fav="2026/12/2026-12-05/#tny-360-v2-un-quadrupede-esp32-s3-avec-des-servos-de-loisir-rendus-asservis" }
 
-- 17 mois après sa sortie d'Intel, le fabricant de caméras de profondeur passe chez Cognex (environ 500 M$), spécialiste de la vision industrielle, et renonce à son projet d'introduction en bourse. Cognex s'ouvre ainsi la perception pour la robotique mobile ; reste à voir ce que deviendra la feuille de route des caméras.
+- Robot chien open source imprimable en 3D : douze servos MG996R modifiés, chacun avec un tampon à amplificateur opérationnel ajouté pour lire la position réelle de l'axe. Les 16 signaux analogiques passent par un multiplexeur 74HC4067 vers l'ADC de l'ESP32-S3, ce qui permet une boucle de contrôle à 200 Hz qui corrige les retards et les imprécisions des servos.
+- Électronique répartie sur plusieurs PCB, avec puissance moteur séparée de la logique (rails dédiés, masse en étoile). Firmware ESP-IDF qui répartit le travail sur les deux cœurs.
 
-[The Robot Report](https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/02/tny-360-an-esp32-s3-quadruped-robot-with-200hz-closed-loop-control-and-modified-mg996r-servos/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### Concept du jour : le seqlock (verrou par numéro de séquence) { #concept-du-jour-le-seqlock-verrou-par-numero-de-sequence data-fav="2026/12/2026-12-04/#concept-du-jour-le-seqlock-verrou-par-numero-de-sequence" }
+### Concept du jour : l'entrée de coupure (« break ») d'un timer PWM { #concept-du-jour-lentree-de-coupure-break-dun-timer-pwm data-fav="2026/12/2026-12-05/#concept-du-jour-lentree-de-coupure-break-dun-timer-pwm" }
 
-- Comment lire une donnée qu'un autre processus peut réécrire à tout moment, sans verrou qui bloquerait l'écrivain ? L'écrivain incrémente un compteur avant d'écrire (il devient impair) et après (il redevient pair). Le lecteur lit le compteur, copie la donnée, relit le compteur : s'il a changé ou s'il était impair, la copie est peut-être corrompue et il recommence (ou abandonne).
-- L'écrivain n'attend jamais : idéal pour un capteur rapide et des lecteurs lents. Le noyau Linux l'utilise pour l'heure système, et c'est exactement le mécanisme du transport en mémoire partagée ci-dessus.
+- Sur les MCU de commande moteur (STM32, CH32M, etc.), le timer qui génère les PWM possède une entrée « break ». Quand elle est activée, par exemple par un comparateur qui détecte un courant excessif, le matériel force immédiatement toutes les sorties PWM dans un état sûr prédéfini (MOSFET bloqués), sans passer par une interruption ni par le logiciel.
+- Tout se joue en quelques dizaines de nanosecondes et la protection reste active même si le firmware est planté ou bloqué. Le logiciel ne fait que constater la faute ensuite, puis réarmer. C'est le premier rempart contre un court-circuit sur un pont en H ou triphasé.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -110,6 +112,13 @@ Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, 
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Vendredi 4 décembre 2026**](2026/12/2026-12-04.md) <span class="carte-meta">7 actus · 3 min</span>
+
+    - Images et nuages de points en mémoire partagée, sans toucher au DDS
+    - REP 159 : des distributions ROS qui en étendent d'autres
+    - Robot Monitor : un diagnostic ROS 2 en une commande
+    - *et 4 autres…*
 
 - [**Jeudi 3 décembre 2026**](2026/12/2026-12-03.md) <span class="carte-meta">8 actus · 3 min</span>
 
@@ -146,16 +155,9 @@ Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, 
     - SoftBank finalise le rachat du RAI Institute de Marc Raibert
     - *et 3 autres…*
 
-- [**Samedi 28 novembre 2026**](2026/11/2026-11-28.md) <span class="carte-meta">6 actus · 3 min</span>
-
-    - DWARL : un contrôleur local Nav2 appris par renforcement
-    - Waymo rappelle ~4 500 robotaxis après 11 entrées sur des voies d'autoroute fermées
-    - Tinca : un tableau de bord mobile pour ROS 2, et sa couche réseau en open source
-    - *et 3 autres…*
-
 </div>
 
-[Les 40 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 41 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

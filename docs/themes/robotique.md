@@ -8,12 +8,16 @@ search:
 
 # robotique
 
-123 actus sur ce thème · [tous les thèmes](../tags.md)
+127 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [NavRl : qui passe en premier quand plusieurs flottes partagent un couloir](../2026/12/2026-12-05.md#navrl-qui-passe-en-premier-quand-plusieurs-flottes-partagent-un-couloir) <span class="carte-meta">5 déc.</span>
+- [ROS 2 : une politique de gestion des exceptions dans l'executor ?](../2026/12/2026-12-05.md#ros-2-une-politique-de-gestion-des-exceptions-dans-lexecutor) <span class="carte-meta">5 déc.</span>
+- [Primvaria : des objets « difficiles » pour la simulation, tous différents](../2026/12/2026-12-05.md#primvaria-des-objets-difficiles-pour-la-simulation-tous-differents) <span class="carte-meta">5 déc.</span>
+- [TNY-360 V2 : un quadrupède ESP32-S3 avec des servos de loisir rendus asservis](../2026/12/2026-12-05.md#tny-360-v2-un-quadrupede-esp32-s3-avec-des-servos-de-loisir-rendus-asservis) <span class="carte-meta">5 déc.</span>
 - [Images et nuages de points en mémoire partagée, sans toucher au DDS](../2026/12/2026-12-04.md#images-et-nuages-de-points-en-memoire-partagee-sans-toucher-au-dds) <span class="carte-meta">4 déc.</span>
 - [REP 159 : des distributions ROS qui en étendent d'autres](../2026/12/2026-12-04.md#rep-159-des-distributions-ros-qui-en-etendent-dautres) <span class="carte-meta">4 déc.</span>
 - [Robot Monitor : un diagnostic ROS 2 en une commande](../2026/12/2026-12-04.md#robot-monitor-un-diagnostic-ros-2-en-une-commande) <span class="carte-meta">4 déc.</span>

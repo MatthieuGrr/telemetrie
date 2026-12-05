@@ -8,12 +8,14 @@ search:
 
 # open source
 
-19 actus sur ce thème · [tous les thèmes](../tags.md)
+21 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Primvaria : des objets « difficiles » pour la simulation, tous différents](../2026/12/2026-12-05.md#primvaria-des-objets-difficiles-pour-la-simulation-tous-differents) <span class="carte-meta">5 déc.</span>
+- [Cogless : un ESC brushless open source sur un seul MCU RISC-V](../2026/12/2026-12-05.md#cogless-un-esc-brushless-open-source-sur-un-seul-mcu-risc-v) <span class="carte-meta">5 déc.</span>
 - [Robot Monitor : un diagnostic ROS 2 en une commande](../2026/12/2026-12-04.md#robot-monitor-un-diagnostic-ros-2-en-une-commande) <span class="carte-meta">4 déc.</span>
 - [Un modèle de robot sur trois ne correspond pas à la fiche technique de son fabricant](../2026/12/2026-12-01.md#un-modele-de-robot-sur-trois-ne-correspond-pas-a-la-fiche-technique-de-son-fabricant) <span class="carte-meta">1er déc.</span>
 

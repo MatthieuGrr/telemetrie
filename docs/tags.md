@@ -11,30 +11,30 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[robotique <small>123</small>](#robotique){ .tag } [embarqué <small>42</small>](#embarque){ .tag } [IA <small>43</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>35</small>](#logiciel){ .tag } [matériel <small>60</small>](#materiel){ .tag } [open source <small>19</small>](#open-source){ .tag } [sécurité <small>15</small>](#securite){ .tag } [recherche <small>25</small>](#recherche){ .tag } [concept <small>38</small>](#concept){ .tag } [tech <small>2</small>](#tech){ .tag }
+[robotique <small>127</small>](#robotique){ .tag } [embarqué <small>45</small>](#embarque){ .tag } [IA <small>43</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>36</small>](#logiciel){ .tag } [matériel <small>61</small>](#materiel){ .tag } [open source <small>21</small>](#open-source){ .tag } [sécurité <small>15</small>](#securite){ .tag } [recherche <small>25</small>](#recherche){ .tag } [concept <small>39</small>](#concept){ .tag } [tech <small>2</small>](#tech){ .tag }
 { .veille-tags }
 
 ## robotique { #robotique }
 
+- [NavRl : qui passe en premier quand plusieurs flottes partagent un couloir](2026/12/2026-12-05.md#navrl-qui-passe-en-premier-quand-plusieurs-flottes-partagent-un-couloir) <span class="carte-meta">5 déc.</span>
+- [ROS 2 : une politique de gestion des exceptions dans l'executor ?](2026/12/2026-12-05.md#ros-2-une-politique-de-gestion-des-exceptions-dans-lexecutor) <span class="carte-meta">5 déc.</span>
+- [Primvaria : des objets « difficiles » pour la simulation, tous différents](2026/12/2026-12-05.md#primvaria-des-objets-difficiles-pour-la-simulation-tous-differents) <span class="carte-meta">5 déc.</span>
+- [TNY-360 V2 : un quadrupède ESP32-S3 avec des servos de loisir rendus asservis](2026/12/2026-12-05.md#tny-360-v2-un-quadrupede-esp32-s3-avec-des-servos-de-loisir-rendus-asservis) <span class="carte-meta">5 déc.</span>
 - [Images et nuages de points en mémoire partagée, sans toucher au DDS](2026/12/2026-12-04.md#images-et-nuages-de-points-en-memoire-partagee-sans-toucher-au-dds) <span class="carte-meta">4 déc.</span>
 - [REP 159 : des distributions ROS qui en étendent d'autres](2026/12/2026-12-04.md#rep-159-des-distributions-ros-qui-en-etendent-dautres) <span class="carte-meta">4 déc.</span>
-- [Robot Monitor : un diagnostic ROS 2 en une commande](2026/12/2026-12-04.md#robot-monitor-un-diagnostic-ros-2-en-une-commande) <span class="carte-meta">4 déc.</span>
-- [PalmEV : un drone de la taille d'une paume, piloté par caméra événementielle](2026/12/2026-12-04.md#palmev-un-drone-de-la-taille-dune-paume-pilote-par-camera-evenementielle) <span class="carte-meta">4 déc.</span>
-- [Wand3D : le bras retrouve lui-même sa caméra déplacée](2026/12/2026-12-04.md#wand3d-le-bras-retrouve-lui-meme-sa-camera-deplacee) <span class="carte-meta">4 déc.</span>
-- [RealSense rachetée par Cognex](2026/12/2026-12-04.md#realsense-rachetee-par-cognex) <span class="carte-meta">4 déc.</span>
 
-[Les 123 actus « robotique » →](themes/robotique.md){ .lien-suite }
+[Les 127 actus « robotique » →](themes/robotique.md){ .lien-suite }
 
 ## embarqué { #embarque }
 
+- [Cogless : un ESC brushless open source sur un seul MCU RISC-V](2026/12/2026-12-05.md#cogless-un-esc-brushless-open-source-sur-un-seul-mcu-risc-v) <span class="carte-meta">5 déc.</span>
+- [BetterSPICE : simuler le circuit ET le firmware du microcontrôleur](2026/12/2026-12-05.md#betterspice-simuler-le-circuit-et-le-firmware-du-microcontroleur) <span class="carte-meta">5 déc.</span>
+- [TNY-360 V2 : un quadrupède ESP32-S3 avec des servos de loisir rendus asservis](2026/12/2026-12-05.md#tny-360-v2-un-quadrupede-esp32-s3-avec-des-servos-de-loisir-rendus-asservis) <span class="carte-meta">5 déc.</span>
 - [PalmEV : un drone de la taille d'une paume, piloté par caméra événementielle](2026/12/2026-12-04.md#palmev-un-drone-de-la-taille-dune-paume-pilote-par-camera-evenementielle) <span class="carte-meta">4 déc.</span>
 - [Comment lire cet avis (Filippo Valsorda)](2026/12/2026-12-03.md#comment-lire-cet-avis-filippo-valsorda) <span class="carte-meta">3 déc.</span>
 - [Humanoïde fait maison : ce qui compte pour le sim-to-real](2026/12/2026-12-03.md#humanoide-fait-maison-ce-qui-compte-pour-le-sim-to-real) <span class="carte-meta">3 déc.</span>
-- [pico6502 : un RP2350B qui remplace un vrai 6502 sur son support](2026/11/2026-11-30.md#pico6502-un-rp2350b-qui-remplace-un-vrai-6502-sur-son-support) <span class="carte-meta">30 nov.</span>
-- [Le retour du « bug du flash au xénon » : une carte Radxa plante à chaque photo](2026/11/2026-11-29.md#le-retour-du-bug-du-flash-au-xenon-une-carte-radxa-plante-a-chaque-photo) <span class="carte-meta">29 nov.</span>
-- [Caméras IA STM32N6 en Wi-Fi HaLow](2026/11/2026-11-27.md#cameras-ia-stm32n6-en-wi-fi-halow) <span class="carte-meta">27 nov.</span>
 
-[Les 42 actus « embarqué » →](themes/embarque.md){ .lien-suite }
+[Les 45 actus « embarqué » →](themes/embarque.md){ .lien-suite }
 
 ## IA { #ia }
 
@@ -56,36 +56,36 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## logiciel { #logiciel }
 
+- [BetterSPICE : simuler le circuit ET le firmware du microcontrôleur](2026/12/2026-12-05.md#betterspice-simuler-le-circuit-et-le-firmware-du-microcontroleur) <span class="carte-meta">5 déc.</span>
 - [Images et nuages de points en mémoire partagée, sans toucher au DDS](2026/12/2026-12-04.md#images-et-nuages-de-points-en-memoire-partagee-sans-toucher-au-dds) <span class="carte-meta">4 déc.</span>
 - [REP 159 : des distributions ROS qui en étendent d'autres](2026/12/2026-12-04.md#rep-159-des-distributions-ros-qui-en-etendent-dautres) <span class="carte-meta">4 déc.</span>
 - [La Chine soumet à licence l'export de robots à pattes, d'articulations et de mains](2026/12/2026-12-01.md#la-chine-soumet-a-licence-lexport-de-robots-a-pattes-darticulations-et-de-mains) <span class="carte-meta">1er déc.</span>
 - [Linux : un débit TCP qui s'effondre à cause d'une cgroup… sans aucune limite mémoire](2026/12/2026-12-01.md#linux-un-debit-tcp-qui-seffondre-a-cause-dune-cgroup-sans-aucune-limite-memoire) <span class="carte-meta">1er déc.</span>
 - [ros2-snapshot : photographier tout un graphe ROS 2 et comparer deux états](2026/11/2026-11-30.md#ros2-snapshot-photographier-tout-un-graphe-ros-2-et-comparer-deux-etats) <span class="carte-meta">30 nov.</span>
-- [Sécurité des robots : contrôler le logiciel plutôt que le pays d'origine](2026/11/2026-11-29.md#securite-des-robots-controler-le-logiciel-plutot-que-le-pays-dorigine) <span class="carte-meta">29 nov.</span>
 
-[Les 35 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
+[Les 36 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
 
 ## matériel { #materiel }
 
+- [NavRl : qui passe en premier quand plusieurs flottes partagent un couloir](2026/12/2026-12-05.md#navrl-qui-passe-en-premier-quand-plusieurs-flottes-partagent-un-couloir) <span class="carte-meta">5 déc.</span>
 - [Flottes de robots : le Wi-Fi partagé synchronise les embouteillages](2026/12/2026-12-03.md#flottes-de-robots-le-wi-fi-partage-synchronise-les-embouteillages) <span class="carte-meta">3 déc.</span>
 - [LiDAR dans un couloir : rééquilibrer l'information](2026/12/2026-12-03.md#lidar-dans-un-couloir-reequilibrer-linformation) <span class="carte-meta">3 déc.</span>
 - [Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau](2026/12/2026-12-02.md#un-adaptateur-poe-qui-transforme-une-camera-usb-en-nud-ros-2-reseau) <span class="carte-meta">2 déc.</span>
 - [Proception Pro-1 : un robot de recherche construit autour des mains](2026/12/2026-12-02.md#proception-pro-1-un-robot-de-recherche-construit-autour-des-mains) <span class="carte-meta">2 déc.</span>
 - [Achat de lidar : tous les Ouster Rev 8 ne voient pas en couleur](2026/12/2026-12-02.md#achat-de-lidar-tous-les-ouster-rev-8-ne-voient-pas-en-couleur) <span class="carte-meta">2 déc.</span>
-- [ROS F.A.I.R.y : une « dashcam » pour les missions terrain (ROS 2 Jazzy)](2026/12/2026-12-01.md#ros-fairy-une-dashcam-pour-les-missions-terrain-ros-2-jazzy) <span class="carte-meta">1er déc.</span>
 
-[Les 60 actus « matériel » →](themes/materiel.md){ .lien-suite }
+[Les 61 actus « matériel » →](themes/materiel.md){ .lien-suite }
 
 ## open source { #open-source }
 
+- [Primvaria : des objets « difficiles » pour la simulation, tous différents](2026/12/2026-12-05.md#primvaria-des-objets-difficiles-pour-la-simulation-tous-differents) <span class="carte-meta">5 déc.</span>
+- [Cogless : un ESC brushless open source sur un seul MCU RISC-V](2026/12/2026-12-05.md#cogless-un-esc-brushless-open-source-sur-un-seul-mcu-risc-v) <span class="carte-meta">5 déc.</span>
 - [Robot Monitor : un diagnostic ROS 2 en une commande](2026/12/2026-12-04.md#robot-monitor-un-diagnostic-ros-2-en-une-commande) <span class="carte-meta">4 déc.</span>
 - [Un modèle de robot sur trois ne correspond pas à la fiche technique de son fabricant](2026/12/2026-12-01.md#un-modele-de-robot-sur-trois-ne-correspond-pas-a-la-fiche-technique-de-son-fabricant) <span class="carte-meta">1er déc.</span>
 - [Cubic Doggo 14A : un quadrupède open source qui porte un bras SO-101](2026/11/2026-11-30.md#cubic-doggo-14a-un-quadrupede-open-source-qui-porte-un-bras-so-101) <span class="carte-meta">30 nov.</span>
 - [DWARL : un contrôleur local Nav2 appris par renforcement](2026/11/2026-11-28.md#dwarl-un-controleur-local-nav2-appris-par-renforcement) <span class="carte-meta">28 nov.</span>
-- [Tinca : un tableau de bord mobile pour ROS 2, et sa couche réseau en open source](2026/11/2026-11-28.md#tinca-un-tableau-de-bord-mobile-pour-ros-2-et-sa-couche-reseau-en-open-source) <span class="carte-meta">28 nov.</span>
-- [usb-rea : générer un driver Linux pour un gadget USB qui n'a qu'un logiciel Windows](2026/11/2026-11-28.md#usb-rea-generer-un-driver-linux-pour-un-gadget-usb-qui-na-quun-logiciel-windows) <span class="carte-meta">28 nov.</span>
 
-[Les 19 actus « open source » →](themes/open-source.md){ .lien-suite }
+[Les 21 actus « open source » →](themes/open-source.md){ .lien-suite }
 
 ## sécurité { #securite }
 
@@ -111,14 +111,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## concept { #concept }
 
+- [Concept du jour : l'entrée de coupure (« break ») d'un timer PWM](2026/12/2026-12-05.md#concept-du-jour-lentree-de-coupure-break-dun-timer-pwm) <span class="carte-meta">5 déc.</span>
 - [Concept du jour : le seqlock (verrou par numéro de séquence)](2026/12/2026-12-04.md#concept-du-jour-le-seqlock-verrou-par-numero-de-sequence) <span class="carte-meta">4 déc.</span>
 - [Concept du jour : l'échange de clés hybride](2026/12/2026-12-03.md#concept-du-jour-lechange-de-cles-hybride) <span class="carte-meta">3 déc.</span>
 - [Concept du jour : LD_PRELOAD (l'interposition de bibliothèque)](2026/12/2026-12-02.md#concept-du-jour-ldpreload-linterposition-de-bibliotheque) <span class="carte-meta">2 déc.</span>
 - [💡 Concept du jour : la mesure ratiométrique](2026/12/2026-12-01.md#concept-du-jour-la-mesure-ratiometrique) <span class="carte-meta">1er déc.</span>
 - [💡 Concept du jour : la translation de niveaux logiques](2026/11/2026-11-30.md#concept-du-jour-la-translation-de-niveaux-logiques) <span class="carte-meta">30 nov.</span>
-- [💡 Concept du jour : la puce nue (WLCSP)](2026/11/2026-11-29.md#concept-du-jour-la-puce-nue-wlcsp) <span class="carte-meta">29 nov.</span>
 
-[Les 38 actus « concept » →](themes/concept.md){ .lien-suite }
+[Les 39 actus « concept » →](themes/concept.md){ .lien-suite }
 
 ## tech { #tech }
 

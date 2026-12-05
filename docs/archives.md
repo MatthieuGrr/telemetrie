@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-40 veilles et 243 actus, de la plus récente à la plus ancienne.
+41 veilles et 250 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Samedi 5 décembre 2026**](2026/12/2026-12-05.md) <span class="carte-meta">7 actus</span>  
+NavRl : qui passe en premier quand plusieurs flottes partagent un… · ROS 2 : une politique de gestion des exceptions dans l'executor ? · Primvaria : des objets « difficiles » pour la simulation, tous… · Cogless : un ESC brushless open source sur un seul MCU RISC-V · BetterSPICE : simuler le circuit ET le firmware du microcontrôleur · TNY-360 V2 : un quadrupède ESP32-S3 avec des servos de loisir rendus…
 
 [**Vendredi 4 décembre 2026**](2026/12/2026-12-04.md) <span class="carte-meta">7 actus</span>  
 Images et nuages de points en mémoire partagée, sans toucher au DDS · REP 159 : des distributions ROS qui en étendent d'autres · Robot Monitor : un diagnostic ROS 2 en une commande · PalmEV : un drone de la taille d'une paume, piloté par caméra… · Wand3D : le bras retrouve lui-même sa caméra déplacée · RealSense rachetée par Cognex

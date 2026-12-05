@@ -8,12 +8,15 @@ search:
 
 # embarqué
 
-42 actus sur ce thème · [tous les thèmes](../tags.md)
+45 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Cogless : un ESC brushless open source sur un seul MCU RISC-V](../2026/12/2026-12-05.md#cogless-un-esc-brushless-open-source-sur-un-seul-mcu-risc-v) <span class="carte-meta">5 déc.</span>
+- [BetterSPICE : simuler le circuit ET le firmware du microcontrôleur](../2026/12/2026-12-05.md#betterspice-simuler-le-circuit-et-le-firmware-du-microcontroleur) <span class="carte-meta">5 déc.</span>
+- [TNY-360 V2 : un quadrupède ESP32-S3 avec des servos de loisir rendus asservis](../2026/12/2026-12-05.md#tny-360-v2-un-quadrupede-esp32-s3-avec-des-servos-de-loisir-rendus-asservis) <span class="carte-meta">5 déc.</span>
 - [PalmEV : un drone de la taille d'une paume, piloté par caméra événementielle](../2026/12/2026-12-04.md#palmev-un-drone-de-la-taille-dune-paume-pilote-par-camera-evenementielle) <span class="carte-meta">4 déc.</span>
 - [Comment lire cet avis (Filippo Valsorda)](../2026/12/2026-12-03.md#comment-lire-cet-avis-filippo-valsorda) <span class="carte-meta">3 déc.</span>
 - [Humanoïde fait maison : ce qui compte pour le sim-to-real](../2026/12/2026-12-03.md#humanoide-fait-maison-ce-qui-compte-pour-le-sim-to-real) <span class="carte-meta">3 déc.</span>
