@@ -6,7 +6,42 @@
 <link rel="self" href="https://telemetrie.georger.ovh/feed.xml"/>
 <id>https://telemetrie.georger.ovh/</id>
 <author><name>Télémétrie</name></author>
-<updated>2026-12-05T06:00:00Z</updated>
+<updated>2026-12-06T06:00:00Z</updated>
+<entry>
+<title>Veille du dimanche 6 décembre 2026</title>
+<link href="https://telemetrie.georger.ovh/2026/12/2026-12-06/"/>
+<id>https://telemetrie.georger.ovh/2026/12/2026-12-06/</id>
+<published>2026-12-06T06:00:00Z</published>
+<updated>2026-12-06T06:00:00Z</updated>
+<category term="robotique"/>
+<category term="embarqué"/>
+<category term="logiciel"/>
+<category term="matériel"/>
+<category term="open source"/>
+<category term="sécurité"/>
+<category term="concept"/>
+<summary>L&#x27;IA submerge les mainteneurs open source : Raspberry Pi, Home Assistant et Linux s&#x27;adaptent · Pixi 0.86 : corriger une dépendance vulnérable sans tout remettre à jour · OAK 4 Lite : stéréo neuronale et temps de vol fusionnés dans la caméra · Open-RMF : que devient un robot quand on lui retire un accès en cours de mission ? · Kinetifact : un robot URDF qui embarque ses propres articulations dans un fichier 3D · En bref : fin de vie de ROS 2 Kilted et Gazebo Ionic · Concept du jour : le fichier de verrouillage (lockfile)</summary>
+<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-06/#lia-submerge-les-mainteneurs-open-source-raspberry-pi-home-assistant-et-linux-sadaptent&quot;&gt;L&#x27;IA submerge les mainteneurs open source : Raspberry Pi, Home Assistant et Linux s&#x27;adaptent&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Raspberry Pi OS publie désormais des images mises à jour chaque jour (au lieu de tous les quelques mois) pour suivre le rythme des correctifs de sécurité, et le navigateur n&#x27;est plus dans l&#x27;image : il est téléchargé à jour pendant l&#x27;installation. Home Assistant n&#x27;accepte plus de nouvelles intégrations dans son Core : trop de contributions à relire, elles passent par une « Marketplace ».&lt;/li&gt;&lt;li&gt;Côté noyau Linux, Linus Torvalds décrit une liste de sécurité « presque ingérable » à cause des rapports générés par IA, souvent en double (plusieurs personnes trouvent le même bug avec les mêmes outils). curl a déjà arrêté son programme de bug bounty. Un bon résumé de la façon dont les projets changent leurs processus.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/12/02/ai-changes-the-way-open-source-projects-operate-due-to-security-and-high-submission-volumes/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-06/#pixi-086-corriger-une-dependance-vulnerable-sans-tout-remettre-a-jour&quot;&gt;Pixi 0.86 : corriger une dépendance vulnérable sans tout remettre à jour&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Nouvelle option &lt;code&gt;pixi lock --with-constraint&lt;/code&gt; (et &lt;code&gt;--with-pypi-constraint&lt;/code&gt;) : on impose une contrainte, par exemple « cette bibliothèque en version ≥ X » après une alerte de sécurité, et Pixi ne modifie que le strict nécessaire dans le fichier de verrouillage (voir le concept du jour). La documentation sécurité de Pixi détaille ce flux de réponse aux alertes.&lt;/li&gt;&lt;li&gt;Pour ROS : pixi-build-ros utilise maintenant les correspondances rosdep de RoboStack par distribution, une seule table partagée avec RoboStack. Changement cassant pour les &lt;code&gt;--extra-args&lt;/code&gt; des backends de build, désormais passés comme arguments uniques.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://github.com/prefix-dev/pixi/releases/tag/v0.86.0&quot;&gt;GitHub&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-06/#oak-4-lite-stereo-neuronale-et-temps-de-vol-fusionnes-dans-la-camera&quot;&gt;OAK 4 Lite : stéréo neuronale et temps de vol fusionnés dans la caméra&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Luxonis décline sa plateforme OAK 4 au format de l&#x27;OAK-D S2 PoE : détection, segmentation, suivi et profondeur par stéréo neuronale calculés dans la caméra (32 TOPS soutenus, 8 Go de RAM). La variante ToF ajoute un capteur temps de vol 804×672 à 30 i/s, fusionné avec la stéréo : le ToF est meilleur de près et sur les surfaces sans texture, la stéréo à plus longue portée et sur les surfaces réfléchissantes.&lt;/li&gt;&lt;li&gt;Précommandes (PoE fin décembre, ToF mi-2027). Fait rare, l&#x27;annonce admet que l&#x27;intégration ROS (depthai-ros v3) n&#x27;a pas encore de lancement dédié et demande aux utilisateurs s&#x27;ils préfèrent deux topics séparés ou un nuage fusionné.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/oak-4-lite-on-device-neural-stereo-and-optional-tof-fusion-and-a-question-about-depthai-ros/60540&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-06/#open-rmf-que-devient-un-robot-quand-on-lui-retire-un-acces-en-cours-de-mission&quot;&gt;Open-RMF : que devient un robot quand on lui retire un accès en cours de mission ?&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Une question de terrain bien posée : un robot part livrer, puis le site interdit la porte ou la zone pour cette tâche (service fermé, isolement, chantier) alors qu&#x27;un autre robot peut encore passer. Est-il annulé, mis en attente, redirigé ? Et peut-on savoir après coup à quelle tâche appartenait une demande de porte ou d&#x27;ascenseur, ou seulement quel robot l&#x27;a faite ?&lt;/li&gt;&lt;li&gt;Les liens vers des tickets existants (porte non refermée après une replanification, session d&#x27;ascenseur qui survit à une annulation) montrent un problème classique des flottes : l&#x27;état des équipements du bâtiment qui dérive de l&#x27;état des tâches.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/field-experience-wanted-door-or-zone-permissions-that-change-after-a-task-is-dispatched/60541&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-06/#kinetifact-un-robot-urdf-qui-embarque-ses-propres-articulations-dans-un-fichier-3d&quot;&gt;Kinetifact : un robot URDF qui embarque ses propres articulations dans un fichier 3D&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Outil open source (Apache-2.0, &lt;code&gt;pip install kinetifact&lt;/code&gt;) qui compile un URDF en fichier GLB autonome : grâce à l&#x27;extension glTF KHR_interactivity, les limites articulaires et les liaisons « mimic » sont dans le fichier, et l&#x27;application qui l&#x27;affiche n&#x27;a plus à reconstruire la cinématique. Testé sur KUKA iiwa, Franka Panda et xArm6. Cinématique visuelle uniquement, ni physique ni collisions.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/kinetifact-compile-urdf-robots-into-glb-assets-with-embedded-joint-behavior/60639&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-06/#en-bref-fin-de-vie-de-ros-2-kilted-et-gazebo-ionic&quot;&gt;En bref : fin de vie de ROS 2 Kilted et Gazebo Ionic&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Les deux distributions ne sont plus maintenues : il faut migrer vers la dernière LTS. Open Robotics rappelle que la ferme de build, qui produit tous les paquets &lt;code&gt;ros2-*&lt;/code&gt; installés par apt, est son plus gros poste de dépense (factures AWS).&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/ros-news-for-the-week-november-30th-2026/60604&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-06/#concept-du-jour-le-fichier-de-verrouillage-lockfile&quot;&gt;Concept du jour : le fichier de verrouillage (lockfile)&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Un manifeste (pixi.toml, package.json, pyproject) donne des plages de versions acceptables (« numpy ≥ 1.26 »). Le fichier de verrouillage enregistre le résultat exact de la résolution : chaque paquet, sa version précise et son empreinte (hash). Tout le monde, la CI et les robots déployés installent ainsi exactement les mêmes binaires, aujourd&#x27;hui comme dans six mois.&lt;/li&gt;&lt;li&gt;Revers : quand une faille touche une version verrouillée, tout re-résoudre peut faire bouger des dizaines de paquets d&#x27;un coup. D&#x27;où l&#x27;intérêt de mettre à jour un seul paquet de façon ciblée, comme le permet la nouvelle option de Pixi.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
 <entry>
 <title>Veille du samedi 5 décembre 2026</title>
 <link href="https://telemetrie.georger.ovh/2026/12/2026-12-05/"/>
@@ -581,40 +616,5 @@
 &lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/17/forlinx-ok8275aa-c-a-qualcomm-qcs8275-industrial-sbc-with-12gb-lpddr5-256gb-ufs-storage/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
 &lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-17/#concept-du-jour-le-priority-flood&quot;&gt;💡 Concept du jour : le Priority-Flood&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;C&#x27;est l&#x27;algorithme qu&#x27;utilise limit_case_ros2. Il vient de l&#x27;hydrologie : on traite une carte d&#x27;altitude comme un relief et on la « remplit d&#x27;eau » depuis les bords, en traitant toujours en premier la case la plus basse de la frontière (via une file de priorité). Chaque cuvette fermée finit remplie jusqu&#x27;au niveau de son point de débordement, et la différence entre niveau d&#x27;eau et terrain révèle les creux. Appliqué à une image de profondeur inversée, cela fait ressortir les zones anormalement « lointaines » entourées de surfaces proches, signature typique du verre.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Veille du lundi 16 novembre 2026</title>
-<link href="https://telemetrie.georger.ovh/2026/11/2026-11-16/"/>
-<id>https://telemetrie.georger.ovh/2026/11/2026-11-16/</id>
-<published>2026-11-16T06:00:00Z</published>
-<updated>2026-11-16T06:00:00Z</updated>
-<category term="robotique"/>
-<category term="IA"/>
-<category term="embarqué"/>
-<category term="logiciel"/>
-<category term="sécurité"/>
-<category term="recherche"/>
-<category term="concept"/>
-<summary>Un modèle de raisonnement entraîné en simulation pilote de vrais bras · Une chargeuse de 5 tonnes en équilibre sur deux roues · Le NPU d&#x27;une carte embarquée détourné pour le GNSS · nav2_dynamic_footprint : une empreinte Nav2 qui suit le bras · MOCAP4ROS2 2.0 : une seule interface pour la capture de mouvement · Une panne d&#x27;Outlook, 15 personnes intoxiquées au chlore · 💡 Concept du jour : l&#x27;« homme mort » (dead man&#x27;s switch)</summary>
-<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-16/#un-modele-de-raisonnement-entraine-en-simulation-pilote-de-vrais-bras&quot;&gt;Un modèle de raisonnement entraîné en simulation pilote de vrais bras&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Une équipe du MIT (Song Han) entraîne par apprentissage par renforcement, uniquement en simulation et sans démonstrations, un modèle open-weight de 27 milliards de paramètres. Il observe la scène, raisonne puis donne la pose suivante de l&#x27;effecteur, comme un agent qui utilise un ordinateur. Sur LIBERO, le taux de réussite passe de 1,6 % à 74,4 %, et le modèle réussit 60 % des essais sur un vrai robot à deux bras. Face à une tâche nouvelle, il tient bien mieux qu&#x27;un modèle VLA affiné sur démonstrations (57 % contre moins de 1 %).&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.18562&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-16/#une-chargeuse-de-5-tonnes-en-equilibre-sur-deux-roues&quot;&gt;Une chargeuse de 5 tonnes en équilibre sur deux roues&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Des politiques entraînées par RL en simulation puis transférées sur une John Deere 332G font basculer l&#x27;engin sur deux roues, roulent ainsi sur terrain accidenté, tournent sur place et reposent la machine. C&#x27;est une démonstration du sim-to-real sur un système hydraulique lent, non linéaire et dangereux à tester en réel.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.18365&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-16/#le-npu-dune-carte-embarquee-detourne-pour-le-gnss&quot;&gt;Le NPU d&#x27;une carte embarquée détourné pour le GNSS&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Plutôt que pour de l&#x27;IA, les auteurs utilisent le NPU pour accélérer l&#x27;acquisition GNSS (recherche de code par FFT), qui sature le CPU des petites cartes. La transformée de Fourier est réécrite en produits matriciels et en convolutions 1×1, ce que les NPU calculent très bien. Le code est intégré au récepteur logiciel open source Pocket SDR : l&#x27;acquisition est 3 à 3,8 fois plus rapide sur Raspberry Pi 5 avec un AX8850, et le calcul a aussi été porté sur un RK3588.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.18186&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-16/#nav2dynamicfootprint-une-empreinte-nav2-qui-suit-le-bras&quot;&gt;nav2_dynamic_footprint : une empreinte Nav2 qui suit le bras&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Ce nouveau paquet calcule l&#x27;empreinte 2D d&#x27;un manipulateur mobile à partir des collisions de l&#x27;URDF et des TF courantes, puis la publie sur un seul topic utilisé par les costmaps locale et globale. Il est testé sur Humble, Jazzy, Lyrical et Rolling.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/dynamic-footprint-for-nav2/59805&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-16/#mocap4ros2-20-une-seule-interface-pour-la-capture-de-mouvement&quot;&gt;MOCAP4ROS2 2.0 : une seule interface pour la capture de mouvement&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;OptiTrack, Vicon, Qualisys et Gazebo partagent désormais les mêmes messages, avec indicateur de validité du suivi et convention de repères unique. La version ajoute une CLI avec &lt;code&gt;doctor&lt;/code&gt;, une interface terminal, et des outils de vérité terrain : arbre TF parallèle, calcul ATE/RPE en ligne, export TUM pour evo.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/mocap4ros2-2-0-0-released-one-interface-for-optitrack-vicon-qualisys-and-gazebo-new-tools-and-website/59801&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-16/#une-panne-doutlook-15-personnes-intoxiquees-au-chlore&quot;&gt;Une panne d&#x27;Outlook, 15 personnes intoxiquées au chlore&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Dans un hôtel allemand, la pompe doseuse d&#x27;une piscine est tombée en panne et a injecté trop de chlore. Le système de surveillance a bien donné l&#x27;alerte… par email, pendant la panne Microsoft 365, donc personne ne l&#x27;a reçue. Cela rappelle de ne pas faire passer une alarme de sécurité par un seul canal externe, et de ne pas l&#x27;envoyer sans exiger qu&#x27;on en accuse réception.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html&quot;&gt;WDR&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-16/#concept-du-jour-l-homme-mort-dead-mans-switch&quot;&gt;💡 Concept du jour : l&#x27;« homme mort » (dead man&#x27;s switch)&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Au lieu d&#x27;envoyer un message seulement en cas de problème, l&#x27;équipement envoie régulièrement un signal « tout va bien », et c&#x27;est son &lt;strong&gt;absence&lt;/strong&gt; qui déclenche l&#x27;alarme ou la mise en sécurité. Une panne du capteur, du réseau ou de la messagerie devient alors visible au lieu de passer inaperçue. Le chien de garde d&#x27;un microcontrôleur ou le heartbeat d&#x27;un robot reposent sur ce principe.&lt;/p&gt;</content>
 </entry>
 </feed>

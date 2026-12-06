@@ -8,12 +8,13 @@ search:
 
 # matériel
 
-61 actus sur ce thème · [tous les thèmes](../tags.md)
+62 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [OAK 4 Lite : stéréo neuronale et temps de vol fusionnés dans la caméra](../2026/12/2026-12-06.md#oak-4-lite-stereo-neuronale-et-temps-de-vol-fusionnes-dans-la-camera) <span class="carte-meta">6 déc.</span>
 - [NavRl : qui passe en premier quand plusieurs flottes partagent un couloir](../2026/12/2026-12-05.md#navrl-qui-passe-en-premier-quand-plusieurs-flottes-partagent-un-couloir) <span class="carte-meta">5 déc.</span>
 - [Flottes de robots : le Wi-Fi partagé synchronise les embouteillages](../2026/12/2026-12-03.md#flottes-de-robots-le-wi-fi-partage-synchronise-les-embouteillages) <span class="carte-meta">3 déc.</span>
 - [LiDAR dans un couloir : rééquilibrer l'information](../2026/12/2026-12-03.md#lidar-dans-un-couloir-reequilibrer-linformation) <span class="carte-meta">3 déc.</span>

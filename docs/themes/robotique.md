@@ -8,12 +8,16 @@ search:
 
 # robotique
 
-127 actus sur ce thème · [tous les thèmes](../tags.md)
+131 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [OAK 4 Lite : stéréo neuronale et temps de vol fusionnés dans la caméra](../2026/12/2026-12-06.md#oak-4-lite-stereo-neuronale-et-temps-de-vol-fusionnes-dans-la-camera) <span class="carte-meta">6 déc.</span>
+- [Open-RMF : que devient un robot quand on lui retire un accès en cours de mission ?](../2026/12/2026-12-06.md#open-rmf-que-devient-un-robot-quand-on-lui-retire-un-acces-en-cours-de-mission) <span class="carte-meta">6 déc.</span>
+- [Kinetifact : un robot URDF qui embarque ses propres articulations dans un fichier 3D](../2026/12/2026-12-06.md#kinetifact-un-robot-urdf-qui-embarque-ses-propres-articulations-dans-un-fichier-3d) <span class="carte-meta">6 déc.</span>
+- [En bref : fin de vie de ROS 2 Kilted et Gazebo Ionic](../2026/12/2026-12-06.md#en-bref-fin-de-vie-de-ros-2-kilted-et-gazebo-ionic) <span class="carte-meta">6 déc.</span>
 - [NavRl : qui passe en premier quand plusieurs flottes partagent un couloir](../2026/12/2026-12-05.md#navrl-qui-passe-en-premier-quand-plusieurs-flottes-partagent-un-couloir) <span class="carte-meta">5 déc.</span>
 - [ROS 2 : une politique de gestion des exceptions dans l'executor ?](../2026/12/2026-12-05.md#ros-2-une-politique-de-gestion-des-exceptions-dans-lexecutor) <span class="carte-meta">5 déc.</span>
 - [Primvaria : des objets « difficiles » pour la simulation, tous différents](../2026/12/2026-12-05.md#primvaria-des-objets-difficiles-pour-la-simulation-tous-differents) <span class="carte-meta">5 déc.</span>

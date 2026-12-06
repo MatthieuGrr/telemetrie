@@ -8,12 +8,14 @@ search:
 
 # embarqué
 
-45 actus sur ce thème · [tous les thèmes](../tags.md)
+47 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [L'IA submerge les mainteneurs open source : Raspberry Pi, Home Assistant et Linux s'adaptent](../2026/12/2026-12-06.md#lia-submerge-les-mainteneurs-open-source-raspberry-pi-home-assistant-et-linux-sadaptent) <span class="carte-meta">6 déc.</span>
+- [Kinetifact : un robot URDF qui embarque ses propres articulations dans un fichier 3D](../2026/12/2026-12-06.md#kinetifact-un-robot-urdf-qui-embarque-ses-propres-articulations-dans-un-fichier-3d) <span class="carte-meta">6 déc.</span>
 - [Cogless : un ESC brushless open source sur un seul MCU RISC-V](../2026/12/2026-12-05.md#cogless-un-esc-brushless-open-source-sur-un-seul-mcu-risc-v) <span class="carte-meta">5 déc.</span>
 - [BetterSPICE : simuler le circuit ET le firmware du microcontrôleur](../2026/12/2026-12-05.md#betterspice-simuler-le-circuit-et-le-firmware-du-microcontroleur) <span class="carte-meta">5 déc.</span>
 - [TNY-360 V2 : un quadrupède ESP32-S3 avec des servos de loisir rendus asservis](../2026/12/2026-12-05.md#tny-360-v2-un-quadrupede-esp32-s3-avec-des-servos-de-loisir-rendus-asservis) <span class="carte-meta">5 déc.</span>

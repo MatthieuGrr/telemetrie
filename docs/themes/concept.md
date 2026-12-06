@@ -8,12 +8,13 @@ search:
 
 # concept
 
-39 actus sur ce thème · [tous les thèmes](../tags.md)
+40 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Concept du jour : le fichier de verrouillage (lockfile)](../2026/12/2026-12-06.md#concept-du-jour-le-fichier-de-verrouillage-lockfile) <span class="carte-meta">6 déc.</span>
 - [Concept du jour : l'entrée de coupure (« break ») d'un timer PWM](../2026/12/2026-12-05.md#concept-du-jour-lentree-de-coupure-break-dun-timer-pwm) <span class="carte-meta">5 déc.</span>
 - [Concept du jour : le seqlock (verrou par numéro de séquence)](../2026/12/2026-12-04.md#concept-du-jour-le-seqlock-verrou-par-numero-de-sequence) <span class="carte-meta">4 déc.</span>
 - [Concept du jour : l'échange de clés hybride](../2026/12/2026-12-03.md#concept-du-jour-lechange-de-cles-hybride) <span class="carte-meta">3 déc.</span>

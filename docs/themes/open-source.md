@@ -8,12 +8,13 @@ search:
 
 # open source
 
-21 actus sur ce thème · [tous les thèmes](../tags.md)
+22 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Pixi 0.86 : corriger une dépendance vulnérable sans tout remettre à jour](../2026/12/2026-12-06.md#pixi-086-corriger-une-dependance-vulnerable-sans-tout-remettre-a-jour) <span class="carte-meta">6 déc.</span>
 - [Primvaria : des objets « difficiles » pour la simulation, tous différents](../2026/12/2026-12-05.md#primvaria-des-objets-difficiles-pour-la-simulation-tous-differents) <span class="carte-meta">5 déc.</span>
 - [Cogless : un ESC brushless open source sur un seul MCU RISC-V](../2026/12/2026-12-05.md#cogless-un-esc-brushless-open-source-sur-un-seul-mcu-risc-v) <span class="carte-meta">5 déc.</span>
 - [Robot Monitor : un diagnostic ROS 2 en une commande](../2026/12/2026-12-04.md#robot-monitor-un-diagnostic-ros-2-en-une-commande) <span class="carte-meta">4 déc.</span>
