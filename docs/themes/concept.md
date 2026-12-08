@@ -8,12 +8,13 @@ search:
 
 # concept
 
-40 actus sur ce thème · [tous les thèmes](../tags.md)
+41 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [💡 Concept du jour : SO_REUSEPORT](../2026/12/2026-12-08.md#concept-du-jour-soreuseport) <span class="carte-meta">8 déc.</span>
 - [Concept du jour : le fichier de verrouillage (lockfile)](../2026/12/2026-12-06.md#concept-du-jour-le-fichier-de-verrouillage-lockfile) <span class="carte-meta">6 déc.</span>
 - [Concept du jour : l'entrée de coupure (« break ») d'un timer PWM](../2026/12/2026-12-05.md#concept-du-jour-lentree-de-coupure-break-dun-timer-pwm) <span class="carte-meta">5 déc.</span>
 - [Concept du jour : le seqlock (verrou par numéro de séquence)](../2026/12/2026-12-04.md#concept-du-jour-le-seqlock-verrou-par-numero-de-sequence) <span class="carte-meta">4 déc.</span>

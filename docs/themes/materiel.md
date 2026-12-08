@@ -8,12 +8,15 @@ search:
 
 # matériel
 
-62 actus sur ce thème · [tous les thèmes](../tags.md)
+65 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [AMD rachète Robotec.ai, spécialiste de la simulation robotique](../2026/12/2026-12-08.md#amd-rachete-robotecai-specialiste-de-la-simulation-robotique) <span class="carte-meta">8 déc.</span>
+- [LoRa sur 3 km pour un refuge sans internet](../2026/12/2026-12-08.md#lora-sur-3-km-pour-un-refuge-sans-internet) <span class="carte-meta">8 déc.</span>
+- [HiSilicon Hi3403V100 : un SoC de vision 4K pour drones](../2026/12/2026-12-08.md#hisilicon-hi3403v100-un-soc-de-vision-4k-pour-drones) <span class="carte-meta">8 déc.</span>
 - [OAK 4 Lite : stéréo neuronale et temps de vol fusionnés dans la caméra](../2026/12/2026-12-06.md#oak-4-lite-stereo-neuronale-et-temps-de-vol-fusionnes-dans-la-camera) <span class="carte-meta">6 déc.</span>
 - [NavRl : qui passe en premier quand plusieurs flottes partagent un couloir](../2026/12/2026-12-05.md#navrl-qui-passe-en-premier-quand-plusieurs-flottes-partagent-un-couloir) <span class="carte-meta">5 déc.</span>
 - [Flottes de robots : le Wi-Fi partagé synchronise les embouteillages](../2026/12/2026-12-03.md#flottes-de-robots-le-wi-fi-partage-synchronise-les-embouteillages) <span class="carte-meta">3 déc.</span>

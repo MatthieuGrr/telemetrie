@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-42 veilles et 257 actus, de la plus récente à la plus ancienne.
+43 veilles et 263 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mardi 8 décembre 2026**](2026/12/2026-12-08.md) <span class="carte-meta">6 actus</span>  
+ROS 2 : la journalisation va être refondue · AMD rachète Robotec.ai, spécialiste de la simulation robotique · Linux : un utilisateur sans privilèges peut détourner un port TCP… · LoRa sur 3 km pour un refuge sans internet · HiSilicon Hi3403V100 : un SoC de vision 4K pour drones
 
 [**Dimanche 6 décembre 2026**](2026/12/2026-12-06.md) <span class="carte-meta">7 actus</span>  
 L'IA submerge les mainteneurs open source : Raspberry Pi, Home… · Pixi 0.86 : corriger une dépendance vulnérable sans tout remettre à… · OAK 4 Lite : stéréo neuronale et temps de vol fusionnés dans la caméra · Open-RMF : que devient un robot quand on lui retire un accès en… · Kinetifact : un robot URDF qui embarque ses propres articulations… · En bref : fin de vie de ROS 2 Kilted et Gazebo Ionic

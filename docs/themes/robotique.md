@@ -8,12 +8,15 @@ search:
 
 # robotique
 
-131 actus sur ce thème · [tous les thèmes](../tags.md)
+134 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [ROS 2 : la journalisation va être refondue](../2026/12/2026-12-08.md#ros-2-la-journalisation-va-etre-refondue) <span class="carte-meta">8 déc.</span>
+- [AMD rachète Robotec.ai, spécialiste de la simulation robotique](../2026/12/2026-12-08.md#amd-rachete-robotecai-specialiste-de-la-simulation-robotique) <span class="carte-meta">8 déc.</span>
+- [HiSilicon Hi3403V100 : un SoC de vision 4K pour drones](../2026/12/2026-12-08.md#hisilicon-hi3403v100-un-soc-de-vision-4k-pour-drones) <span class="carte-meta">8 déc.</span>
 - [OAK 4 Lite : stéréo neuronale et temps de vol fusionnés dans la caméra](../2026/12/2026-12-06.md#oak-4-lite-stereo-neuronale-et-temps-de-vol-fusionnes-dans-la-camera) <span class="carte-meta">6 déc.</span>
 - [Open-RMF : que devient un robot quand on lui retire un accès en cours de mission ?](../2026/12/2026-12-06.md#open-rmf-que-devient-un-robot-quand-on-lui-retire-un-acces-en-cours-de-mission) <span class="carte-meta">6 déc.</span>
 - [Kinetifact : un robot URDF qui embarque ses propres articulations dans un fichier 3D](../2026/12/2026-12-06.md#kinetifact-un-robot-urdf-qui-embarque-ses-propres-articulations-dans-un-fichier-3d) <span class="carte-meta">6 déc.</span>
