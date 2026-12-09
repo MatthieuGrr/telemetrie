@@ -8,12 +8,13 @@ search:
 
 # matériel
 
-65 actus sur ce thème · [tous les thèmes](../tags.md)
+66 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [ESP-IDF v6.2-beta1](../2026/12/2026-12-09.md#esp-idf-v62-beta1) <span class="carte-meta">9 déc.</span>
 - [AMD rachète Robotec.ai, spécialiste de la simulation robotique](../2026/12/2026-12-08.md#amd-rachete-robotecai-specialiste-de-la-simulation-robotique) <span class="carte-meta">8 déc.</span>
 - [LoRa sur 3 km pour un refuge sans internet](../2026/12/2026-12-08.md#lora-sur-3-km-pour-un-refuge-sans-internet) <span class="carte-meta">8 déc.</span>
 - [HiSilicon Hi3403V100 : un SoC de vision 4K pour drones](../2026/12/2026-12-08.md#hisilicon-hi3403v100-un-soc-de-vision-4k-pour-drones) <span class="carte-meta">8 déc.</span>

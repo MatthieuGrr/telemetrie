@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-43 veilles et 263 actus, de la plus récente à la plus ancienne.
+44 veilles et 269 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mercredi 9 décembre 2026**](2026/12/2026-12-09.md) <span class="carte-meta">6 actus</span>  
+Un robot domestique sous ROS 2 dont la sécurité vit hors de ROS · Ce que 40 ms de latence font à une politique de marche apprise · SBOM pour les paquets ROS 2 : le Cyber Resilience Act pousse · Faire tourner un modèle VLA de navigation entièrement à bord d'un… · ESP-IDF v6.2-beta1
 
 [**Mardi 8 décembre 2026**](2026/12/2026-12-08.md) <span class="carte-meta">6 actus</span>  
 ROS 2 : la journalisation va être refondue · AMD rachète Robotec.ai, spécialiste de la simulation robotique · Linux : un utilisateur sans privilèges peut détourner un port TCP… · LoRa sur 3 km pour un refuge sans internet · HiSilicon Hi3403V100 : un SoC de vision 4K pour drones

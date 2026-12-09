@@ -8,12 +8,13 @@ search:
 
 # logiciel
 
-38 actus sur ce thème · [tous les thèmes](../tags.md)
+39 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [SBOM pour les paquets ROS 2 : le Cyber Resilience Act pousse](../2026/12/2026-12-09.md#sbom-pour-les-paquets-ros-2-le-cyber-resilience-act-pousse) <span class="carte-meta">9 déc.</span>
 - [Linux : un utilisateur sans privilèges peut détourner un port TCP (CVE-2026-143532)](../2026/12/2026-12-08.md#linux-un-utilisateur-sans-privileges-peut-detourner-un-port-tcp-cve-2026-143532) <span class="carte-meta">8 déc.</span>
 - [L'IA submerge les mainteneurs open source : Raspberry Pi, Home Assistant et Linux s'adaptent](../2026/12/2026-12-06.md#lia-submerge-les-mainteneurs-open-source-raspberry-pi-home-assistant-et-linux-sadaptent) <span class="carte-meta">6 déc.</span>
 - [BetterSPICE : simuler le circuit ET le firmware du microcontrôleur](../2026/12/2026-12-05.md#betterspice-simuler-le-circuit-et-le-firmware-du-microcontroleur) <span class="carte-meta">5 déc.</span>

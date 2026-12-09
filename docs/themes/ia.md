@@ -8,12 +8,14 @@ search:
 
 # IA
 
-43 actus sur ce thème · [tous les thèmes](../tags.md)
+45 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Ce que 40 ms de latence font à une politique de marche apprise](../2026/12/2026-12-09.md#ce-que-40-ms-de-latence-font-a-une-politique-de-marche-apprise) <span class="carte-meta">9 déc.</span>
+- [Faire tourner un modèle VLA de navigation entièrement à bord d'un Jetson](../2026/12/2026-12-09.md#faire-tourner-un-modele-vla-de-navigation-entierement-a-bord-dun-jetson) <span class="carte-meta">9 déc.</span>
 - [La NSA demande de passer « immédiatement » à la cryptographie post-quantique](../2026/12/2026-12-03.md#la-nsa-demande-de-passer-immediatement-a-la-cryptographie-post-quantique) <span class="carte-meta">3 déc.</span>
 
 ## Novembre 2026

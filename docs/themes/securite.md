@@ -8,12 +8,13 @@ search:
 
 # sécurité
 
-17 actus sur ce thème · [tous les thèmes](../tags.md)
+18 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Un robot domestique sous ROS 2 dont la sécurité vit hors de ROS](../2026/12/2026-12-09.md#un-robot-domestique-sous-ros-2-dont-la-securite-vit-hors-de-ros) <span class="carte-meta">9 déc.</span>
 - [Linux : un utilisateur sans privilèges peut détourner un port TCP (CVE-2026-143532)](../2026/12/2026-12-08.md#linux-un-utilisateur-sans-privileges-peut-detourner-un-port-tcp-cve-2026-143532) <span class="carte-meta">8 déc.</span>
 - [Pixi 0.86 : corriger une dépendance vulnérable sans tout remettre à jour](../2026/12/2026-12-06.md#pixi-086-corriger-une-dependance-vulnerable-sans-tout-remettre-a-jour) <span class="carte-meta">6 déc.</span>
 - [WireGuard prépare une v2](../2026/12/2026-12-03.md#wireguard-prepare-une-v2) <span class="carte-meta">3 déc.</span>

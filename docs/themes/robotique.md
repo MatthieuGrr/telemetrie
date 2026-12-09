@@ -8,12 +8,16 @@ search:
 
 # robotique
 
-134 actus sur ce thème · [tous les thèmes](../tags.md)
+138 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Un robot domestique sous ROS 2 dont la sécurité vit hors de ROS](../2026/12/2026-12-09.md#un-robot-domestique-sous-ros-2-dont-la-securite-vit-hors-de-ros) <span class="carte-meta">9 déc.</span>
+- [Ce que 40 ms de latence font à une politique de marche apprise](../2026/12/2026-12-09.md#ce-que-40-ms-de-latence-font-a-une-politique-de-marche-apprise) <span class="carte-meta">9 déc.</span>
+- [SBOM pour les paquets ROS 2 : le Cyber Resilience Act pousse](../2026/12/2026-12-09.md#sbom-pour-les-paquets-ros-2-le-cyber-resilience-act-pousse) <span class="carte-meta">9 déc.</span>
+- [Faire tourner un modèle VLA de navigation entièrement à bord d'un Jetson](../2026/12/2026-12-09.md#faire-tourner-un-modele-vla-de-navigation-entierement-a-bord-dun-jetson) <span class="carte-meta">9 déc.</span>
 - [ROS 2 : la journalisation va être refondue](../2026/12/2026-12-08.md#ros-2-la-journalisation-va-etre-refondue) <span class="carte-meta">8 déc.</span>
 - [AMD rachète Robotec.ai, spécialiste de la simulation robotique](../2026/12/2026-12-08.md#amd-rachete-robotecai-specialiste-de-la-simulation-robotique) <span class="carte-meta">8 déc.</span>
 - [HiSilicon Hi3403V100 : un SoC de vision 4K pour drones](../2026/12/2026-12-08.md#hisilicon-hi3403v100-un-soc-de-vision-4k-pour-drones) <span class="carte-meta">8 déc.</span>
