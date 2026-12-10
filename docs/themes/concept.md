@@ -8,12 +8,13 @@ search:
 
 # concept
 
-42 actus sur ce thème · [tous les thèmes](../tags.md)
+43 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [💡 Concept du jour : la commande par apprentissage itératif (ILC)](../2026/12/2026-12-10.md#concept-du-jour-la-commande-par-apprentissage-iteratif-ilc) <span class="carte-meta">10 déc.</span>
 - [💡 Concept du jour : le SBOM (Software Bill of Materials)](../2026/12/2026-12-09.md#concept-du-jour-le-sbom-software-bill-of-materials) <span class="carte-meta">9 déc.</span>
 - [💡 Concept du jour : SO_REUSEPORT](../2026/12/2026-12-08.md#concept-du-jour-soreuseport) <span class="carte-meta">8 déc.</span>
 - [Concept du jour : le fichier de verrouillage (lockfile)](../2026/12/2026-12-06.md#concept-du-jour-le-fichier-de-verrouillage-lockfile) <span class="carte-meta">6 déc.</span>

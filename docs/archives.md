@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-44 veilles et 269 actus, de la plus récente à la plus ancienne.
+45 veilles et 275 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Jeudi 10 décembre 2026**](2026/12/2026-12-10.md) <span class="carte-meta">6 actus</span>  
+Planification de bras : un cours ouvert qui montre ce qu'il y a sous… · Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive… · Une vieille idée de commande adaptative remise au goût du jour · Open Robotics rejoint la Space Grade Linux Foundation · Raspberry Pi 5 : la mise en veille en RAM arrive (230 à 370 mW)
 
 [**Mercredi 9 décembre 2026**](2026/12/2026-12-09.md) <span class="carte-meta">6 actus</span>  
 Un robot domestique sous ROS 2 dont la sécurité vit hors de ROS · Ce que 40 ms de latence font à une politique de marche apprise · SBOM pour les paquets ROS 2 : le Cyber Resilience Act pousse · Faire tourner un modèle VLA de navigation entièrement à bord d'un… · ESP-IDF v6.2-beta1

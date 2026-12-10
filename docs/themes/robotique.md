@@ -8,12 +8,16 @@ search:
 
 # robotique
 
-138 actus sur ce thème · [tous les thèmes](../tags.md)
+142 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Planification de bras : un cours ouvert qui montre ce qu'il y a sous MoveIt](../2026/12/2026-12-10.md#planification-de-bras-un-cours-ouvert-qui-montre-ce-quil-y-a-sous-moveit) <span class="carte-meta">10 déc.</span>
+- [Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive verticale](../2026/12/2026-12-10.md#odometrie-roue-camera-utiliser-le-sol-vu-pour-corriger-la-derive-verticale) <span class="carte-meta">10 déc.</span>
+- [Une vieille idée de commande adaptative remise au goût du jour](../2026/12/2026-12-10.md#une-vieille-idee-de-commande-adaptative-remise-au-gout-du-jour) <span class="carte-meta">10 déc.</span>
+- [Open Robotics rejoint la Space Grade Linux Foundation](../2026/12/2026-12-10.md#open-robotics-rejoint-la-space-grade-linux-foundation) <span class="carte-meta">10 déc.</span>
 - [Un robot domestique sous ROS 2 dont la sécurité vit hors de ROS](../2026/12/2026-12-09.md#un-robot-domestique-sous-ros-2-dont-la-securite-vit-hors-de-ros) <span class="carte-meta">9 déc.</span>
 - [Ce que 40 ms de latence font à une politique de marche apprise](../2026/12/2026-12-09.md#ce-que-40-ms-de-latence-font-a-une-politique-de-marche-apprise) <span class="carte-meta">9 déc.</span>
 - [SBOM pour les paquets ROS 2 : le Cyber Resilience Act pousse](../2026/12/2026-12-09.md#sbom-pour-les-paquets-ros-2-le-cyber-resilience-act-pousse) <span class="carte-meta">9 déc.</span>

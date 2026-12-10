@@ -15,76 +15,76 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-09.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-10.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mercredi 9 décembre 2026](2026/12/2026-12-09.md) { .jour }
+## [Jeudi 10 décembre 2026](2026/12/2026-12-10.md) { .jour }
 
 **6 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Un robot domestique sous ROS 2 dont la sécurité vit hors de ROS { #un-robot-domestique-sous-ros-2-dont-la-securite-vit-hors-de-ros data-fav="2026/12/2026-12-09/#un-robot-domestique-sous-ros-2-dont-la-securite-vit-hors-de-ros" }
+### Planification de bras : un cours ouvert qui montre ce qu'il y a sous MoveIt { #planification-de-bras-un-cours-ouvert-qui-montre-ce-quil-y-a-sous-moveit data-fav="2026/12/2026-12-10/#planification-de-bras-un-cours-ouvert-qui-montre-ce-quil-y-a-sous-moveit" }
 
-Le projet open source Rover (base Waveshare skid-steer, lidar 360°, OAK-D Lite, Jetson Orin Nano à 15 W) cherche un objet nommé dans une maison, avec slam_toolbox, Nav2 et ros2_control. Le parti pris d'architecture est instructif : la mission, le chien de garde et le veto de sécurité tournent dans un serveur séparé, qui lit lui-même le lidar (il garde donc un scan si la pile ROS se fige) et le republie vers ROS pour le SLAM. Une seule passerelle HTTP, aux routes limitées, relie les deux mondes ; le plugin matériel ros2_control passe par ce serveur, si bien que ROS ne peut pas faire tourner une roue qu'il refuserait. Les sécurités sont en série (collision_monitor de Nav2, puis re-vérification sur le lidar) et l'arbitrage des pilotes est explicite : le bouton Stop d'un humain prime sur la manette, qui prime sur l'autonomie.
+« Arm Planning Is Not Magic » est un cours gratuit et open source qui déroule toute la chaîne de planification sur un UR5 simulé : espace des configurations, cinématique directe et inverse, Jacobiens et singularités, détection de collisions, RRT, RRT-Connect, RRT* et PRM codés de zéro, comparaison avec OMPL, lissage, paramétrisation temporelle (TOPP-RA, Ruckig), suivi de trajectoire, puis le lien avec MoveIt 2. Notebooks exécutables, visualisations dans le navigateur, exercices auto-corrigés et un projet final de pick-and-place. Le parti pris est de montrer pourquoi la planification échoue : chaque chapitre propose de modifier des paramètres pour casser les choses.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/rover-an-indoor-object-search-robot-on-ros-2-humble-with-the-safety-veto-kept-outside-ros-now-driving-itself-in-a-real-home/60742){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [sécurité](themes/securite.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/arm-planning-is-not-magic-a-free-interactive-open-source-course-on-robot-arm-motion-planning/60783){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/autonomics-labs/arm-planning-is-not-magic){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Ce que 40 ms de latence font à une politique de marche apprise { #ce-que-40-ms-de-latence-font-a-une-politique-de-marche-apprise data-fav="2026/12/2026-12-09/#ce-que-40-ms-de-latence-font-a-une-politique-de-marche-apprise" }
+### Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive verticale { #odometrie-roue-camera-utiliser-le-sol-vu-pour-corriger-la-derive-verticale data-fav="2026/12/2026-12-10/#odometrie-roue-camera-utiliser-le-sol-vu-pour-corriger-la-derive-verticale" }
 
-Un développeur a empaqueté une politique de marche par apprentissage par renforcement pour l'humanoïde Unitree G1 (export ONNX) en nœud ROS 2 Jazzy à 50 Hz, face à un nœud MuJoCo qui joue le robot à 200 Hz. Entraînée sans délai, la politique chute dès qu'on ajoute 40 ms de retard d'actionnement ; réentraînée avec un délai aléatoire de 0 à 40 ms, elle ne tombe plus jusqu'à 60 ms, au prix de 6 à 12 % de vitesse. Astuce simple pour mesurer la latence de bout en bout : chaque commande porte l'horodatage du message capteur dont elle est issue. Un test de marche de 15 s tourne en CI à chaque push.
+Les codeurs de roue mesurent bien l'avance et le lacet, mais pas le roulis ni le tangage : dès que la pente du sol change, l'erreur s'accumule en altitude. WOLF estime à chaque image clé la normale du sol grâce à un modèle de profondeur monoculaire, puis s'en sert pour transformer chaque incrément de roue 2D (SE(2)) en mouvement 3D (SE(3)) lors de la préintégration. Résultat : 18 % d'erreur verticale relative en moins en milieu urbain et la meilleure précision de translation face aux VIO/VIWO testés, en temps réel, code publié.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/g1-humanoid-walking-policy-as-a-ros-2-node-mujoco-sim-what-latency-does-to-an-rl-policy/60745){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/mohamedeyaad/g1-walk-sim2sim){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.14306){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [recherche](themes/recherche.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### SBOM pour les paquets ROS 2 : le Cyber Resilience Act pousse { #sbom-pour-les-paquets-ros-2-le-cyber-resilience-act-pousse data-fav="2026/12/2026-12-09/#sbom-pour-les-paquets-ros-2-le-cyber-resilience-act-pousse" }
+### Une vieille idée de commande adaptative remise au goût du jour { #une-vieille-idee-de-commande-adaptative-remise-au-gout-du-jour data-fav="2026/12/2026-12-10/#une-vieille-idee-de-commande-adaptative-remise-au-gout-du-jour" }
 
-Après la conférence ROS-Industrial Europe, un fil fait le point sur la génération d'inventaires logiciels (SBOM) pour ROS 2, exigés de fait par le Cyber Resilience Act européen pour les produits vendus dans l'UE. La stratégie 2026 d'Open Robotics prévoit d'en fournir pour sa suite, le PMC en a parlé en août, et le groupe meta-ros (Yocto/OpenEmbedded) a déjà commencé à produire du SPDX. Pour qui livre des robots en Europe, c'est un chantier à suivre de près.
+Un robot répète ses tâches, mais jamais à l'identique (charge, frottement, cadence). Cet article ressuscite le « Learning Self-Tuning Regulator » des années 1990, qui apprend un modèle local du robot à chaque instant d'échantillonnage, d'une répétition à l'autre, et l'étend pour apprendre aussi le long de la trajectoire. Sur des chaînes à six segments et trois robots avec frottement non modélisé, il suit la consigne mieux que la meilleure commande par apprentissage itératif (ILC) classique dans 44 à 45 des 48 cas, avec des critères fixés avant les essais.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/sbom-generation-for-ros-2-packages-existing-initiatives-and-collaboration-opportunities/60731){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.15397){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Faire tourner un modèle VLA de navigation entièrement à bord d'un Jetson { #faire-tourner-un-modele-vla-de-navigation-entierement-a-bord-dun-jetson data-fav="2026/12/2026-12-09/#faire-tourner-un-modele-vla-de-navigation-entierement-a-bord-dun-jetson" }
+### Open Robotics rejoint la Space Grade Linux Foundation { #open-robotics-rejoint-la-space-grade-linux-foundation data-fav="2026/12/2026-12-10/#open-robotics-rejoint-la-space-grade-linux-foundation" }
 
-Ce papier embarque GemNav, un modèle vision-langage-action de navigation basé sur Gemma 4, sur Jetson Thor et Orin via TensorRT : 261 ms par pas de contrôle sur Thor, 398 ms sur Orin, contre 962 ms en décodage autorégressif classique. Deux leçons contre-intuitives : la quantification des poids en 4 bits réduit la mémoire d'environ 30 % mais rallonge la latence de 42 à 138 % et fait perdre une modalité ; et un export peut échouer silencieusement, le moteur produisant des trajectoires plausibles tout en étant « aveugle ». Les auteurs proposent des tests comportementaux qui attrapent ce que les métriques de parité hors ligne ratent.
+La Linux Foundation a lancé la Space Grade Linux Foundation, issue des travaux du projet ELISA (Linux dans les systèmes critiques), pour bâtir une distribution Linux partagée et validée pour le spatial. Open Robotics, qui porte Space ROS, en est membre associé fondateur et veut aligner les deux projets : une base logicielle commune, qualifiable, sous la pile robotique.
 
-[arXiv](https://arxiv.org/abs/2612.12066){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [robotique](themes/robotique.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/open-robotics-joins-the-space-grade-linux-foundation/60782){ .src target="_blank" rel="noopener" } [linuxfoundation.org](https://www.linuxfoundation.org/press/linux-foundation-launches-space-grade-linux-foundation-to-advance-open-source-software-for-space-systems){ .src target="_blank" rel="noopener" } [logiciel](themes/logiciel.md){ .tag } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### ESP-IDF v6.2-beta1 { #esp-idf-v62-beta1 data-fav="2026/12/2026-12-09/#esp-idf-v62-beta1" }
+### Raspberry Pi 5 : la mise en veille en RAM arrive (230 à 370 mW) { #raspberry-pi-5-la-mise-en-veille-en-ram-arrive-230-a-370-mw data-fav="2026/12/2026-12-10/#raspberry-pi-5-la-mise-en-veille-en-ram-arrive-230-a-370-mw" }
 
-Espressif publie la première bêta de la v6.2, compatible pour l'essentiel avec la v6.1. Au menu : NimBLE 1.10, profil Bluetooth classique PAN (réseau IP sur Bluetooth), tampons DMA de l'I2S en PSRAM pour libérer la RAM interne, transferts SPI maître de plus de 32 ko en DMA et mode DDR (échantillonnage sur les deux fronts), et l'ISP de l'ESP32-P4 qui peut traiter une image brute lue en mémoire sans capteur branché. L'installation recommandée passe désormais par l'outil EIM.
+Raspberry Pi publie une préversion du suspend-to-RAM pour Pi 5, CM5, Pi 500 et 500+ sous Raspberry Pi OS Trixie (démarrage SD, eMMC ou NVMe). Tout est coupé sauf la SDRAM en auto-rafraîchissement (~25 mW) ; la carte consomme 230 à 370 mW et repart en une ou deux secondes, là où elle sait reprendre. Réveil par le bouton d'alimentation (pilotable depuis un GPIO via le connecteur J5), l'horloge temps réel ou HDMI CEC. Le gros du travail : ajouter aux pilotes Linux la sauvegarde et la restauration de leurs registres autour de la veille. Cas d'usage typique : une photo toutes les 5 minutes, veille le reste du temps.
 
-[GitHub](https://github.com/espressif/esp-idf/releases/tag/v6.2-beta1){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[raspberrypi.com](https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : le SBOM (Software Bill of Materials) { #concept-du-jour-le-sbom-software-bill-of-materials data-fav="2026/12/2026-12-09/#concept-du-jour-le-sbom-software-bill-of-materials" }
+### 💡 Concept du jour : la commande par apprentissage itératif (ILC) { #concept-du-jour-la-commande-par-apprentissage-iteratif-ilc data-fav="2026/12/2026-12-10/#concept-du-jour-la-commande-par-apprentissage-iteratif-ilc" }
 
-Un SBOM est la « nomenclature » d'un logiciel, comme la BOM d'une carte électronique : la liste de tous les composants qu'il embarque (bibliothèques, versions, licences, provenance), dans un format lisible par machine (SPDX ou CycloneDX). Son intérêt apparaît le jour où une faille est publiée dans une bibliothèque : avec les SBOM de ses produits, un fabricant sait en quelques minutes quels robots ou firmwares sont touchés, au lieu de fouiller chaque image. C'est pour cela que le Cyber Resilience Act européen en fait une pièce centrale de la conformité.
+Quand une machine répète exactement le même mouvement (bras de soudage, axe de CNC), l'erreur de suivi de l'essai précédent est une information précieuse : elle a la même forme à chaque passage. L'ILC enregistre cette erreur, instant par instant, et corrige la commande de l'essai suivant en conséquence (u_suivant = u_précédent + gain × erreur). En quelques répétitions, elle compense ce que le modèle ignore : frottements, flexions, retards. Sa limite, c'est l'hypothèse de répétition exacte : si la charge ou la trajectoire change, la correction apprise devient fausse, d'où des variantes adaptatives comme celle de l'article ci-dessus.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -94,6 +94,13 @@ Un SBOM est la « nomenclature » d'un logiciel, comme la BOM d'une carte élect
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mercredi 9 décembre 2026**](2026/12/2026-12-09.md) <span class="carte-meta">6 actus · 3 min</span>
+
+    - Un robot domestique sous ROS 2 dont la sécurité vit hors de ROS
+    - Ce que 40 ms de latence font à une politique de marche apprise
+    - SBOM pour les paquets ROS 2 : le Cyber Resilience Act pousse
+    - *et 3 autres…*
 
 - [**Mardi 8 décembre 2026**](2026/12/2026-12-08.md) <span class="carte-meta">6 actus · 3 min</span>
 
@@ -130,16 +137,9 @@ Un SBOM est la « nomenclature » d'un logiciel, comme la BOM d'une carte élect
     - WireGuard prépare une v2
     - *et 5 autres…*
 
-- [**Mercredi 2 décembre 2026**](2026/12/2026-12-02.md) <span class="carte-meta">6 actus · 2 min</span>
-
-    - ros2_pulse 0.9 : la fréquence de tous les topics, sans s'abonner
-    - ROS 2 Kilted Kaiju est en fin de vie
-    - Un adaptateur PoE qui transforme une caméra USB en nœud ROS 2 réseau
-    - *et 3 autres…*
-
 </div>
 
-[Les 44 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 45 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

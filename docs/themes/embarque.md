@@ -8,12 +8,13 @@ search:
 
 # embarqué
 
-49 actus sur ce thème · [tous les thèmes](../tags.md)
+50 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Raspberry Pi 5 : la mise en veille en RAM arrive (230 à 370 mW)](../2026/12/2026-12-10.md#raspberry-pi-5-la-mise-en-veille-en-ram-arrive-230-a-370-mw) <span class="carte-meta">10 déc.</span>
 - [ESP-IDF v6.2-beta1](../2026/12/2026-12-09.md#esp-idf-v62-beta1) <span class="carte-meta">9 déc.</span>
 - [LoRa sur 3 km pour un refuge sans internet](../2026/12/2026-12-08.md#lora-sur-3-km-pour-un-refuge-sans-internet) <span class="carte-meta">8 déc.</span>
 - [L'IA submerge les mainteneurs open source : Raspberry Pi, Home Assistant et Linux s'adaptent](../2026/12/2026-12-06.md#lia-submerge-les-mainteneurs-open-source-raspberry-pi-home-assistant-et-linux-sadaptent) <span class="carte-meta">6 déc.</span>

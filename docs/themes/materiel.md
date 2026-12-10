@@ -8,12 +8,13 @@ search:
 
 # matériel
 
-66 actus sur ce thème · [tous les thèmes](../tags.md)
+67 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Raspberry Pi 5 : la mise en veille en RAM arrive (230 à 370 mW)](../2026/12/2026-12-10.md#raspberry-pi-5-la-mise-en-veille-en-ram-arrive-230-a-370-mw) <span class="carte-meta">10 déc.</span>
 - [ESP-IDF v6.2-beta1](../2026/12/2026-12-09.md#esp-idf-v62-beta1) <span class="carte-meta">9 déc.</span>
 - [AMD rachète Robotec.ai, spécialiste de la simulation robotique](../2026/12/2026-12-08.md#amd-rachete-robotecai-specialiste-de-la-simulation-robotique) <span class="carte-meta">8 déc.</span>
 - [LoRa sur 3 km pour un refuge sans internet](../2026/12/2026-12-08.md#lora-sur-3-km-pour-un-refuge-sans-internet) <span class="carte-meta">8 déc.</span>

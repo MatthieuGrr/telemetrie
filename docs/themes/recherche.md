@@ -8,12 +8,13 @@ search:
 
 # recherche
 
-25 actus sur ce thème · [tous les thèmes](../tags.md)
+26 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive verticale](../2026/12/2026-12-10.md#odometrie-roue-camera-utiliser-le-sol-vu-pour-corriger-la-derive-verticale) <span class="carte-meta">10 déc.</span>
 - [Wand3D : le bras retrouve lui-même sa caméra déplacée](../2026/12/2026-12-04.md#wand3d-le-bras-retrouve-lui-meme-sa-camera-deplacee) <span class="carte-meta">4 déc.</span>
 - [LeBox : un banc de test qui se remet à zéro tout seul](../2026/12/2026-12-03.md#lebox-un-banc-de-test-qui-se-remet-a-zero-tout-seul) <span class="carte-meta">3 déc.</span>
 

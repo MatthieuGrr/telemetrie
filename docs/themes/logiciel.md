@@ -8,12 +8,13 @@ search:
 
 # logiciel
 
-39 actus sur ce thème · [tous les thèmes](../tags.md)
+40 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Open Robotics rejoint la Space Grade Linux Foundation](../2026/12/2026-12-10.md#open-robotics-rejoint-la-space-grade-linux-foundation) <span class="carte-meta">10 déc.</span>
 - [SBOM pour les paquets ROS 2 : le Cyber Resilience Act pousse](../2026/12/2026-12-09.md#sbom-pour-les-paquets-ros-2-le-cyber-resilience-act-pousse) <span class="carte-meta">9 déc.</span>
 - [Linux : un utilisateur sans privilèges peut détourner un port TCP (CVE-2026-143532)](../2026/12/2026-12-08.md#linux-un-utilisateur-sans-privileges-peut-detourner-un-port-tcp-cve-2026-143532) <span class="carte-meta">8 déc.</span>
 - [L'IA submerge les mainteneurs open source : Raspberry Pi, Home Assistant et Linux s'adaptent](../2026/12/2026-12-06.md#lia-submerge-les-mainteneurs-open-source-raspberry-pi-home-assistant-et-linux-sadaptent) <span class="carte-meta">6 déc.</span>
