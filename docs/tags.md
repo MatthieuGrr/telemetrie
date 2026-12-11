@@ -11,19 +11,19 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[robotique <small>142</small>](#robotique){ .tag } [embarqué <small>50</small>](#embarque){ .tag } [IA <small>46</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>40</small>](#logiciel){ .tag } [matériel <small>67</small>](#materiel){ .tag } [open source <small>23</small>](#open-source){ .tag } [sécurité <small>18</small>](#securite){ .tag } [recherche <small>26</small>](#recherche){ .tag } [concept <small>43</small>](#concept){ .tag } [tech <small>2</small>](#tech){ .tag }
+[robotique <small>145</small>](#robotique){ .tag } [embarqué <small>50</small>](#embarque){ .tag } [IA <small>49</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>41</small>](#logiciel){ .tag } [matériel <small>67</small>](#materiel){ .tag } [open source <small>23</small>](#open-source){ .tag } [sécurité <small>18</small>](#securite){ .tag } [recherche <small>28</small>](#recherche){ .tag } [concept <small>44</small>](#concept){ .tag } [tech <small>2</small>](#tech){ .tag }
 { .veille-tags }
 
 ## robotique { #robotique }
 
+- [Une caméra qui pilote seule un bras UR](2026/12/2026-12-11.md#une-camera-qui-pilote-seule-un-bras-ur) <span class="carte-meta">11 déc.</span>
+- [WarpVox : réparer une carte TSDF après une fermeture de boucle sans tout recalculer](2026/12/2026-12-11.md#warpvox-reparer-une-carte-tsdf-apres-une-fermeture-de-boucle-sans-tout-recalculer) <span class="carte-meta">11 déc.</span>
+- [FACT : quand la majorité des logs d'entraînement sont faux](2026/12/2026-12-11.md#fact-quand-la-majorite-des-logs-dentrainement-sont-faux) <span class="carte-meta">11 déc.</span>
 - [Planification de bras : un cours ouvert qui montre ce qu'il y a sous MoveIt](2026/12/2026-12-10.md#planification-de-bras-un-cours-ouvert-qui-montre-ce-quil-y-a-sous-moveit) <span class="carte-meta">10 déc.</span>
 - [Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive verticale](2026/12/2026-12-10.md#odometrie-roue-camera-utiliser-le-sol-vu-pour-corriger-la-derive-verticale) <span class="carte-meta">10 déc.</span>
 - [Une vieille idée de commande adaptative remise au goût du jour](2026/12/2026-12-10.md#une-vieille-idee-de-commande-adaptative-remise-au-gout-du-jour) <span class="carte-meta">10 déc.</span>
-- [Open Robotics rejoint la Space Grade Linux Foundation](2026/12/2026-12-10.md#open-robotics-rejoint-la-space-grade-linux-foundation) <span class="carte-meta">10 déc.</span>
-- [Un robot domestique sous ROS 2 dont la sécurité vit hors de ROS](2026/12/2026-12-09.md#un-robot-domestique-sous-ros-2-dont-la-securite-vit-hors-de-ros) <span class="carte-meta">9 déc.</span>
-- [Ce que 40 ms de latence font à une politique de marche apprise](2026/12/2026-12-09.md#ce-que-40-ms-de-latence-font-a-une-politique-de-marche-apprise) <span class="carte-meta">9 déc.</span>
 
-[Les 142 actus « robotique » →](themes/robotique.md){ .lien-suite }
+[Les 145 actus « robotique » →](themes/robotique.md){ .lien-suite }
 
 ## embarqué { #embarque }
 
@@ -38,14 +38,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## IA { #ia }
 
+- [Une caméra qui pilote seule un bras UR](2026/12/2026-12-11.md#une-camera-qui-pilote-seule-un-bras-ur) <span class="carte-meta">11 déc.</span>
+- [FACT : quand la majorité des logs d'entraînement sont faux](2026/12/2026-12-11.md#fact-quand-la-majorite-des-logs-dentrainement-sont-faux) <span class="carte-meta">11 déc.</span>
+- [GitLab glisse des consignes cachées pour les agents IA dans chaque instance](2026/12/2026-12-11.md#gitlab-glisse-des-consignes-cachees-pour-les-agents-ia-dans-chaque-instance) <span class="carte-meta">11 déc.</span>
 - [Une vieille idée de commande adaptative remise au goût du jour](2026/12/2026-12-10.md#une-vieille-idee-de-commande-adaptative-remise-au-gout-du-jour) <span class="carte-meta">10 déc.</span>
 - [Ce que 40 ms de latence font à une politique de marche apprise](2026/12/2026-12-09.md#ce-que-40-ms-de-latence-font-a-une-politique-de-marche-apprise) <span class="carte-meta">9 déc.</span>
 - [Faire tourner un modèle VLA de navigation entièrement à bord d'un Jetson](2026/12/2026-12-09.md#faire-tourner-un-modele-vla-de-navigation-entierement-a-bord-dun-jetson) <span class="carte-meta">9 déc.</span>
-- [La NSA demande de passer « immédiatement » à la cryptographie post-quantique](2026/12/2026-12-03.md#la-nsa-demande-de-passer-immediatement-a-la-cryptographie-post-quantique) <span class="carte-meta">3 déc.</span>
-- [Ce qu'un robot devrait dire de lui-même à un agent IA](2026/11/2026-11-30.md#ce-quun-robot-devrait-dire-de-lui-meme-a-un-agent-ia) <span class="carte-meta">30 nov.</span>
-- [SoftBank finalise le rachat du RAI Institute de Marc Raibert](2026/11/2026-11-29.md#softbank-finalise-le-rachat-du-rai-institute-de-marc-raibert) <span class="carte-meta">29 nov.</span>
 
-[Les 46 actus « IA » →](themes/ia.md){ .lien-suite }
+[Les 49 actus « IA » →](themes/ia.md){ .lien-suite }
 
 ## spatial { #spatial }
 
@@ -56,14 +56,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## logiciel { #logiciel }
 
+- [GitLab glisse des consignes cachées pour les agents IA dans chaque instance](2026/12/2026-12-11.md#gitlab-glisse-des-consignes-cachees-pour-les-agents-ia-dans-chaque-instance) <span class="carte-meta">11 déc.</span>
 - [Open Robotics rejoint la Space Grade Linux Foundation](2026/12/2026-12-10.md#open-robotics-rejoint-la-space-grade-linux-foundation) <span class="carte-meta">10 déc.</span>
 - [SBOM pour les paquets ROS 2 : le Cyber Resilience Act pousse](2026/12/2026-12-09.md#sbom-pour-les-paquets-ros-2-le-cyber-resilience-act-pousse) <span class="carte-meta">9 déc.</span>
 - [Linux : un utilisateur sans privilèges peut détourner un port TCP (CVE-2026-143532)](2026/12/2026-12-08.md#linux-un-utilisateur-sans-privileges-peut-detourner-un-port-tcp-cve-2026-143532) <span class="carte-meta">8 déc.</span>
 - [L'IA submerge les mainteneurs open source : Raspberry Pi, Home Assistant et Linux s'adaptent](2026/12/2026-12-06.md#lia-submerge-les-mainteneurs-open-source-raspberry-pi-home-assistant-et-linux-sadaptent) <span class="carte-meta">6 déc.</span>
 - [BetterSPICE : simuler le circuit ET le firmware du microcontrôleur](2026/12/2026-12-05.md#betterspice-simuler-le-circuit-et-le-firmware-du-microcontroleur) <span class="carte-meta">5 déc.</span>
-- [Images et nuages de points en mémoire partagée, sans toucher au DDS](2026/12/2026-12-04.md#images-et-nuages-de-points-en-memoire-partagee-sans-toucher-au-dds) <span class="carte-meta">4 déc.</span>
 
-[Les 40 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
+[Les 41 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
 
 ## matériel { #materiel }
 
@@ -100,25 +100,25 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## recherche { #recherche }
 
+- [WarpVox : réparer une carte TSDF après une fermeture de boucle sans tout recalculer](2026/12/2026-12-11.md#warpvox-reparer-une-carte-tsdf-apres-une-fermeture-de-boucle-sans-tout-recalculer) <span class="carte-meta">11 déc.</span>
+- [Asservissement visuel : pourquoi un petit terme de pose suffit](2026/12/2026-12-11.md#asservissement-visuel-pourquoi-un-petit-terme-de-pose-suffit) <span class="carte-meta">11 déc.</span>
 - [Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive verticale](2026/12/2026-12-10.md#odometrie-roue-camera-utiliser-le-sol-vu-pour-corriger-la-derive-verticale) <span class="carte-meta">10 déc.</span>
 - [Wand3D : le bras retrouve lui-même sa caméra déplacée](2026/12/2026-12-04.md#wand3d-le-bras-retrouve-lui-meme-sa-camera-deplacee) <span class="carte-meta">4 déc.</span>
 - [LeBox : un banc de test qui se remet à zéro tout seul](2026/12/2026-12-03.md#lebox-un-banc-de-test-qui-se-remet-a-zero-tout-seul) <span class="carte-meta">3 déc.</span>
 - [Caméras de profondeur et imitation : les trous coûtent plus que le bruit](2026/11/2026-11-26.md#cameras-de-profondeur-et-imitation-les-trous-coutent-plus-que-le-bruit) <span class="carte-meta">26 nov.</span>
-- [Une profondeur monoculaire à 27 i/s sur Raspberry Pi 5 + Hailo-8L](2026/11/2026-11-25.md#une-profondeur-monoculaire-a-27-is-sur-raspberry-pi-5-hailo-8l) <span class="carte-meta">25 nov.</span>
-- [Rendre une application ROS 2 déterministe, et la simuler plus vite](2026/11/2026-11-23.md#rendre-une-application-ros-2-deterministe-et-la-simuler-plus-vite) <span class="carte-meta">23 nov.</span>
 
-[Les 26 actus « recherche » →](themes/recherche.md){ .lien-suite }
+[Les 28 actus « recherche » →](themes/recherche.md){ .lien-suite }
 
 ## concept { #concept }
 
+- [💡 Concept du jour : la TSDF (Truncated Signed Distance Field)](2026/12/2026-12-11.md#concept-du-jour-la-tsdf-truncated-signed-distance-field) <span class="carte-meta">11 déc.</span>
 - [💡 Concept du jour : la commande par apprentissage itératif (ILC)](2026/12/2026-12-10.md#concept-du-jour-la-commande-par-apprentissage-iteratif-ilc) <span class="carte-meta">10 déc.</span>
 - [💡 Concept du jour : le SBOM (Software Bill of Materials)](2026/12/2026-12-09.md#concept-du-jour-le-sbom-software-bill-of-materials) <span class="carte-meta">9 déc.</span>
 - [💡 Concept du jour : SO_REUSEPORT](2026/12/2026-12-08.md#concept-du-jour-soreuseport) <span class="carte-meta">8 déc.</span>
 - [Concept du jour : le fichier de verrouillage (lockfile)](2026/12/2026-12-06.md#concept-du-jour-le-fichier-de-verrouillage-lockfile) <span class="carte-meta">6 déc.</span>
 - [Concept du jour : l'entrée de coupure (« break ») d'un timer PWM](2026/12/2026-12-05.md#concept-du-jour-lentree-de-coupure-break-dun-timer-pwm) <span class="carte-meta">5 déc.</span>
-- [Concept du jour : le seqlock (verrou par numéro de séquence)](2026/12/2026-12-04.md#concept-du-jour-le-seqlock-verrou-par-numero-de-sequence) <span class="carte-meta">4 déc.</span>
 
-[Les 43 actus « concept » →](themes/concept.md){ .lien-suite }
+[Les 44 actus « concept » →](themes/concept.md){ .lien-suite }
 
 ## tech { #tech }
 

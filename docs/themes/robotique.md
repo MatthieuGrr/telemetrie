@@ -8,12 +8,15 @@ search:
 
 # robotique
 
-142 actus sur ce thème · [tous les thèmes](../tags.md)
+145 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Une caméra qui pilote seule un bras UR](../2026/12/2026-12-11.md#une-camera-qui-pilote-seule-un-bras-ur) <span class="carte-meta">11 déc.</span>
+- [WarpVox : réparer une carte TSDF après une fermeture de boucle sans tout recalculer](../2026/12/2026-12-11.md#warpvox-reparer-une-carte-tsdf-apres-une-fermeture-de-boucle-sans-tout-recalculer) <span class="carte-meta">11 déc.</span>
+- [FACT : quand la majorité des logs d'entraînement sont faux](../2026/12/2026-12-11.md#fact-quand-la-majorite-des-logs-dentrainement-sont-faux) <span class="carte-meta">11 déc.</span>
 - [Planification de bras : un cours ouvert qui montre ce qu'il y a sous MoveIt](../2026/12/2026-12-10.md#planification-de-bras-un-cours-ouvert-qui-montre-ce-quil-y-a-sous-moveit) <span class="carte-meta">10 déc.</span>
 - [Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive verticale](../2026/12/2026-12-10.md#odometrie-roue-camera-utiliser-le-sol-vu-pour-corriger-la-derive-verticale) <span class="carte-meta">10 déc.</span>
 - [Une vieille idée de commande adaptative remise au goût du jour](../2026/12/2026-12-10.md#une-vieille-idee-de-commande-adaptative-remise-au-gout-du-jour) <span class="carte-meta">10 déc.</span>

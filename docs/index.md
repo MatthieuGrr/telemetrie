@@ -15,76 +15,76 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-10.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-11.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Jeudi 10 décembre 2026](2026/12/2026-12-10.md) { .jour }
+## [Vendredi 11 décembre 2026](2026/12/2026-12-11.md) { .jour }
 
 **6 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Planification de bras : un cours ouvert qui montre ce qu'il y a sous MoveIt { #planification-de-bras-un-cours-ouvert-qui-montre-ce-quil-y-a-sous-moveit data-fav="2026/12/2026-12-10/#planification-de-bras-un-cours-ouvert-qui-montre-ce-quil-y-a-sous-moveit" }
+### Une caméra qui pilote seule un bras UR { #une-camera-qui-pilote-seule-un-bras-ur data-fav="2026/12/2026-12-11/#une-camera-qui-pilote-seule-un-bras-ur" }
 
-« Arm Planning Is Not Magic » est un cours gratuit et open source qui déroule toute la chaîne de planification sur un UR5 simulé : espace des configurations, cinématique directe et inverse, Jacobiens et singularités, détection de collisions, RRT, RRT-Connect, RRT* et PRM codés de zéro, comparaison avec OMPL, lissage, paramétrisation temporelle (TOPP-RA, Ruckig), suivi de trajectoire, puis le lien avec MoveIt 2. Notebooks exécutables, visualisations dans le navigateur, exercices auto-corrigés et un projet final de pick-and-place. Le parti pris est de montrer pourquoi la planification échoue : chaque chapitre propose de modifier des paramètres pour casser les choses.
+Luxonis a fixé une OAK 4 Lite ToF au poignet d'un UR7e et y fait tourner tout le système : le driver ROS 2 officiel d'Universal Robots (sous Kilted), la détection de main, la segmentation et le suivi d'objet (MobileSAM + XMem sur le NPU via ONNX Runtime), la fusion pixel par pixel ToF/stéréo neuronale, la cinématique inverse et la boucle de commande à 50 Hz. Il n'y a aucun PC à côté du robot : le contrôleur UR passe la main via l'URCap External Control, exactement comme avec un PC ROS. Le message vient de Luxonis, qui annonce lui-même son intérêt commercial, mais le découpage (ToF de près, stéréo de loin, garde-fous de vitesse et d'espace de travail dans la boucle) est instructif.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/arm-planning-is-not-magic-a-free-interactive-open-source-course-on-robot-arm-motion-planning/60783){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/autonomics-labs/arm-planning-is-not-magic){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/running-the-universal-robots-ros-2-driver-on-the-camera-oak-4-lite-tof-on-a-ur7e-wrist/60761){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive verticale { #odometrie-roue-camera-utiliser-le-sol-vu-pour-corriger-la-derive-verticale data-fav="2026/12/2026-12-10/#odometrie-roue-camera-utiliser-le-sol-vu-pour-corriger-la-derive-verticale" }
+### WarpVox : réparer une carte TSDF après une fermeture de boucle sans tout recalculer { #warpvox-reparer-une-carte-tsdf-apres-une-fermeture-de-boucle-sans-tout-recalculer data-fav="2026/12/2026-12-11/#warpvox-reparer-une-carte-tsdf-apres-une-fermeture-de-boucle-sans-tout-recalculer" }
 
-Les codeurs de roue mesurent bien l'avance et le lacet, mais pas le roulis ni le tangage : dès que la pente du sol change, l'erreur s'accumule en altitude. WOLF estime à chaque image clé la normale du sol grâce à un modèle de profondeur monoculaire, puis s'en sert pour transformer chaque incrément de roue 2D (SE(2)) en mouvement 3D (SE(3)) lors de la préintégration. Résultat : 18 % d'erreur verticale relative en moins en milieu urbain et la meilleure précision de translation face aux VIO/VIWO testés, en temps réel, code publié.
+Quand le SLAM corrige la trajectoire, la carte volumétrique déjà fusionnée ne colle plus aux nouvelles poses. La solution habituelle consiste à réintégrer tout l'historique des mesures, un coût qui croît avec la durée de la session. WarpVox projette plutôt la surface dans les images-clés, déforme cette surface vers les poses corrigées, puis reconstruit la TSDF autour d'elle. Sur 51 fermetures de boucle (Kimera-Multi, KITTI), la qualité reste à 0,3 point de la réintégration complète, avec des mises à jour 48 fois plus rapides en RGB-D, et le résultat est une carte Voxblox standard.
 
-[arXiv](https://arxiv.org/abs/2612.14306){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [recherche](themes/recherche.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.16897){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [recherche](themes/recherche.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Une vieille idée de commande adaptative remise au goût du jour { #une-vieille-idee-de-commande-adaptative-remise-au-gout-du-jour data-fav="2026/12/2026-12-10/#une-vieille-idee-de-commande-adaptative-remise-au-gout-du-jour" }
+### FACT : quand la majorité des logs d'entraînement sont faux { #fact-quand-la-majorite-des-logs-dentrainement-sont-faux data-fav="2026/12/2026-12-11/#fact-quand-la-majorite-des-logs-dentrainement-sont-faux" }
 
-Un robot répète ses tâches, mais jamais à l'identique (charge, frottement, cadence). Cet article ressuscite le « Learning Self-Tuning Regulator » des années 1990, qui apprend un modèle local du robot à chaque instant d'échantillonnage, d'une répétition à l'autre, et l'étend pour apprendre aussi le long de la trajectoire. Sur des chaînes à six segments et trois robots avec frottement non modélisé, il suit la consigne mieux que la meilleure commande par apprentissage itératif (ILC) classique dans 44 à 45 des 48 cas, avec des critères fixés avant les essais.
+Si un modèle de dynamique est appris sur des logs dont la plupart sont erronés (capteur mal calibré, gain de poussée faux), le contrôleur MPPI qui s'en sert devient sûr de lui et dangereux. FACT prend une courte trajectoire de confiance du robot réel, typiquement un crash ou une reprise en main par un opérateur, et retire tous les logs dont l'effet sur l'apprentissage va dans le sens opposé. Sur un quadrirotor simulé à partir de vrais logs, avec 67 % de données de descente fausses, une seule chute fait passer le taux de crash de 99 % à 3,1 %.
 
-[arXiv](https://arxiv.org/abs/2612.15397){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.17272){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Open Robotics rejoint la Space Grade Linux Foundation { #open-robotics-rejoint-la-space-grade-linux-foundation data-fav="2026/12/2026-12-10/#open-robotics-rejoint-la-space-grade-linux-foundation" }
+### Asservissement visuel : pourquoi un petit terme de pose suffit { #asservissement-visuel-pourquoi-un-petit-terme-de-pose-suffit data-fav="2026/12/2026-12-11/#asservissement-visuel-pourquoi-un-petit-terme-de-pose-suffit" }
 
-La Linux Foundation a lancé la Space Grade Linux Foundation, issue des travaux du projet ELISA (Linux dans les systèmes critiques), pour bâtir une distribution Linux partagée et validée pour le spatial. Open Robotics, qui porte Space ROS, en est membre associé fondateur et veut aligner les deux projets : une base logicielle commune, qualifiable, sous la pile robotique.
+On sait de façon empirique qu'ajouter un peu d'erreur de pose 3D à un asservissement visuel basé image (IBVS) évite ses minima locaux, mais personne ne disait pourquoi ni combien il en faut. Ce papier montre que chaque minimum local disparaît par une bifurcation col-nœud (il fusionne avec un point selle voisin) dès un poids très faible, entre 2·10⁻⁵ et 8·10⁻⁴ selon les cas testés, et qu'un seuil strictement positif est obligatoire. C'est un bon exemple de réglage empirique transformé en règle chiffrée.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/open-robotics-joins-the-space-grade-linux-foundation/60782){ .src target="_blank" rel="noopener" } [linuxfoundation.org](https://www.linuxfoundation.org/press/linux-foundation-launches-space-grade-linux-foundation-to-advance-open-source-software-for-space-systems){ .src target="_blank" rel="noopener" } [logiciel](themes/logiciel.md){ .tag } [robotique](themes/robotique.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.15817){ .src target="_blank" rel="noopener" } [recherche](themes/recherche.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Raspberry Pi 5 : la mise en veille en RAM arrive (230 à 370 mW) { #raspberry-pi-5-la-mise-en-veille-en-ram-arrive-230-a-370-mw data-fav="2026/12/2026-12-10/#raspberry-pi-5-la-mise-en-veille-en-ram-arrive-230-a-370-mw" }
+### GitLab glisse des consignes cachées pour les agents IA dans chaque instance { #gitlab-glisse-des-consignes-cachees-pour-les-agents-ia-dans-chaque-instance data-fav="2026/12/2026-12-11/#gitlab-glisse-des-consignes-cachees-pour-les-agents-ia-dans-chaque-instance" }
 
-Raspberry Pi publie une préversion du suspend-to-RAM pour Pi 5, CM5, Pi 500 et 500+ sous Raspberry Pi OS Trixie (démarrage SD, eMMC ou NVMe). Tout est coupé sauf la SDRAM en auto-rafraîchissement (~25 mW) ; la carte consomme 230 à 370 mW et repart en une ou deux secondes, là où elle sait reprendre. Réveil par le bouton d'alimentation (pilotable depuis un GPIO via le connecteur J5), l'horloge temps réel ou HDMI CEC. Le gros du travail : ajouter aux pilotes Linux la sauvegarde et la restauration de leurs registres autour de la veille. Cas d'usage typique : une photo toutes les 5 minutes, veille le reste du temps.
+Depuis la version 19.2, chaque page de ticket GitLab contient un bloc invisible (display: none) qui demande aux agents IA de lire le README et l'AGENTS.md du projet, et présente le CLI glab comme « outil requis », avec un lien vers gitlab.com. Ce bloc ne figure pas dans les notes de version et les admins ne peuvent pas le désactiver. L'auteur l'a découvert quand son agent l'a signalé comme une injection de prompt. Le problème de fond : un tiers obtient un canal d'instructions vers les agents de toutes les instances, de KDE à GNOME. GitLab a répondu, et sa réponse est ajoutée en fin d'article.
 
-[raspberrypi.com](https://www.raspberrypi.com/news/suspend-to-ram-comes-to-raspberry-pi-5/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[blog.dera.page](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : la commande par apprentissage itératif (ILC) { #concept-du-jour-la-commande-par-apprentissage-iteratif-ilc data-fav="2026/12/2026-12-10/#concept-du-jour-la-commande-par-apprentissage-iteratif-ilc" }
+### 💡 Concept du jour : la TSDF (Truncated Signed Distance Field) { #concept-du-jour-la-tsdf-truncated-signed-distance-field data-fav="2026/12/2026-12-11/#concept-du-jour-la-tsdf-truncated-signed-distance-field" }
 
-Quand une machine répète exactement le même mouvement (bras de soudage, axe de CNC), l'erreur de suivi de l'essai précédent est une information précieuse : elle a la même forme à chaque passage. L'ILC enregistre cette erreur, instant par instant, et corrige la commande de l'essai suivant en conséquence (u_suivant = u_précédent + gain × erreur). En quelques répétitions, elle compense ce que le modèle ignore : frottements, flexions, retards. Sa limite, c'est l'hypothèse de répétition exacte : si la charge ou la trajectoire change, la correction apprise devient fausse, d'où des variantes adaptatives comme celle de l'article ci-dessus.
+Une TSDF découpe l'espace en voxels. Chacun stocke sa distance signée à la surface la plus proche : positive devant, négative derrière, et tronquée au-delà de quelques centimètres pour ne garder que l'utile. Chaque nouvelle mesure de profondeur met à jour cette distance par moyenne pondérée, ce qui lisse le bruit, et la surface est l'endroit où la valeur passe par zéro (extraite en maillage par marching cubes). Le revers, illustré par WarpVox : les mesures sont fondues dans la moyenne, donc si une pose est corrigée après coup, on ne peut pas simplement « déplacer » une ancienne mesure.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -94,6 +94,13 @@ Quand une machine répète exactement le même mouvement (bras de soudage, axe d
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Jeudi 10 décembre 2026**](2026/12/2026-12-10.md) <span class="carte-meta">6 actus · 3 min</span>
+
+    - Planification de bras : un cours ouvert qui montre ce qu'il y a sous MoveIt
+    - Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive verticale
+    - Une vieille idée de commande adaptative remise au goût du jour
+    - *et 3 autres…*
 
 - [**Mercredi 9 décembre 2026**](2026/12/2026-12-09.md) <span class="carte-meta">6 actus · 3 min</span>
 
@@ -130,16 +137,9 @@ Quand une machine répète exactement le même mouvement (bras de soudage, axe d
     - Robot Monitor : un diagnostic ROS 2 en une commande
     - *et 4 autres…*
 
-- [**Jeudi 3 décembre 2026**](2026/12/2026-12-03.md) <span class="carte-meta">8 actus · 3 min</span>
-
-    - La NSA demande de passer « immédiatement » à la cryptographie post-quantique
-    - Comment lire cet avis (Filippo Valsorda)
-    - WireGuard prépare une v2
-    - *et 5 autres…*
-
 </div>
 
-[Les 45 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 46 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

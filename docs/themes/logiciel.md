@@ -8,12 +8,13 @@ search:
 
 # logiciel
 
-40 actus sur ce thème · [tous les thèmes](../tags.md)
+41 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [GitLab glisse des consignes cachées pour les agents IA dans chaque instance](../2026/12/2026-12-11.md#gitlab-glisse-des-consignes-cachees-pour-les-agents-ia-dans-chaque-instance) <span class="carte-meta">11 déc.</span>
 - [Open Robotics rejoint la Space Grade Linux Foundation](../2026/12/2026-12-10.md#open-robotics-rejoint-la-space-grade-linux-foundation) <span class="carte-meta">10 déc.</span>
 - [SBOM pour les paquets ROS 2 : le Cyber Resilience Act pousse](../2026/12/2026-12-09.md#sbom-pour-les-paquets-ros-2-le-cyber-resilience-act-pousse) <span class="carte-meta">9 déc.</span>
 - [Linux : un utilisateur sans privilèges peut détourner un port TCP (CVE-2026-143532)](../2026/12/2026-12-08.md#linux-un-utilisateur-sans-privileges-peut-detourner-un-port-tcp-cve-2026-143532) <span class="carte-meta">8 déc.</span>

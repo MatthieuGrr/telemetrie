@@ -8,12 +8,15 @@ search:
 
 # IA
 
-46 actus sur ce thème · [tous les thèmes](../tags.md)
+49 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Une caméra qui pilote seule un bras UR](../2026/12/2026-12-11.md#une-camera-qui-pilote-seule-un-bras-ur) <span class="carte-meta">11 déc.</span>
+- [FACT : quand la majorité des logs d'entraînement sont faux](../2026/12/2026-12-11.md#fact-quand-la-majorite-des-logs-dentrainement-sont-faux) <span class="carte-meta">11 déc.</span>
+- [GitLab glisse des consignes cachées pour les agents IA dans chaque instance](../2026/12/2026-12-11.md#gitlab-glisse-des-consignes-cachees-pour-les-agents-ia-dans-chaque-instance) <span class="carte-meta">11 déc.</span>
 - [Une vieille idée de commande adaptative remise au goût du jour](../2026/12/2026-12-10.md#une-vieille-idee-de-commande-adaptative-remise-au-gout-du-jour) <span class="carte-meta">10 déc.</span>
 - [Ce que 40 ms de latence font à une politique de marche apprise](../2026/12/2026-12-09.md#ce-que-40-ms-de-latence-font-a-une-politique-de-marche-apprise) <span class="carte-meta">9 déc.</span>
 - [Faire tourner un modèle VLA de navigation entièrement à bord d'un Jetson](../2026/12/2026-12-09.md#faire-tourner-un-modele-vla-de-navigation-entierement-a-bord-dun-jetson) <span class="carte-meta">9 déc.</span>

@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-45 veilles et 275 actus, de la plus récente à la plus ancienne.
+46 veilles et 281 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Vendredi 11 décembre 2026**](2026/12/2026-12-11.md) <span class="carte-meta">6 actus</span>  
+Une caméra qui pilote seule un bras UR · WarpVox : réparer une carte TSDF après une fermeture de boucle sans… · FACT : quand la majorité des logs d'entraînement sont faux · Asservissement visuel : pourquoi un petit terme de pose suffit · GitLab glisse des consignes cachées pour les agents IA dans chaque…
 
 [**Jeudi 10 décembre 2026**](2026/12/2026-12-10.md) <span class="carte-meta">6 actus</span>  
 Planification de bras : un cours ouvert qui montre ce qu'il y a sous… · Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive… · Une vieille idée de commande adaptative remise au goût du jour · Open Robotics rejoint la Space Grade Linux Foundation · Raspberry Pi 5 : la mise en veille en RAM arrive (230 à 370 mW)
