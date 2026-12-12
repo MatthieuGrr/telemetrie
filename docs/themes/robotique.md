@@ -8,12 +8,15 @@ search:
 
 # robotique
 
-145 actus sur ce thème · [tous les thèmes](../tags.md)
+148 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [tf2_shm : un seul tampon TF partagé par machine](../2026/12/2026-12-12.md#tf2shm-un-seul-tampon-tf-partage-par-machine) <span class="carte-meta">12 déc.</span>
+- [ROS : ménage dans Rolling et Lyrical](../2026/12/2026-12-12.md#ros-menage-dans-rolling-et-lyrical) <span class="carte-meta">12 déc.</span>
+- [Journaliser les goals d'actions ROS 2 de façon infalsifiable](../2026/12/2026-12-12.md#journaliser-les-goals-dactions-ros-2-de-facon-infalsifiable) <span class="carte-meta">12 déc.</span>
 - [Une caméra qui pilote seule un bras UR](../2026/12/2026-12-11.md#une-camera-qui-pilote-seule-un-bras-ur) <span class="carte-meta">11 déc.</span>
 - [WarpVox : réparer une carte TSDF après une fermeture de boucle sans tout recalculer](../2026/12/2026-12-11.md#warpvox-reparer-une-carte-tsdf-apres-une-fermeture-de-boucle-sans-tout-recalculer) <span class="carte-meta">11 déc.</span>
 - [FACT : quand la majorité des logs d'entraînement sont faux](../2026/12/2026-12-11.md#fact-quand-la-majorite-des-logs-dentrainement-sont-faux) <span class="carte-meta">11 déc.</span>

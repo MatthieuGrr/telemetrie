@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-46 veilles et 281 actus, de la plus récente à la plus ancienne.
+47 veilles et 287 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Samedi 12 décembre 2026**](2026/12/2026-12-12.md) <span class="carte-meta">6 actus</span>  
+tf2_shm : un seul tampon TF partagé par machine · ROS : ménage dans Rolling et Lyrical · Journaliser les goals d'actions ROS 2 de façon infalsifiable · CR-8 : un SDR cohérent à 8 voies abordable · M5Stack Stamp-S3 Mini : un ESP32-S3 avec 8 Mo de PSRAM sur 19 × 18 mm
 
 [**Vendredi 11 décembre 2026**](2026/12/2026-12-11.md) <span class="carte-meta">6 actus</span>  
 Une caméra qui pilote seule un bras UR · WarpVox : réparer une carte TSDF après une fermeture de boucle sans… · FACT : quand la majorité des logs d'entraînement sont faux · Asservissement visuel : pourquoi un petit terme de pose suffit · GitLab glisse des consignes cachées pour les agents IA dans chaque…

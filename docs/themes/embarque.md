@@ -8,12 +8,13 @@ search:
 
 # embarqué
 
-50 actus sur ce thème · [tous les thèmes](../tags.md)
+51 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [M5Stack Stamp-S3 Mini : un ESP32-S3 avec 8 Mo de PSRAM sur 19 × 18 mm](../2026/12/2026-12-12.md#m5stack-stamp-s3-mini-un-esp32-s3-avec-8-mo-de-psram-sur-19-18-mm) <span class="carte-meta">12 déc.</span>
 - [Raspberry Pi 5 : la mise en veille en RAM arrive (230 à 370 mW)](../2026/12/2026-12-10.md#raspberry-pi-5-la-mise-en-veille-en-ram-arrive-230-a-370-mw) <span class="carte-meta">10 déc.</span>
 - [ESP-IDF v6.2-beta1](../2026/12/2026-12-09.md#esp-idf-v62-beta1) <span class="carte-meta">9 déc.</span>
 - [LoRa sur 3 km pour un refuge sans internet](../2026/12/2026-12-08.md#lora-sur-3-km-pour-un-refuge-sans-internet) <span class="carte-meta">8 déc.</span>

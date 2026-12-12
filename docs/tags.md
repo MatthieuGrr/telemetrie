@@ -11,30 +11,30 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[robotique <small>145</small>](#robotique){ .tag } [embarqué <small>50</small>](#embarque){ .tag } [IA <small>49</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>41</small>](#logiciel){ .tag } [matériel <small>67</small>](#materiel){ .tag } [open source <small>23</small>](#open-source){ .tag } [sécurité <small>18</small>](#securite){ .tag } [recherche <small>28</small>](#recherche){ .tag } [concept <small>44</small>](#concept){ .tag } [tech <small>2</small>](#tech){ .tag }
+[robotique <small>148</small>](#robotique){ .tag } [embarqué <small>51</small>](#embarque){ .tag } [IA <small>49</small>](#ia){ .tag } [spatial <small>2</small>](#spatial){ .tag } [logiciel <small>44</small>](#logiciel){ .tag } [matériel <small>69</small>](#materiel){ .tag } [open source <small>23</small>](#open-source){ .tag } [sécurité <small>18</small>](#securite){ .tag } [recherche <small>28</small>](#recherche){ .tag } [concept <small>45</small>](#concept){ .tag } [tech <small>2</small>](#tech){ .tag }
 { .veille-tags }
 
 ## robotique { #robotique }
 
+- [tf2_shm : un seul tampon TF partagé par machine](2026/12/2026-12-12.md#tf2shm-un-seul-tampon-tf-partage-par-machine) <span class="carte-meta">12 déc.</span>
+- [ROS : ménage dans Rolling et Lyrical](2026/12/2026-12-12.md#ros-menage-dans-rolling-et-lyrical) <span class="carte-meta">12 déc.</span>
+- [Journaliser les goals d'actions ROS 2 de façon infalsifiable](2026/12/2026-12-12.md#journaliser-les-goals-dactions-ros-2-de-facon-infalsifiable) <span class="carte-meta">12 déc.</span>
 - [Une caméra qui pilote seule un bras UR](2026/12/2026-12-11.md#une-camera-qui-pilote-seule-un-bras-ur) <span class="carte-meta">11 déc.</span>
 - [WarpVox : réparer une carte TSDF après une fermeture de boucle sans tout recalculer](2026/12/2026-12-11.md#warpvox-reparer-une-carte-tsdf-apres-une-fermeture-de-boucle-sans-tout-recalculer) <span class="carte-meta">11 déc.</span>
 - [FACT : quand la majorité des logs d'entraînement sont faux](2026/12/2026-12-11.md#fact-quand-la-majorite-des-logs-dentrainement-sont-faux) <span class="carte-meta">11 déc.</span>
-- [Planification de bras : un cours ouvert qui montre ce qu'il y a sous MoveIt](2026/12/2026-12-10.md#planification-de-bras-un-cours-ouvert-qui-montre-ce-quil-y-a-sous-moveit) <span class="carte-meta">10 déc.</span>
-- [Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive verticale](2026/12/2026-12-10.md#odometrie-roue-camera-utiliser-le-sol-vu-pour-corriger-la-derive-verticale) <span class="carte-meta">10 déc.</span>
-- [Une vieille idée de commande adaptative remise au goût du jour](2026/12/2026-12-10.md#une-vieille-idee-de-commande-adaptative-remise-au-gout-du-jour) <span class="carte-meta">10 déc.</span>
 
-[Les 145 actus « robotique » →](themes/robotique.md){ .lien-suite }
+[Les 148 actus « robotique » →](themes/robotique.md){ .lien-suite }
 
 ## embarqué { #embarque }
 
+- [M5Stack Stamp-S3 Mini : un ESP32-S3 avec 8 Mo de PSRAM sur 19 × 18 mm](2026/12/2026-12-12.md#m5stack-stamp-s3-mini-un-esp32-s3-avec-8-mo-de-psram-sur-19-18-mm) <span class="carte-meta">12 déc.</span>
 - [Raspberry Pi 5 : la mise en veille en RAM arrive (230 à 370 mW)](2026/12/2026-12-10.md#raspberry-pi-5-la-mise-en-veille-en-ram-arrive-230-a-370-mw) <span class="carte-meta">10 déc.</span>
 - [ESP-IDF v6.2-beta1](2026/12/2026-12-09.md#esp-idf-v62-beta1) <span class="carte-meta">9 déc.</span>
 - [LoRa sur 3 km pour un refuge sans internet](2026/12/2026-12-08.md#lora-sur-3-km-pour-un-refuge-sans-internet) <span class="carte-meta">8 déc.</span>
 - [L'IA submerge les mainteneurs open source : Raspberry Pi, Home Assistant et Linux s'adaptent](2026/12/2026-12-06.md#lia-submerge-les-mainteneurs-open-source-raspberry-pi-home-assistant-et-linux-sadaptent) <span class="carte-meta">6 déc.</span>
 - [Kinetifact : un robot URDF qui embarque ses propres articulations dans un fichier 3D](2026/12/2026-12-06.md#kinetifact-un-robot-urdf-qui-embarque-ses-propres-articulations-dans-un-fichier-3d) <span class="carte-meta">6 déc.</span>
-- [Cogless : un ESC brushless open source sur un seul MCU RISC-V](2026/12/2026-12-05.md#cogless-un-esc-brushless-open-source-sur-un-seul-mcu-risc-v) <span class="carte-meta">5 déc.</span>
 
-[Les 50 actus « embarqué » →](themes/embarque.md){ .lien-suite }
+[Les 51 actus « embarqué » →](themes/embarque.md){ .lien-suite }
 
 ## IA { #ia }
 
@@ -56,25 +56,25 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## logiciel { #logiciel }
 
+- [tf2_shm : un seul tampon TF partagé par machine](2026/12/2026-12-12.md#tf2shm-un-seul-tampon-tf-partage-par-machine) <span class="carte-meta">12 déc.</span>
+- [Journaliser les goals d'actions ROS 2 de façon infalsifiable](2026/12/2026-12-12.md#journaliser-les-goals-dactions-ros-2-de-facon-infalsifiable) <span class="carte-meta">12 déc.</span>
+- [CR-8 : un SDR cohérent à 8 voies abordable](2026/12/2026-12-12.md#cr-8-un-sdr-coherent-a-8-voies-abordable) <span class="carte-meta">12 déc.</span>
 - [GitLab glisse des consignes cachées pour les agents IA dans chaque instance](2026/12/2026-12-11.md#gitlab-glisse-des-consignes-cachees-pour-les-agents-ia-dans-chaque-instance) <span class="carte-meta">11 déc.</span>
 - [Open Robotics rejoint la Space Grade Linux Foundation](2026/12/2026-12-10.md#open-robotics-rejoint-la-space-grade-linux-foundation) <span class="carte-meta">10 déc.</span>
 - [SBOM pour les paquets ROS 2 : le Cyber Resilience Act pousse](2026/12/2026-12-09.md#sbom-pour-les-paquets-ros-2-le-cyber-resilience-act-pousse) <span class="carte-meta">9 déc.</span>
-- [Linux : un utilisateur sans privilèges peut détourner un port TCP (CVE-2026-143532)](2026/12/2026-12-08.md#linux-un-utilisateur-sans-privileges-peut-detourner-un-port-tcp-cve-2026-143532) <span class="carte-meta">8 déc.</span>
-- [L'IA submerge les mainteneurs open source : Raspberry Pi, Home Assistant et Linux s'adaptent](2026/12/2026-12-06.md#lia-submerge-les-mainteneurs-open-source-raspberry-pi-home-assistant-et-linux-sadaptent) <span class="carte-meta">6 déc.</span>
-- [BetterSPICE : simuler le circuit ET le firmware du microcontrôleur](2026/12/2026-12-05.md#betterspice-simuler-le-circuit-et-le-firmware-du-microcontroleur) <span class="carte-meta">5 déc.</span>
 
-[Les 41 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
+[Les 44 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
 
 ## matériel { #materiel }
 
+- [CR-8 : un SDR cohérent à 8 voies abordable](2026/12/2026-12-12.md#cr-8-un-sdr-coherent-a-8-voies-abordable) <span class="carte-meta">12 déc.</span>
+- [M5Stack Stamp-S3 Mini : un ESP32-S3 avec 8 Mo de PSRAM sur 19 × 18 mm](2026/12/2026-12-12.md#m5stack-stamp-s3-mini-un-esp32-s3-avec-8-mo-de-psram-sur-19-18-mm) <span class="carte-meta">12 déc.</span>
 - [Raspberry Pi 5 : la mise en veille en RAM arrive (230 à 370 mW)](2026/12/2026-12-10.md#raspberry-pi-5-la-mise-en-veille-en-ram-arrive-230-a-370-mw) <span class="carte-meta">10 déc.</span>
 - [ESP-IDF v6.2-beta1](2026/12/2026-12-09.md#esp-idf-v62-beta1) <span class="carte-meta">9 déc.</span>
 - [AMD rachète Robotec.ai, spécialiste de la simulation robotique](2026/12/2026-12-08.md#amd-rachete-robotecai-specialiste-de-la-simulation-robotique) <span class="carte-meta">8 déc.</span>
 - [LoRa sur 3 km pour un refuge sans internet](2026/12/2026-12-08.md#lora-sur-3-km-pour-un-refuge-sans-internet) <span class="carte-meta">8 déc.</span>
-- [HiSilicon Hi3403V100 : un SoC de vision 4K pour drones](2026/12/2026-12-08.md#hisilicon-hi3403v100-un-soc-de-vision-4k-pour-drones) <span class="carte-meta">8 déc.</span>
-- [OAK 4 Lite : stéréo neuronale et temps de vol fusionnés dans la caméra](2026/12/2026-12-06.md#oak-4-lite-stereo-neuronale-et-temps-de-vol-fusionnes-dans-la-camera) <span class="carte-meta">6 déc.</span>
 
-[Les 67 actus « matériel » →](themes/materiel.md){ .lien-suite }
+[Les 69 actus « matériel » →](themes/materiel.md){ .lien-suite }
 
 ## open source { #open-source }
 
@@ -111,14 +111,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## concept { #concept }
 
+- [💡 Concept du jour : le futex](2026/12/2026-12-12.md#concept-du-jour-le-futex) <span class="carte-meta">12 déc.</span>
 - [💡 Concept du jour : la TSDF (Truncated Signed Distance Field)](2026/12/2026-12-11.md#concept-du-jour-la-tsdf-truncated-signed-distance-field) <span class="carte-meta">11 déc.</span>
 - [💡 Concept du jour : la commande par apprentissage itératif (ILC)](2026/12/2026-12-10.md#concept-du-jour-la-commande-par-apprentissage-iteratif-ilc) <span class="carte-meta">10 déc.</span>
 - [💡 Concept du jour : le SBOM (Software Bill of Materials)](2026/12/2026-12-09.md#concept-du-jour-le-sbom-software-bill-of-materials) <span class="carte-meta">9 déc.</span>
 - [💡 Concept du jour : SO_REUSEPORT](2026/12/2026-12-08.md#concept-du-jour-soreuseport) <span class="carte-meta">8 déc.</span>
 - [Concept du jour : le fichier de verrouillage (lockfile)](2026/12/2026-12-06.md#concept-du-jour-le-fichier-de-verrouillage-lockfile) <span class="carte-meta">6 déc.</span>
-- [Concept du jour : l'entrée de coupure (« break ») d'un timer PWM](2026/12/2026-12-05.md#concept-du-jour-lentree-de-coupure-break-dun-timer-pwm) <span class="carte-meta">5 déc.</span>
 
-[Les 44 actus « concept » →](themes/concept.md){ .lien-suite }
+[Les 45 actus « concept » →](themes/concept.md){ .lien-suite }
 
 ## tech { #tech }
 
