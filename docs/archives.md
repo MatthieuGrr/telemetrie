@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-47 veilles et 287 actus, de la plus récente à la plus ancienne.
+48 veilles et 293 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Dimanche 13 décembre 2026**](2026/12/2026-12-13.md) <span class="carte-meta">6 actus</span>  
+Nav2 Lyrical 1.5.4 : un changement d'API cassant, et pourquoi · ros2-agent-kit : des garde-fous pour les agents de code IA sur ROS 2 · Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique · Pilote Wi-Fi MediaTek mt_wifi : contournement de WPA2/WPA3 dans de… · OpenAI publie des preuves de l'hypothèse de Riemann et de la…
 
 [**Samedi 12 décembre 2026**](2026/12/2026-12-12.md) <span class="carte-meta">6 actus</span>  
 tf2_shm : un seul tampon TF partagé par machine · ROS : ménage dans Rolling et Lyrical · Journaliser les goals d'actions ROS 2 de façon infalsifiable · CR-8 : un SDR cohérent à 8 voies abordable · M5Stack Stamp-S3 Mini : un ESP32-S3 avec 8 Mo de PSRAM sur 19 × 18 mm

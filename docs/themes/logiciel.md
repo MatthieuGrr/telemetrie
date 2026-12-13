@@ -8,12 +8,13 @@ search:
 
 # logiciel
 
-44 actus sur ce thème · [tous les thèmes](../tags.md)
+45 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [OpenAI publie des preuves de l'hypothèse de Riemann et de la conjecture abc, vérifiées en Lean](../2026/12/2026-12-13.md#openai-publie-des-preuves-de-lhypothese-de-riemann-et-de-la-conjecture-abc-verifiees-en-lean) <span class="carte-meta">13 déc.</span>
 - [tf2_shm : un seul tampon TF partagé par machine](../2026/12/2026-12-12.md#tf2shm-un-seul-tampon-tf-partage-par-machine) <span class="carte-meta">12 déc.</span>
 - [Journaliser les goals d'actions ROS 2 de façon infalsifiable](../2026/12/2026-12-12.md#journaliser-les-goals-dactions-ros-2-de-facon-infalsifiable) <span class="carte-meta">12 déc.</span>
 - [CR-8 : un SDR cohérent à 8 voies abordable](../2026/12/2026-12-12.md#cr-8-un-sdr-coherent-a-8-voies-abordable) <span class="carte-meta">12 déc.</span>

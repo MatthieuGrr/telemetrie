@@ -8,12 +8,14 @@ search:
 
 # robotique
 
-148 actus sur ce thème · [tous les thèmes](../tags.md)
+150 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Nav2 Lyrical 1.5.4 : un changement d'API cassant, et pourquoi](../2026/12/2026-12-13.md#nav2-lyrical-154-un-changement-dapi-cassant-et-pourquoi) <span class="carte-meta">13 déc.</span>
+- [ros2-agent-kit : des garde-fous pour les agents de code IA sur ROS 2](../2026/12/2026-12-13.md#ros2-agent-kit-des-garde-fous-pour-les-agents-de-code-ia-sur-ros-2) <span class="carte-meta">13 déc.</span>
 - [tf2_shm : un seul tampon TF partagé par machine](../2026/12/2026-12-12.md#tf2shm-un-seul-tampon-tf-partage-par-machine) <span class="carte-meta">12 déc.</span>
 - [ROS : ménage dans Rolling et Lyrical](../2026/12/2026-12-12.md#ros-menage-dans-rolling-et-lyrical) <span class="carte-meta">12 déc.</span>
 - [Journaliser les goals d'actions ROS 2 de façon infalsifiable](../2026/12/2026-12-12.md#journaliser-les-goals-dactions-ros-2-de-facon-infalsifiable) <span class="carte-meta">12 déc.</span>

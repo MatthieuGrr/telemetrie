@@ -8,12 +8,14 @@ search:
 
 # matériel
 
-69 actus sur ce thème · [tous les thèmes](../tags.md)
+71 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique](../2026/12/2026-12-13.md#rouvrir-le-swd-verrouille-dun-efm32-par-impulsion-electromagnetique) <span class="carte-meta">13 déc.</span>
+- [Pilote Wi-Fi MediaTek mt_wifi : contournement de WPA2/WPA3 dans de nombreux routeurs](../2026/12/2026-12-13.md#pilote-wi-fi-mediatek-mtwifi-contournement-de-wpa2wpa3-dans-de-nombreux-routeurs) <span class="carte-meta">13 déc.</span>
 - [CR-8 : un SDR cohérent à 8 voies abordable](../2026/12/2026-12-12.md#cr-8-un-sdr-coherent-a-8-voies-abordable) <span class="carte-meta">12 déc.</span>
 - [M5Stack Stamp-S3 Mini : un ESP32-S3 avec 8 Mo de PSRAM sur 19 × 18 mm](../2026/12/2026-12-12.md#m5stack-stamp-s3-mini-un-esp32-s3-avec-8-mo-de-psram-sur-19-18-mm) <span class="carte-meta">12 déc.</span>
 - [Raspberry Pi 5 : la mise en veille en RAM arrive (230 à 370 mW)](../2026/12/2026-12-10.md#raspberry-pi-5-la-mise-en-veille-en-ram-arrive-230-a-370-mw) <span class="carte-meta">10 déc.</span>

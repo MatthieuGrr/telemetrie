@@ -15,76 +15,76 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-12.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-13.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Samedi 12 décembre 2026](2026/12/2026-12-12.md) { .jour }
+## [Dimanche 13 décembre 2026](2026/12/2026-12-13.md) { .jour }
 
 **6 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### tf2_shm : un seul tampon TF partagé par machine { #tf2shm-un-seul-tampon-tf-partage-par-machine data-fav="2026/12/2026-12-12/#tf2shm-un-seul-tampon-tf-partage-par-machine" }
+### Nav2 Lyrical 1.5.4 : un changement d'API cassant, et pourquoi { #nav2-lyrical-154-un-changement-dapi-cassant-et-pourquoi data-fav="2026/12/2026-12-13/#nav2-lyrical-154-un-changement-dapi-cassant-et-pourquoi" }
 
-Sur un robot ROS 2, chaque nœud qui utilise TF s'abonne à /tf et garde son propre historique des transformations : avec des dizaines de nœuds, ça finit par coûter cher. tf2_shm garde cet historique une seule fois, en mémoire partagée, et les clients C++/Python la lisent directement, sans verrou : si l'écrivain écrase un échantillon pendant une lecture, le lecteur s'en aperçoit et recommence. Mesures de l'auteur avec 32 clients C++ : 0,11 cœur et 87 Mio au lieu de 0,72 cœur et 223 Mio. Une lecture qui attend une transformation manquante se termine en ~20 µs au lieu de ~8 ms. Pour un ou deux nœuds, le TF2 standard reste plus simple.
+Steve Macenski annonce que Nav2 1.5.4, attendu la semaine prochaine pour Lyrical, retire un callback « goal reçu » du Simple Action Server. Cette fonction servait à refuser une requête invalide dès sa réception plutôt qu'en cours de traitement. Mais elle cassait la préemption quand on change d'arbre de comportement dans le BT Navigator, et le correctif devenait trop complexe pour être fusionné sans risque : l'équipe a donc préféré revenir en arrière. Pour ceux qui ont écrit leurs propres Task Servers, il suffit en général de retirer un `nullptr`. La version apporte aussi des critics MPPI pour bases omnidirectionnelles et mécanum, la parallélisation OpenMP d'un critic de coût et un Progress Checker composable (court terme + long terme).
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/tf2-shm-one-tf-buffer-per-machine/60848){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/nav2-lyrical-1-5-4-breaking-api-change/60876){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### ROS : ménage dans Rolling et Lyrical { #ros-menage-dans-rolling-et-lyrical data-fav="2026/12/2026-12-12/#ros-menage-dans-rolling-et-lyrical" }
+### ros2-agent-kit : des garde-fous pour les agents de code IA sur ROS 2 { #ros2-agent-kit-des-garde-fous-pour-les-agents-de-code-ia-sur-ros-2 data-fav="2026/12/2026-12-13/#ros2-agent-kit-des-garde-fous-pour-les-agents-de-code-ia-sur-ros-2" }
 
-Open Robotics retire des distributions 17 dépôts (Rolling) et 28 (Lyrical) qui n'ont jamais compilé sur la ferme de build, parmi lesquels lanelet2, rplidar_ros, plotjuggler_ros et performance_test. Les critères : aucun build Ubuntu amd64 réussi, publié il y a plus de 3 mois, et aucun paquet publié qui en dépend. Il suffit de corriger le paquet puis de relancer bloom-release pour qu'il revienne. L'auteur publie aussi un graphe des dépendances qui montre quels échecs bloquent le plus de paquets.
+Tomoya Fujita, contributeur de longue date au cœur de ROS 2, publie un ensemble de skills, hooks et vérifications compatible avec Claude Code, Codex et Gemini CLI. Il fait respecter la politique OSRF sur les contributions assistées par IA : `git commit` reste bloqué tant que l'auteur n'est pas l'humain et qu'il manque la signature DCO, et `git push` exige un build et des tests réussis sur l'arbre courant. Le travail visant une distribution en fin de vie est arrêté d'emblée. Les mêmes contrôles existent en hooks pre-commit et en GitHub Action, pour ceux qui n'utilisent pas d'agent.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/un-releasing-never-built-packages-from-rolling-and-lyrical/60842){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/ros2-agent-kit-agent-skills-and-policy-gates-for-ai-assisted-ros-2-development/60884){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Journaliser les goals d'actions ROS 2 de façon infalsifiable { #journaliser-les-goals-dactions-ros-2-de-facon-infalsifiable data-fav="2026/12/2026-12-12/#journaliser-les-goals-dactions-ros-2-de-facon-infalsifiable" }
+### Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique { #rouvrir-le-swd-verrouille-dun-efm32-par-impulsion-electromagnetique data-fav="2026/12/2026-12-13/#rouvrir-le-swd-verrouille-dun-efm32-par-impulsion-electromagnetique" }
 
-Un rosbag montre ce qui a circulé sur les topics, mais il ne prouve pas après un incident quel goal a été envoyé, par quel code, et que le fichier n'a pas été modifié depuis. Ce prototype en un seul fichier Python enveloppe l'ActionClient de rclpy. Il inscrit chaque goal et son résultat dans une chaîne de hachage (format ouvert PALA-1), où toute modification, suppression ou réordonnancement se voit. Le journal ne stocke que des empreintes et le bag garde le contenu. C'est honnêtement limité : testé uniquement sur turtlesim, et ce n'est pas une fonction de sécurité.
+Un chercheur détaille l'extraction du firmware d'un volet roulant connecté Bosch dont le microcontrôleur EFM32 a son port de debug verrouillé. Normalement, le déverrouiller efface la flash. Il recycle un générateur de transitoires CEM d'occasion, modifié pour être déclenché de l'extérieur avec peu de gigue. Une mesure de consommation sur un condensateur de découplage lui donne le moment où, au démarrage, la puce lit ses bits de verrouillage. Ensuite, il cherche par force brute la position de la sonde et l'amplitude, à la frontière entre « rien ne se passe » et « reset ». La vulnérabilité était connue depuis 2021, mais la démarche, pas à pas, est très pédagogique.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/recording-which-action-goals-were-sent-in-a-tamper-evident-log-one-file-rclpy-tried-on-lyrical-turtlesim/60740){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[GitHub](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### CR-8 : un SDR cohérent à 8 voies abordable { #cr-8-un-sdr-coherent-a-8-voies-abordable data-fav="2026/12/2026-12-12/#cr-8-un-sdr-coherent-a-8-voies-abordable" }
+### Pilote Wi-Fi MediaTek mt_wifi : contournement de WPA2/WPA3 dans de nombreux routeurs { #pilote-wi-fi-mediatek-mtwifi-contournement-de-wpa2wpa3-dans-de-nombreux-routeurs data-fav="2026/12/2026-12-13/#pilote-wi-fi-mediatek-mtwifi-contournement-de-wpa2wpa3-dans-de-nombreux-routeurs" }
 
-Le CR-8 est conçu par l'auteur du logiciel SDR++. Il aligne huit tuners R820T2 (ceux des clés RTL-SDR) sur un seul ADC 12 bits à 8 voies, une horloge commune et un FPGA ECP5. Un synthétiseur de calibration aligne les phases, à moins de 1° annoncé à 1,75 GHz. Avec plusieurs voies cohérentes, on peut trouver la direction d'un émetteur (logiciel de radiogoniométrie fourni) ou former un faisceau. Il se raccorde en USB 3 et accepte une référence GPSDO 10 MHz/1PPS. Le projet est en financement participatif.
+Une publication sur oss-security décrit des dizaines de failles dans mt_wifi, le pilote propriétaire de point d'accès de MediaTek présent dans le firmware d'origine de routeurs GL.iNet, ASUS, Xiaomi, TP-Link ou Cudy. Les plus graves : on peut s'associer sans mot de passe (handshake avec une PMK nulle, y compris en WPA3 seul), et un générateur pseudo-aléatoire LFSR 32 bits permet de retrouver hors ligne, en une dizaine de secondes, les clés d'une session WPA3 capturée. Plusieurs requêtes non authentifiées font aussi redémarrer le routeur. Une leçon classique d'embarqué : un mauvais RNG suffit à ruiner une crypto solide. D'après l'auteur, la plupart des correctifs manquent dans les firmwares livrés, et la parade pratique consiste à passer sous OpenWrt avec le pilote libre mt76.
 
-[CNX Software](https://www.cnx-software.com/2026/12/10/dragon-labs-cr-8-8-channel-coherent-sdr-supports-up-to-8-mhz-per-channel-25-mhz-to-1750-mhz-tuning-range/){ .src target="_blank" rel="noopener" } [logiciel](themes/logiciel.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[openwall.com](https://www.openwall.com/lists/oss-security/2026/12/12/5){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag } [embarqué](themes/embarque.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### M5Stack Stamp-S3 Mini : un ESP32-S3 avec 8 Mo de PSRAM sur 19 × 18 mm { #m5stack-stamp-s3-mini-un-esp32-s3-avec-8-mo-de-psram-sur-19-18-mm data-fav="2026/12/2026-12-12/#m5stack-stamp-s3-mini-un-esp32-s3-avec-8-mo-de-psram-sur-19-18-mm" }
+### OpenAI publie des preuves de l'hypothèse de Riemann et de la conjecture abc, vérifiées en Lean { #openai-publie-des-preuves-de-lhypothese-de-riemann-et-de-la-conjecture-abc-verifiees-en-lean data-fav="2026/12/2026-12-13/#openai-publie-des-preuves-de-lhypothese-de-riemann-et-de-la-conjecture-abc-verifiees-en-lean" }
 
-Le module rétrécit tout en gagnant 8 Mo de PSRAM, grâce au boîtier-système ESP32-S3-PICO-1 (7 × 7 mm, avec flash et PSRAM intégrées). Il ajoute un chargeur de batterie Li-ion et une antenne IPEX externe. Consommation annoncée en veille profonde : 9 µA.
+OpenAI a publié des prépublications et quelque 200 000 lignes de Lean qui prouvent, entre autres, l'hypothèse de Riemann et ses généralisations, ainsi que la conjecture abc. Une vérification indépendante menée au MIT a recompilé le tout dans un bac à sable, contre une Mathlib intacte. Les 2 008 modules ont été rejoués avec deux noyaux de vérification différents, sans axiome supplémentaire. Point important, que les vérificateurs soulignent eux-mêmes : ces contrôles prouvent que les énoncés Lean sont démontrés, pas que ces énoncés disent exactement ce qu'annoncent les articles. Le travail de relecture par les mathématiciens commence.
 
-[CNX Software](https://www.cnx-software.com/2026/12/11/m5stack-stamp-s3-mini-module-shrinks-yet-adds-8mb-psram-thanks-to-esp32-s3-pico-1-n8r8-system-in-package/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[math.mit.edu](https://math.mit.edu/~drew/erh/){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : le futex { #concept-du-jour-le-futex data-fav="2026/12/2026-12-12/#concept-du-jour-le-futex" }
+### 💡 Concept du jour : l'injection de fautes (fault injection) { #concept-du-jour-linjection-de-fautes-fault-injection data-fav="2026/12/2026-12-13/#concept-du-jour-linjection-de-fautes-fault-injection" }
 
-Un futex (« fast userspace mutex ») est un appel système Linux qui permet à un thread de dormir en attendant qu'une valeur en mémoire change. Tant qu'il n'y a pas de conflit, tout se passe en espace utilisateur avec des opérations atomiques, sans passer par le noyau. Le noyau n'intervient que pour endormir un thread qui doit attendre (FUTEX_WAIT) puis pour le réveiller (FUTEX_WAKE). C'est sur ce mécanisme que reposent les mutex et les variables de condition de la glibc. tf2_shm l'utilise directement sur sa mémoire partagée : un client qui attend une transformation dort sans consommer de CPU et se réveille dès qu'elle arrive. Il n'y a ni boucle de scrutation ni délai fixe, d'où des latences de l'ordre de la microseconde.
+Pour forcer une puce à mal se comporter, on la perturbe brièvement au bon moment : une chute de tension (« glitch » d'alimentation), une impulsion d'horloge trop courte, un champ électromagnétique ou un tir laser. Bien dosée, la perturbation ne fait pas planter la puce, elle fausse une seule opération : un test sauté, un bit inversé dans un registre. Il suffit que ça tombe sur le test « debug verrouillé ? » ou sur une vérification de signature pour passer la protection. Il faut donc trouver la bonne combinaison d'instant, de position et d'amplitude, souvent repérée grâce à des traces de consommation. Les contre-mesures : détecteurs de glitch, vérifications faites deux fois, valeurs « sûres » non triviales (pas 0/1) et oscillateurs à fréquence aléatoire.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -94,6 +94,13 @@ Un futex (« fast userspace mutex ») est un appel système Linux qui permet à 
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Samedi 12 décembre 2026**](2026/12/2026-12-12.md) <span class="carte-meta">6 actus · 3 min</span>
+
+    - tf2_shm : un seul tampon TF partagé par machine
+    - ROS : ménage dans Rolling et Lyrical
+    - Journaliser les goals d'actions ROS 2 de façon infalsifiable
+    - *et 3 autres…*
 
 - [**Vendredi 11 décembre 2026**](2026/12/2026-12-11.md) <span class="carte-meta">6 actus · 3 min</span>
 
@@ -130,16 +137,9 @@ Un futex (« fast userspace mutex ») est un appel système Linux qui permet à 
     - OAK 4 Lite : stéréo neuronale et temps de vol fusionnés dans la caméra
     - *et 4 autres…*
 
-- [**Samedi 5 décembre 2026**](2026/12/2026-12-05.md) <span class="carte-meta">7 actus · 3 min</span>
-
-    - NavRl : qui passe en premier quand plusieurs flottes partagent un couloir
-    - ROS 2 : une politique de gestion des exceptions dans l'executor ?
-    - Primvaria : des objets « difficiles » pour la simulation, tous différents
-    - *et 4 autres…*
-
 </div>
 
-[Les 47 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 48 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).
