@@ -8,12 +8,13 @@ search:
 
 # concept
 
-46 actus sur ce thème · [tous les thèmes](../tags.md)
+47 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [💡 Concept du jour : le code en temps constant](../2026/12/2026-12-14.md#concept-du-jour-le-code-en-temps-constant) <span class="carte-meta">14 déc.</span>
 - [💡 Concept du jour : l'injection de fautes (fault injection)](../2026/12/2026-12-13.md#concept-du-jour-linjection-de-fautes-fault-injection) <span class="carte-meta">13 déc.</span>
 - [💡 Concept du jour : le futex](../2026/12/2026-12-12.md#concept-du-jour-le-futex) <span class="carte-meta">12 déc.</span>
 - [💡 Concept du jour : la TSDF (Truncated Signed Distance Field)](../2026/12/2026-12-11.md#concept-du-jour-la-tsdf-truncated-signed-distance-field) <span class="carte-meta">11 déc.</span>

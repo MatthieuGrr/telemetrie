@@ -8,12 +8,15 @@ search:
 
 # robotique
 
-150 actus sur ce thème · [tous les thèmes](../tags.md)
+153 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [🦾 ufca_ik : un plugin MoveIt 2 qui trouve toutes les solutions IK de n'importe quel bras 6R](../2026/12/2026-12-14.md#ufcaik-un-plugin-moveit-2-qui-trouve-toutes-les-solutions-ik-de-nimporte-quel-bras-6r) <span class="carte-meta">14 déc.</span>
+- [🧰 bagwatch : diagnostiquer un rosbag MCAP de plusieurs Go sans le charger](../2026/12/2026-12-14.md#bagwatch-diagnostiquer-un-rosbag-mcap-de-plusieurs-go-sans-le-charger) <span class="carte-meta">14 déc.</span>
+- [📡 Attaquer un robot sans toucher au modèle : retarder ses paquets d'actions](../2026/12/2026-12-14.md#attaquer-un-robot-sans-toucher-au-modele-retarder-ses-paquets-dactions) <span class="carte-meta">14 déc.</span>
 - [Nav2 Lyrical 1.5.4 : un changement d'API cassant, et pourquoi](../2026/12/2026-12-13.md#nav2-lyrical-154-un-changement-dapi-cassant-et-pourquoi) <span class="carte-meta">13 déc.</span>
 - [ros2-agent-kit : des garde-fous pour les agents de code IA sur ROS 2](../2026/12/2026-12-13.md#ros2-agent-kit-des-garde-fous-pour-les-agents-de-code-ia-sur-ros-2) <span class="carte-meta">13 déc.</span>
 - [tf2_shm : un seul tampon TF partagé par machine](../2026/12/2026-12-12.md#tf2shm-un-seul-tampon-tf-partage-par-machine) <span class="carte-meta">12 déc.</span>

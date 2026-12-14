@@ -8,12 +8,13 @@ search:
 
 # embarqué
 
-53 actus sur ce thème · [tous les thèmes](../tags.md)
+54 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [🔐 Dropbear : des clés ECDSA récupérables à distance par mesure de temps](../2026/12/2026-12-14.md#dropbear-des-cles-ecdsa-recuperables-a-distance-par-mesure-de-temps) <span class="carte-meta">14 déc.</span>
 - [Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique](../2026/12/2026-12-13.md#rouvrir-le-swd-verrouille-dun-efm32-par-impulsion-electromagnetique) <span class="carte-meta">13 déc.</span>
 - [Pilote Wi-Fi MediaTek mt_wifi : contournement de WPA2/WPA3 dans de nombreux routeurs](../2026/12/2026-12-13.md#pilote-wi-fi-mediatek-mtwifi-contournement-de-wpa2wpa3-dans-de-nombreux-routeurs) <span class="carte-meta">13 déc.</span>
 - [M5Stack Stamp-S3 Mini : un ESP32-S3 avec 8 Mo de PSRAM sur 19 × 18 mm](../2026/12/2026-12-12.md#m5stack-stamp-s3-mini-un-esp32-s3-avec-8-mo-de-psram-sur-19-18-mm) <span class="carte-meta">12 déc.</span>

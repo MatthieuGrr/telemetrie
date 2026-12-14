@@ -15,76 +15,87 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-13.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-14.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Dimanche 13 décembre 2026](2026/12/2026-12-13.md) { .jour }
+## [Lundi 14 décembre 2026](2026/12/2026-12-14.md) { .jour }
 
-**6 actus** · 3 min de lecture
+**7 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Nav2 Lyrical 1.5.4 : un changement d'API cassant, et pourquoi { #nav2-lyrical-154-un-changement-dapi-cassant-et-pourquoi data-fav="2026/12/2026-12-13/#nav2-lyrical-154-un-changement-dapi-cassant-et-pourquoi" }
+### 🔐 Dropbear : des clés ECDSA récupérables à distance par mesure de temps { #dropbear-des-cles-ecdsa-recuperables-a-distance-par-mesure-de-temps data-fav="2026/12/2026-12-14/#dropbear-des-cles-ecdsa-recuperables-a-distance-par-mesure-de-temps" }
 
-Steve Macenski annonce que Nav2 1.5.4, attendu la semaine prochaine pour Lyrical, retire un callback « goal reçu » du Simple Action Server. Cette fonction servait à refuser une requête invalide dès sa réception plutôt qu'en cours de traitement. Mais elle cassait la préemption quand on change d'arbre de comportement dans le BT Navigator, et le correctif devenait trop complexe pour être fusionné sans risque : l'équipe a donc préféré revenir en arrière. Pour ceux qui ont écrit leurs propres Task Servers, il suffit en général de retirer un `nullptr`. La version apporte aussi des critics MPPI pour bases omnidirectionnelles et mécanum, la parallélisation OpenMP d'un critic de coût et un Progress Checker composable (court terme + long terme).
+Dropbear, le serveur SSH léger présent dans OpenWrt, Buildroot et une multitude de routeurs, caméras ou cartes embarquées, corrige la CVE-2026-146431 dans la version 2026.95. La signature ECDSA de libtomcrypt durait plus ou moins longtemps selon la clé : en ouvrant des connexions et en chronométrant les réponses, un attaquant reconstitue la clé privée. Sur une machine 32 bits avec une clé P-256, il suffit d'environ 1 300 à 2 000 signatures, contre 1,3 à 2 millions en 64 bits.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/nav2-lyrical-1-5-4-breaking-api-change/60876){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
+[seclists.org](https://seclists.org/oss-sec/2026/q4/1135){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [sécurité](themes/securite.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### ros2-agent-kit : des garde-fous pour les agents de code IA sur ROS 2 { #ros2-agent-kit-des-garde-fous-pour-les-agents-de-code-ia-sur-ros-2 data-fav="2026/12/2026-12-13/#ros2-agent-kit-des-garde-fous-pour-les-agents-de-code-ia-sur-ros-2" }
+### 📺 HDCP 2.x : 12 clés privées extraites de micrologiciels d'écrans par un agent IA { #hdcp-2x-12-cles-privees-extraites-de-micrologiciels-decrans-par-un-agent-ia data-fav="2026/12/2026-12-14/#hdcp-2x-12-cles-privees-extraites-de-micrologiciels-decrans-par-un-agent-ia" }
 
-Tomoya Fujita, contributeur de longue date au cœur de ROS 2, publie un ensemble de skills, hooks et vérifications compatible avec Claude Code, Codex et Gemini CLI. Il fait respecter la politique OSRF sur les contributions assistées par IA : `git commit` reste bloqué tant que l'auteur n'est pas l'humain et qu'il manque la signature DCO, et `git push` exige un build et des tests réussis sur l'arbre courant. Le travail visant une distribution en fin de vie est arrêté d'emblée. Les mêmes contrôles existent en hooks pre-commit et en GitHub Action, pour ceux qui n'utilisent pas d'agent.
+Un chercheur de Vector 35 (Binary Ninja) a confié à un agent IA l'analyse de 814 micrologiciels publics couvrant 303 modèles d'écrans (Samsung, LG, Asus…). Résultat : 12 clés privées HDCP 2.x et le secret global LC128, retrouvé dans 627 fichiers. L'agent a ensuite écrit en 24 h un récepteur HDCP sur FPGA (ZCU104) qui déchiffre un flux 4K protégé. Morale pour l'embarqué : une clé stockée en clair dans une image de mise à jour téléchargeable finit par être trouvée, et l'IA rend cette recherche massive à très faible coût.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/ros2-agent-kit-agent-skills-and-policy-gates-for-ai-assisted-ros-2-development/60884){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
+[binary.ninja](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique { #rouvrir-le-swd-verrouille-dun-efm32-par-impulsion-electromagnetique data-fav="2026/12/2026-12-13/#rouvrir-le-swd-verrouille-dun-efm32-par-impulsion-electromagnetique" }
+### 🦾 ufca_ik : un plugin MoveIt 2 qui trouve toutes les solutions IK de n'importe quel bras 6R { #ufcaik-un-plugin-moveit-2-qui-trouve-toutes-les-solutions-ik-de-nimporte-quel-bras-6r data-fav="2026/12/2026-12-14/#ufcaik-un-plugin-moveit-2-qui-trouve-toutes-les-solutions-ik-de-nimporte-quel-bras-6r" }
 
-Un chercheur détaille l'extraction du firmware d'un volet roulant connecté Bosch dont le microcontrôleur EFM32 a son port de debug verrouillé. Normalement, le déverrouiller efface la flash. Il recycle un générateur de transitoires CEM d'occasion, modifié pour être déclenché de l'extérieur avec peu de gigue. Une mesure de consommation sur un condensateur de découplage lui donne le moment où, au démarrage, la puce lit ses bits de verrouillage. Ensuite, il cherche par force brute la position de la sonde et l'amplitude, à la frontière entre « rien ne se passe » et « reset ». La vulnérabilité était connue depuis 2021, mais la démarche, pas à pas, est très pédagogique.
+La méthode classique de résolution analytique d'un bras 6 axes (Raghavan-Roth) demande une dérivation symbolique propre à chaque robot et échoue quand des axes se coupent ou sont parallèles, ce qui est le cas de presque tous les bras réels. ufca_ik renvoie toutes les solutions sans rien générer par robot ; il suffit d'une ligne dans kinematics.yaml. Sur 300 poses, il résout tout en 33 à 53 µs, quand KDL échoue sur environ 10 % des poses et met plus de 400 µs. Les bancs d'essai sont publics.
 
-[GitHub](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/moveit-2-ik-plugin-for-any-6r-arm-all-solutions-no-generated-code/60927){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Pilote Wi-Fi MediaTek mt_wifi : contournement de WPA2/WPA3 dans de nombreux routeurs { #pilote-wi-fi-mediatek-mtwifi-contournement-de-wpa2wpa3-dans-de-nombreux-routeurs data-fav="2026/12/2026-12-13/#pilote-wi-fi-mediatek-mtwifi-contournement-de-wpa2wpa3-dans-de-nombreux-routeurs" }
+### 🧰 bagwatch : diagnostiquer un rosbag MCAP de plusieurs Go sans le charger { #bagwatch-diagnostiquer-un-rosbag-mcap-de-plusieurs-go-sans-le-charger data-fav="2026/12/2026-12-14/#bagwatch-diagnostiquer-un-rosbag-mcap-de-plusieurs-go-sans-le-charger" }
 
-Une publication sur oss-security décrit des dizaines de failles dans mt_wifi, le pilote propriétaire de point d'accès de MediaTek présent dans le firmware d'origine de routeurs GL.iNet, ASUS, Xiaomi, TP-Link ou Cudy. Les plus graves : on peut s'associer sans mot de passe (handshake avec une PMK nulle, y compris en WPA3 seul), et un générateur pseudo-aléatoire LFSR 32 bits permet de retrouver hors ligne, en une dizaine de secondes, les clés d'une session WPA3 capturée. Plusieurs requêtes non authentifiées font aussi redémarrer le routeur. Une leçon classique d'embarqué : un mauvais RNG suffit à ruiner une crypto solide. D'après l'auteur, la plupart des correctifs manquent dans les firmwares livrés, et la parade pratique consiste à passer sous OpenWrt avec le pilote libre mt76.
+Cet outil en ligne de commande en Python pur (MIT, sans ROS installé) répond aux premières questions d'un post-mortem : un capteur s'est-il figé, la machine entière a-t-elle eu un hoquet, le robot a-t-il calé ? Il lit seulement les en-têtes des messages lourds (images, nuages de points) et ne décode que la télémétrie légère, ce qui lui permet de tourner à mémoire constante. Il regroupe les trous simultanés sur plusieurs topics en un seul événement « system_hitch » et sait relire un bag tronqué par une coupure d'alimentation.
 
-[openwall.com](https://www.openwall.com/lists/oss-security/2026/12/12/5){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag } [embarqué](themes/embarque.md){ .tag }
+[GitHub](https://github.com/subhapradeep/bagwatch){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### OpenAI publie des preuves de l'hypothèse de Riemann et de la conjecture abc, vérifiées en Lean { #openai-publie-des-preuves-de-lhypothese-de-riemann-et-de-la-conjecture-abc-verifiees-en-lean data-fav="2026/12/2026-12-13/#openai-publie-des-preuves-de-lhypothese-de-riemann-et-de-la-conjecture-abc-verifiees-en-lean" }
+### 📡 Attaquer un robot sans toucher au modèle : retarder ses paquets d'actions { #attaquer-un-robot-sans-toucher-au-modele-retarder-ses-paquets-dactions data-fav="2026/12/2026-12-14/#attaquer-un-robot-sans-toucher-au-modele-retarder-ses-paquets-dactions" }
 
-OpenAI a publié des prépublications et quelque 200 000 lignes de Lean qui prouvent, entre autres, l'hypothèse de Riemann et ses généralisations, ainsi que la conjecture abc. Une vérification indépendante menée au MIT a recompilé le tout dans un bac à sable, contre une Mathlib intacte. Les 2 008 modules ont été rejoués avec deux noyaux de vérification différents, sans axiome supplémentaire. Point important, que les vérificateurs soulignent eux-mêmes : ces contrôles prouvent que les énoncés Lean sont démontrés, pas que ces énoncés disent exactement ce qu'annoncent les articles. Le travail de relecture par les mathématiciens commence.
+Quand un modèle vision-langage-action (VLA) tourne sur un serveur distant, il envoie des « chunks » d'actions que le robot exécute à l'aveugle. Cet article teste le retard, la rétention, le rejeu, la modification bornée et la perte de messages sur SmolVLA et π0. Même avec TLS, un attaquant placé sur le chemin peut retarder les paquets : 500 ms par chunk font passer le taux de réussite de π0 de 97 % à 20 %. Des vérifications locales côté robot détectent la plupart des rejeux.
 
-[math.mit.edu](https://math.mit.edu/~drew/erh/){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.17963){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
+{ .actu-foot }
+
+</section>
+
+<section class="actu" markdown>
+
+### 📉 Un réseau de neurones dans un EKF : un résultat négatif bien mené { #un-reseau-de-neurones-dans-un-ekf-un-resultat-negatif-bien-mene data-fav="2026/12/2026-12-14/#un-reseau-de-neurones-dans-un-ekf-un-resultat-negatif-bien-mene" }
+
+Les auteurs ajoutent un petit réseau appris au modèle de vitesse d'un EKF et l'évaluent honnêtement sur les 27 sessions du jeu de données NCLT, chaque session étant testée avec un modèle entraîné sans elle. Le modèle hybride fait pire que le modèle physique seul sur toutes les sessions (erreur moyenne de 7,9 m qui passe à 12,2 m). Deux causes : il y avait peu à gagner sur la vitesse (l'erreur venait surtout du cap), et le réseau affaiblissait l'amortissement du modèle, entraînant le filtre vers des états jamais vus à l'entraînement. Une bonne leçon de méthode pour lire les papiers « physique + ML ».
+
+[arXiv](https://arxiv.org/abs/2612.18814){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [recherche](themes/recherche.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : l'injection de fautes (fault injection) { #concept-du-jour-linjection-de-fautes-fault-injection data-fav="2026/12/2026-12-13/#concept-du-jour-linjection-de-fautes-fault-injection" }
+### 💡 Concept du jour : le code en temps constant { #concept-du-jour-le-code-en-temps-constant data-fav="2026/12/2026-12-14/#concept-du-jour-le-code-en-temps-constant" }
 
-Pour forcer une puce à mal se comporter, on la perturbe brièvement au bon moment : une chute de tension (« glitch » d'alimentation), une impulsion d'horloge trop courte, un champ électromagnétique ou un tir laser. Bien dosée, la perturbation ne fait pas planter la puce, elle fausse une seule opération : un test sauté, un bit inversé dans un registre. Il suffit que ça tombe sur le test « debug verrouillé ? » ou sur une vérification de signature pour passer la protection. Il faut donc trouver la bonne combinaison d'instant, de position et d'amplitude, souvent repérée grâce à des traces de consommation. Les contre-mesures : détecteurs de glitch, vérifications faites deux fois, valeurs « sûres » non triviales (pas 0/1) et oscillateurs à fréquence aléatoire.
+Un programme cryptographique doit mettre exactement le même temps, quelles que soient les valeurs secrètes qu'il manipule. Une boucle qui s'arrête plus tôt, un `if` qui dépend d'un bit de la clé ou un accès mémoire dont l'adresse dépend du secret produisent de petites différences de durée. Mesurées sur des milliers d'exécutions, elles révèlent la clé : c'est une attaque par canal auxiliaire temporel, comme pour Dropbear. Pour s'en protéger, on remplace les branches par des opérations arithmétiques (masques, sélection sans saut) et on traite toujours le même nombre de bits. Sur microcontrôleur, il faut aussi penser au cache et aux instructions de durée variable.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -94,6 +105,13 @@ Pour forcer une puce à mal se comporter, on la perturbe brièvement au bon mome
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Dimanche 13 décembre 2026**](2026/12/2026-12-13.md) <span class="carte-meta">6 actus · 3 min</span>
+
+    - Nav2 Lyrical 1.5.4 : un changement d'API cassant, et pourquoi
+    - ros2-agent-kit : des garde-fous pour les agents de code IA sur ROS 2
+    - Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique
+    - *et 3 autres…*
 
 - [**Samedi 12 décembre 2026**](2026/12/2026-12-12.md) <span class="carte-meta">6 actus · 3 min</span>
 
@@ -130,16 +148,9 @@ Pour forcer une puce à mal se comporter, on la perturbe brièvement au bon mome
     - Linux : un utilisateur sans privilèges peut détourner un port TCP (CVE-2026-143532)
     - *et 3 autres…*
 
-- [**Dimanche 6 décembre 2026**](2026/12/2026-12-06.md) <span class="carte-meta">7 actus · 3 min</span>
-
-    - L'IA submerge les mainteneurs open source : Raspberry Pi, Home Assistant et Linux…
-    - Pixi 0.86 : corriger une dépendance vulnérable sans tout remettre à jour
-    - OAK 4 Lite : stéréo neuronale et temps de vol fusionnés dans la caméra
-    - *et 4 autres…*
-
 </div>
 
-[Les 48 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 49 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-48 veilles et 293 actus, de la plus récente à la plus ancienne.
+49 veilles et 300 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Lundi 14 décembre 2026**](2026/12/2026-12-14.md) <span class="carte-meta">7 actus</span>  
+🔐 Dropbear : des clés ECDSA récupérables à distance par mesure de… · 📺 HDCP 2.x : 12 clés privées extraites de micrologiciels d'écrans… · 🦾 ufca_ik : un plugin MoveIt 2 qui trouve toutes les solutions IK de… · 🧰 bagwatch : diagnostiquer un rosbag MCAP de plusieurs Go sans le… · 📡 Attaquer un robot sans toucher au modèle : retarder ses paquets… · 📉 Un réseau de neurones dans un EKF : un résultat négatif bien mené
 
 [**Dimanche 13 décembre 2026**](2026/12/2026-12-13.md) <span class="carte-meta">6 actus</span>  
 Nav2 Lyrical 1.5.4 : un changement d'API cassant, et pourquoi · ros2-agent-kit : des garde-fous pour les agents de code IA sur ROS 2 · Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique · Pilote Wi-Fi MediaTek mt_wifi : contournement de WPA2/WPA3 dans de… · OpenAI publie des preuves de l'hypothèse de Riemann et de la…

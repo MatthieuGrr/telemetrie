@@ -6,7 +6,42 @@
 <link rel="self" href="https://telemetrie.georger.ovh/feed.xml"/>
 <id>https://telemetrie.georger.ovh/</id>
 <author><name>Télémétrie</name></author>
-<updated>2026-12-13T06:00:00Z</updated>
+<updated>2026-12-14T06:00:00Z</updated>
+<entry>
+<title>Veille du lundi 14 décembre 2026</title>
+<link href="https://telemetrie.georger.ovh/2026/12/2026-12-14/"/>
+<id>https://telemetrie.georger.ovh/2026/12/2026-12-14/</id>
+<published>2026-12-14T06:00:00Z</published>
+<updated>2026-12-14T06:00:00Z</updated>
+<category term="robotique"/>
+<category term="IA"/>
+<category term="logiciel"/>
+<category term="embarqué"/>
+<category term="sécurité"/>
+<category term="recherche"/>
+<category term="concept"/>
+<summary>🔐 Dropbear : des clés ECDSA récupérables à distance par mesure de temps · 📺 HDCP 2.x : 12 clés privées extraites de micrologiciels d&#x27;écrans par un agent IA · 🦾 ufca_ik : un plugin MoveIt 2 qui trouve toutes les solutions IK de n&#x27;importe quel bras 6R · 🧰 bagwatch : diagnostiquer un rosbag MCAP de plusieurs Go sans le charger · 📡 Attaquer un robot sans toucher au modèle : retarder ses paquets d&#x27;actions · 📉 Un réseau de neurones dans un EKF : un résultat négatif bien mené · 💡 Concept du jour : le code en temps constant</summary>
+<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-14/#dropbear-des-cles-ecdsa-recuperables-a-distance-par-mesure-de-temps&quot;&gt;🔐 Dropbear : des clés ECDSA récupérables à distance par mesure de temps&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Dropbear, le serveur SSH léger présent dans OpenWrt, Buildroot et une multitude de routeurs, caméras ou cartes embarquées, corrige la CVE-2026-146431 dans la version 2026.95. La signature ECDSA de libtomcrypt durait plus ou moins longtemps selon la clé : en ouvrant des connexions et en chronométrant les réponses, un attaquant reconstitue la clé privée. Sur une machine 32 bits avec une clé P-256, il suffit d&#x27;environ 1 300 à 2 000 signatures, contre 1,3 à 2 millions en 64 bits.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://seclists.org/oss-sec/2026/q4/1135&quot;&gt;seclists.org&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-14/#hdcp-2x-12-cles-privees-extraites-de-micrologiciels-decrans-par-un-agent-ia&quot;&gt;📺 HDCP 2.x : 12 clés privées extraites de micrologiciels d&#x27;écrans par un agent IA&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Un chercheur de Vector 35 (Binary Ninja) a confié à un agent IA l&#x27;analyse de 814 micrologiciels publics couvrant 303 modèles d&#x27;écrans (Samsung, LG, Asus…). Résultat : 12 clés privées HDCP 2.x et le secret global LC128, retrouvé dans 627 fichiers. L&#x27;agent a ensuite écrit en 24 h un récepteur HDCP sur FPGA (ZCU104) qui déchiffre un flux 4K protégé. Morale pour l&#x27;embarqué : une clé stockée en clair dans une image de mise à jour téléchargeable finit par être trouvée, et l&#x27;IA rend cette recherche massive à très faible coût.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html&quot;&gt;binary.ninja&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-14/#ufcaik-un-plugin-moveit-2-qui-trouve-toutes-les-solutions-ik-de-nimporte-quel-bras-6r&quot;&gt;🦾 ufca_ik : un plugin MoveIt 2 qui trouve toutes les solutions IK de n&#x27;importe quel bras 6R&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;La méthode classique de résolution analytique d&#x27;un bras 6 axes (Raghavan-Roth) demande une dérivation symbolique propre à chaque robot et échoue quand des axes se coupent ou sont parallèles, ce qui est le cas de presque tous les bras réels. ufca_ik renvoie toutes les solutions sans rien générer par robot ; il suffit d&#x27;une ligne dans kinematics.yaml. Sur 300 poses, il résout tout en 33 à 53 µs, quand KDL échoue sur environ 10 % des poses et met plus de 400 µs. Les bancs d&#x27;essai sont publics.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/moveit-2-ik-plugin-for-any-6r-arm-all-solutions-no-generated-code/60927&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-14/#bagwatch-diagnostiquer-un-rosbag-mcap-de-plusieurs-go-sans-le-charger&quot;&gt;🧰 bagwatch : diagnostiquer un rosbag MCAP de plusieurs Go sans le charger&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Cet outil en ligne de commande en Python pur (MIT, sans ROS installé) répond aux premières questions d&#x27;un post-mortem : un capteur s&#x27;est-il figé, la machine entière a-t-elle eu un hoquet, le robot a-t-il calé ? Il lit seulement les en-têtes des messages lourds (images, nuages de points) et ne décode que la télémétrie légère, ce qui lui permet de tourner à mémoire constante. Il regroupe les trous simultanés sur plusieurs topics en un seul événement « system_hitch » et sait relire un bag tronqué par une coupure d&#x27;alimentation.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://github.com/subhapradeep/bagwatch&quot;&gt;GitHub&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-14/#attaquer-un-robot-sans-toucher-au-modele-retarder-ses-paquets-dactions&quot;&gt;📡 Attaquer un robot sans toucher au modèle : retarder ses paquets d&#x27;actions&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Quand un modèle vision-langage-action (VLA) tourne sur un serveur distant, il envoie des « chunks » d&#x27;actions que le robot exécute à l&#x27;aveugle. Cet article teste le retard, la rétention, le rejeu, la modification bornée et la perte de messages sur SmolVLA et π0. Même avec TLS, un attaquant placé sur le chemin peut retarder les paquets : 500 ms par chunk font passer le taux de réussite de π0 de 97 % à 20 %. Des vérifications locales côté robot détectent la plupart des rejeux.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2612.17963&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-14/#un-reseau-de-neurones-dans-un-ekf-un-resultat-negatif-bien-mene&quot;&gt;📉 Un réseau de neurones dans un EKF : un résultat négatif bien mené&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Les auteurs ajoutent un petit réseau appris au modèle de vitesse d&#x27;un EKF et l&#x27;évaluent honnêtement sur les 27 sessions du jeu de données NCLT, chaque session étant testée avec un modèle entraîné sans elle. Le modèle hybride fait pire que le modèle physique seul sur toutes les sessions (erreur moyenne de 7,9 m qui passe à 12,2 m). Deux causes : il y avait peu à gagner sur la vitesse (l&#x27;erreur venait surtout du cap), et le réseau affaiblissait l&#x27;amortissement du modèle, entraînant le filtre vers des états jamais vus à l&#x27;entraînement. Une bonne leçon de méthode pour lire les papiers « physique + ML ».&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2612.18814&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-14/#concept-du-jour-le-code-en-temps-constant&quot;&gt;💡 Concept du jour : le code en temps constant&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Un programme cryptographique doit mettre exactement le même temps, quelles que soient les valeurs secrètes qu&#x27;il manipule. Une boucle qui s&#x27;arrête plus tôt, un &lt;code&gt;if&lt;/code&gt; qui dépend d&#x27;un bit de la clé ou un accès mémoire dont l&#x27;adresse dépend du secret produisent de petites différences de durée. Mesurées sur des milliers d&#x27;exécutions, elles révèlent la clé : c&#x27;est une attaque par canal auxiliaire temporel, comme pour Dropbear. Pour s&#x27;en protéger, on remplace les branches par des opérations arithmétiques (masques, sélection sans saut) et on traite toujours le même nombre de bits. Sur microcontrôleur, il faut aussi penser au cache et aux instructions de durée variable.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Veille du dimanche 13 décembre 2026</title>
 <link href="https://telemetrie.georger.ovh/2026/12/2026-12-13/"/>
@@ -625,39 +660,5 @@
 &lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://ladybird.org/posts/alpha/&quot;&gt;ladybird.org&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
 &lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-24/#concept-du-jour-lalignement-dumeyama-et-ate-vs-rpe&quot;&gt;💡 Concept du jour : l&#x27;alignement d&#x27;Umeyama (et ATE vs RPE)&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;Pour noter une trajectoire estimée, on ne peut pas la comparer telle quelle à la vérité terrain : les deux ne partent pas du même repère. La méthode d&#x27;Umeyama calcule la rotation et la translation (et éventuellement l&#x27;échelle) qui superposent au mieux les deux trajectoires au sens des moindres carrés. On mesure ensuite l&#x27;erreur résiduelle. Après cet alignement, on obtient l&#x27;ATE, l&#x27;erreur de trajectoire absolue : un seul chiffre global, mais qui pénalise fortement une dérive ancienne. La RPE (erreur de pose relative) compare plutôt les déplacements sur des fenêtres courtes : elle mesure la dérive locale, indépendamment de l&#x27;endroit où elle s&#x27;est produite. L&#x27;outil evo calcule les deux.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Veille du lundi 23 novembre 2026</title>
-<link href="https://telemetrie.georger.ovh/2026/11/2026-11-23/"/>
-<id>https://telemetrie.georger.ovh/2026/11/2026-11-23/</id>
-<published>2026-11-23T06:00:00Z</published>
-<updated>2026-11-23T06:00:00Z</updated>
-<category term="robotique"/>
-<category term="recherche"/>
-<category term="embarqué"/>
-<category term="matériel"/>
-<category term="concept"/>
-<summary>Rendre une application ROS 2 déterministe, et la simuler plus vite · OpenRing : zéro interblocage pour des AGV sur voies à sens unique · Un LLM embarqué qui réfléchit pendant que le robot roule · Instant-LIVO : odométrie LiDAR-inertielle-visuelle légère · Valider un LiDAR simulé avec seulement des boîtes 3D · AMD EPYC Embedded 9006 : 256 cœurs Zen 6c « embarqués » · 💡 Concept du jour : le LET (Logical Execution Time)</summary>
-<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-23/#rendre-une-application-ros-2-deterministe-et-la-simuler-plus-vite&quot;&gt;Rendre une application ROS 2 déterministe, et la simuler plus vite&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Avec le publish/subscribe asynchrone de ROS 2, le comportement d&#x27;une application peut changer d&#x27;une exécution à l&#x27;autre selon l&#x27;ordonnancement et la machine : les bugs deviennent difficiles à reproduire et les tests peu fiables. Les auteurs imposent à chaque composant de lire ses entrées et d&#x27;écrire ses sorties à des instants fixés à l&#x27;avance, ce qui rend l&#x27;application déterministe. Comme les dépendances entre activations sont alors connues avant l&#x27;exécution, un simulateur peut les lancer en parallèle, hors ordre, sans modifier ni l&#x27;application ni ROS 2. Le papier est évalué sur des cas industriels.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.26676&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-23/#openring-zero-interblocage-pour-des-agv-sur-voies-a-sens-unique&quot;&gt;OpenRing : zéro interblocage pour des AGV sur voies à sens unique&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Sur un sol d&#x27;entrepôt à sens unique, un véhicule en retard ou un planificateur qui plante peut refermer un « anneau » de segments pleins, et plus rien ne bouge. OpenRing laisse le planificateur proposer les routes, mais une garde locale ne valide que les mouvements qui ne peuvent pas refermer d&#x27;anneau. Résultat : trois planificateurs se bloquent dans 80 essais sur 126 sans la garde, aucun avec, pour un débit équivalent ou meilleur. Le papier chiffre aussi le prix de cette garantie en débit maximal par segment.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.27127&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-23/#un-llm-embarque-qui-reflechit-pendant-que-le-robot-roule&quot;&gt;Un LLM embarqué qui réfléchit pendant que le robot roule&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Sur un robot, un modèle de langage peut raisonner presque une minute pendant que les piétons continuent de bouger. Les « staleness deadlines » fixent, à partir de prédictions de trajectoires calibrées, jusqu&#x27;à quand le robot peut suivre son plan actuel avant de devoir freiner. Tout nouveau plan doit repasser le même contrôle de dégagement avant d&#x27;être adopté. Sur 81 000 missions simulées, le raisonnement complet divise par vingt les mauvaises décisions, et attendre jusqu&#x27;à l&#x27;échéance réduit les arrivées tardives de 64 %.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.26858&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-23/#instant-livo-odometrie-lidar-inertielle-visuelle-legere&quot;&gt;Instant-LIVO : odométrie LiDAR-inertielle-visuelle légère&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Ce système de fusion LiDAR + IMU + caméra fortement couplé s&#x27;appuie sur une carte voxel compacte indexée par hachage et sur une carte visuelle limitée à une seule image de référence. Sur 32 jeux de données, il tourne environ 2 fois plus vite que les méthodes de référence sur x86 comme sur ARM, avec une mémoire de pointe divisée par 13 à 20 et une précision comparable.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.27633&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-23/#valider-un-lidar-simule-avec-seulement-des-boites-3d&quot;&gt;Valider un LiDAR simulé avec seulement des boîtes 3D&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Une méthode simple pour savoir si le LiDAR simulé (ici sous CARLA) ressemble au vrai : comparer la densité de points sur les objets annotés en fonction de la distance. Reprendre naïvement la fiche technique du capteur donne des écarts systématiques en champ proche. Modéliser les angles verticaux non uniformes des faisceaux corrige l&#x27;essentiel. C&#x27;est un contrôle rapide, utile avant d&#x27;entraîner ou de tester une perception en simulation.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.27379&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-23/#amd-epyc-embedded-9006-256-curs-zen-6c-embarques&quot;&gt;AMD EPYC Embedded 9006 : 256 cœurs Zen 6c « embarqués »&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;L&#x27;« embarqué » ne se limite pas aux microcontrôleurs : cette gamme vise les bancs de test de semi-conducteurs, les pare-feu et le stockage. Elle offre jusqu&#x27;à 256 cœurs, 1 Go de cache L3, du PCIe Gen 6, du CXL 3.1, pour 400 à 600 W. Comme toujours dans l&#x27;embarqué, l&#x27;argument clé est la disponibilité garantie sur sept ans.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/23/amd-epyc-embedded-9006-series-embedded-processors-offer-up-to-256-zen-6c-cores-pcie-gen-6-and-cxl-3-1/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-23/#concept-du-jour-le-let-logical-execution-time&quot;&gt;💡 Concept du jour : le LET (Logical Execution Time)&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Principe venu de l&#x27;automobile et de l&#x27;avionique temps réel : une tâche lit ses entrées au &lt;strong&gt;début&lt;/strong&gt; de sa période et ne publie ses sorties qu&#x27;à la &lt;strong&gt;fin&lt;/strong&gt;, quel que soit le moment réel où son calcul se termine à l&#x27;intérieur de cette fenêtre. On sépare ainsi « quand on calcule » de « quand on communique ». Si le calcul finit plus tôt ou plus tard selon la charge CPU, les autres tâches voient exactement les mêmes données aux mêmes instants. En échange d&#x27;un peu de latence, le système devient reproductible et analysable. C&#x27;est l&#x27;idée du papier ROS 2 déterministe ci-dessus.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.26676&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
 </entry>
 </feed>

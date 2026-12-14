@@ -8,12 +8,15 @@ search:
 
 # IA
 
-51 actus sur ce thème · [tous les thèmes](../tags.md)
+54 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [📺 HDCP 2.x : 12 clés privées extraites de micrologiciels d'écrans par un agent IA](../2026/12/2026-12-14.md#hdcp-2x-12-cles-privees-extraites-de-micrologiciels-decrans-par-un-agent-ia) <span class="carte-meta">14 déc.</span>
+- [📡 Attaquer un robot sans toucher au modèle : retarder ses paquets d'actions](../2026/12/2026-12-14.md#attaquer-un-robot-sans-toucher-au-modele-retarder-ses-paquets-dactions) <span class="carte-meta">14 déc.</span>
+- [📉 Un réseau de neurones dans un EKF : un résultat négatif bien mené](../2026/12/2026-12-14.md#un-reseau-de-neurones-dans-un-ekf-un-resultat-negatif-bien-mene) <span class="carte-meta">14 déc.</span>
 - [ros2-agent-kit : des garde-fous pour les agents de code IA sur ROS 2](../2026/12/2026-12-13.md#ros2-agent-kit-des-garde-fous-pour-les-agents-de-code-ia-sur-ros-2) <span class="carte-meta">13 déc.</span>
 - [OpenAI publie des preuves de l'hypothèse de Riemann et de la conjecture abc, vérifiées en Lean](../2026/12/2026-12-13.md#openai-publie-des-preuves-de-lhypothese-de-riemann-et-de-la-conjecture-abc-verifiees-en-lean) <span class="carte-meta">13 déc.</span>
 - [Une caméra qui pilote seule un bras UR](../2026/12/2026-12-11.md#une-camera-qui-pilote-seule-un-bras-ur) <span class="carte-meta">11 déc.</span>

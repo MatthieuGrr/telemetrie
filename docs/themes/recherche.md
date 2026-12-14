@@ -8,12 +8,13 @@ search:
 
 # recherche
 
-28 actus sur ce thème · [tous les thèmes](../tags.md)
+29 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [📉 Un réseau de neurones dans un EKF : un résultat négatif bien mené](../2026/12/2026-12-14.md#un-reseau-de-neurones-dans-un-ekf-un-resultat-negatif-bien-mene) <span class="carte-meta">14 déc.</span>
 - [WarpVox : réparer une carte TSDF après une fermeture de boucle sans tout recalculer](../2026/12/2026-12-11.md#warpvox-reparer-une-carte-tsdf-apres-une-fermeture-de-boucle-sans-tout-recalculer) <span class="carte-meta">11 déc.</span>
 - [Asservissement visuel : pourquoi un petit terme de pose suffit](../2026/12/2026-12-11.md#asservissement-visuel-pourquoi-un-petit-terme-de-pose-suffit) <span class="carte-meta">11 déc.</span>
 - [Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive verticale](../2026/12/2026-12-10.md#odometrie-roue-camera-utiliser-le-sol-vu-pour-corriger-la-derive-verticale) <span class="carte-meta">10 déc.</span>
