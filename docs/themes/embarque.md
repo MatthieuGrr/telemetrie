@@ -8,12 +8,13 @@ search:
 
 # embarqué
 
-54 actus sur ce thème · [tous les thèmes](../tags.md)
+55 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [GeoShake T1 Pro : un sismographe autonome sur ESP32-P4](../2026/12/2026-12-15.md#geoshake-t1-pro-un-sismographe-autonome-sur-esp32-p4) <span class="carte-meta">15 déc.</span>
 - [🔐 Dropbear : des clés ECDSA récupérables à distance par mesure de temps](../2026/12/2026-12-14.md#dropbear-des-cles-ecdsa-recuperables-a-distance-par-mesure-de-temps) <span class="carte-meta">14 déc.</span>
 - [Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique](../2026/12/2026-12-13.md#rouvrir-le-swd-verrouille-dun-efm32-par-impulsion-electromagnetique) <span class="carte-meta">13 déc.</span>
 - [Pilote Wi-Fi MediaTek mt_wifi : contournement de WPA2/WPA3 dans de nombreux routeurs](../2026/12/2026-12-13.md#pilote-wi-fi-mediatek-mtwifi-contournement-de-wpa2wpa3-dans-de-nombreux-routeurs) <span class="carte-meta">13 déc.</span>

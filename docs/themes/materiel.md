@@ -8,12 +8,13 @@ search:
 
 # matériel
 
-71 actus sur ce thème · [tous les thèmes](../tags.md)
+72 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Une carte Orange Pi 4 Pro comme accélérateur IA en réseau](../2026/12/2026-12-15.md#une-carte-orange-pi-4-pro-comme-accelerateur-ia-en-reseau) <span class="carte-meta">15 déc.</span>
 - [Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique](../2026/12/2026-12-13.md#rouvrir-le-swd-verrouille-dun-efm32-par-impulsion-electromagnetique) <span class="carte-meta">13 déc.</span>
 - [Pilote Wi-Fi MediaTek mt_wifi : contournement de WPA2/WPA3 dans de nombreux routeurs](../2026/12/2026-12-13.md#pilote-wi-fi-mediatek-mtwifi-contournement-de-wpa2wpa3-dans-de-nombreux-routeurs) <span class="carte-meta">13 déc.</span>
 - [CR-8 : un SDR cohérent à 8 voies abordable](../2026/12/2026-12-12.md#cr-8-un-sdr-coherent-a-8-voies-abordable) <span class="carte-meta">12 déc.</span>

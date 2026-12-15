@@ -8,9 +8,13 @@ search:
 
 # tech
 
-2 actus sur ce thème · [tous les thèmes](../tags.md)
+3 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Décembre 2026
+
+- [Un support LGA pour tester des modules OSM sans soudure](../2026/12/2026-12-15.md#un-support-lga-pour-tester-des-modules-osm-sans-soudure) <span class="carte-meta">15 déc.</span>
 
 ## Novembre 2026
 

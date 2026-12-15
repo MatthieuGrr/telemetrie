@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-49 veilles et 300 actus, de la plus récente à la plus ancienne.
+50 veilles et 307 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mardi 15 décembre 2026**](2026/12/2026-12-15.md) <span class="carte-meta">7 actus</span>  
+RoboFACTS : ne compter que les essais robot qui ont vraiment eu lieu · botsim : simuler une flotte AMR qui parle VDA 5050 · Pixi 0.87 : caches partagés et régression de lockfile corrigée · GeoShake T1 Pro : un sismographe autonome sur ESP32-P4 · Une carte Orange Pi 4 Pro comme accélérateur IA en réseau · Un support LGA pour tester des modules OSM sans soudure
 
 [**Lundi 14 décembre 2026**](2026/12/2026-12-14.md) <span class="carte-meta">7 actus</span>  
 🔐 Dropbear : des clés ECDSA récupérables à distance par mesure de… · 📺 HDCP 2.x : 12 clés privées extraites de micrologiciels d'écrans… · 🦾 ufca_ik : un plugin MoveIt 2 qui trouve toutes les solutions IK de… · 🧰 bagwatch : diagnostiquer un rosbag MCAP de plusieurs Go sans le… · 📡 Attaquer un robot sans toucher au modèle : retarder ses paquets… · 📉 Un réseau de neurones dans un EKF : un résultat négatif bien mené

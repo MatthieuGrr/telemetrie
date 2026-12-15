@@ -8,12 +8,13 @@ search:
 
 # IA
 
-54 actus sur ce thème · [tous les thèmes](../tags.md)
+55 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Une carte Orange Pi 4 Pro comme accélérateur IA en réseau](../2026/12/2026-12-15.md#une-carte-orange-pi-4-pro-comme-accelerateur-ia-en-reseau) <span class="carte-meta">15 déc.</span>
 - [📺 HDCP 2.x : 12 clés privées extraites de micrologiciels d'écrans par un agent IA](../2026/12/2026-12-14.md#hdcp-2x-12-cles-privees-extraites-de-micrologiciels-decrans-par-un-agent-ia) <span class="carte-meta">14 déc.</span>
 - [📡 Attaquer un robot sans toucher au modèle : retarder ses paquets d'actions](../2026/12/2026-12-14.md#attaquer-un-robot-sans-toucher-au-modele-retarder-ses-paquets-dactions) <span class="carte-meta">14 déc.</span>
 - [📉 Un réseau de neurones dans un EKF : un résultat négatif bien mené](../2026/12/2026-12-14.md#un-reseau-de-neurones-dans-un-ekf-un-resultat-negatif-bien-mene) <span class="carte-meta">14 déc.</span>

@@ -8,12 +8,13 @@ search:
 
 # open source
 
-23 actus sur ce thème · [tous les thèmes](../tags.md)
+24 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [botsim : simuler une flotte AMR qui parle VDA 5050](../2026/12/2026-12-15.md#botsim-simuler-une-flotte-amr-qui-parle-vda-5050) <span class="carte-meta">15 déc.</span>
 - [Planification de bras : un cours ouvert qui montre ce qu'il y a sous MoveIt](../2026/12/2026-12-10.md#planification-de-bras-un-cours-ouvert-qui-montre-ce-quil-y-a-sous-moveit) <span class="carte-meta">10 déc.</span>
 - [Pixi 0.86 : corriger une dépendance vulnérable sans tout remettre à jour](../2026/12/2026-12-06.md#pixi-086-corriger-une-dependance-vulnerable-sans-tout-remettre-a-jour) <span class="carte-meta">6 déc.</span>
 - [Primvaria : des objets « difficiles » pour la simulation, tous différents](../2026/12/2026-12-05.md#primvaria-des-objets-difficiles-pour-la-simulation-tous-differents) <span class="carte-meta">5 déc.</span>

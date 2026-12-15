@@ -8,12 +8,14 @@ search:
 
 # logiciel
 
-47 actus sur ce thème · [tous les thèmes](../tags.md)
+49 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [RoboFACTS : ne compter que les essais robot qui ont vraiment eu lieu](../2026/12/2026-12-15.md#robofacts-ne-compter-que-les-essais-robot-qui-ont-vraiment-eu-lieu) <span class="carte-meta">15 déc.</span>
+- [Pixi 0.87 : caches partagés et régression de lockfile corrigée](../2026/12/2026-12-15.md#pixi-087-caches-partages-et-regression-de-lockfile-corrigee) <span class="carte-meta">15 déc.</span>
 - [📺 HDCP 2.x : 12 clés privées extraites de micrologiciels d'écrans par un agent IA](../2026/12/2026-12-14.md#hdcp-2x-12-cles-privees-extraites-de-micrologiciels-decrans-par-un-agent-ia) <span class="carte-meta">14 déc.</span>
 - [🧰 bagwatch : diagnostiquer un rosbag MCAP de plusieurs Go sans le charger](../2026/12/2026-12-14.md#bagwatch-diagnostiquer-un-rosbag-mcap-de-plusieurs-go-sans-le-charger) <span class="carte-meta">14 déc.</span>
 - [OpenAI publie des preuves de l'hypothèse de Riemann et de la conjecture abc, vérifiées en Lean](../2026/12/2026-12-13.md#openai-publie-des-preuves-de-lhypothese-de-riemann-et-de-la-conjecture-abc-verifiees-en-lean) <span class="carte-meta">13 déc.</span>

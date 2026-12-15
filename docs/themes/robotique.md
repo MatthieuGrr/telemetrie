@@ -8,12 +8,15 @@ search:
 
 # robotique
 
-153 actus sur ce thème · [tous les thèmes](../tags.md)
+156 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [RoboFACTS : ne compter que les essais robot qui ont vraiment eu lieu](../2026/12/2026-12-15.md#robofacts-ne-compter-que-les-essais-robot-qui-ont-vraiment-eu-lieu) <span class="carte-meta">15 déc.</span>
+- [botsim : simuler une flotte AMR qui parle VDA 5050](../2026/12/2026-12-15.md#botsim-simuler-une-flotte-amr-qui-parle-vda-5050) <span class="carte-meta">15 déc.</span>
+- [Pixi 0.87 : caches partagés et régression de lockfile corrigée](../2026/12/2026-12-15.md#pixi-087-caches-partages-et-regression-de-lockfile-corrigee) <span class="carte-meta">15 déc.</span>
 - [🦾 ufca_ik : un plugin MoveIt 2 qui trouve toutes les solutions IK de n'importe quel bras 6R](../2026/12/2026-12-14.md#ufcaik-un-plugin-moveit-2-qui-trouve-toutes-les-solutions-ik-de-nimporte-quel-bras-6r) <span class="carte-meta">14 déc.</span>
 - [🧰 bagwatch : diagnostiquer un rosbag MCAP de plusieurs Go sans le charger](../2026/12/2026-12-14.md#bagwatch-diagnostiquer-un-rosbag-mcap-de-plusieurs-go-sans-le-charger) <span class="carte-meta">14 déc.</span>
 - [📡 Attaquer un robot sans toucher au modèle : retarder ses paquets d'actions](../2026/12/2026-12-14.md#attaquer-un-robot-sans-toucher-au-modele-retarder-ses-paquets-dactions) <span class="carte-meta">14 déc.</span>

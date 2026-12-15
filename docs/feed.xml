@@ -6,7 +6,44 @@
 <link rel="self" href="https://telemetrie.georger.ovh/feed.xml"/>
 <id>https://telemetrie.georger.ovh/</id>
 <author><name>Télémétrie</name></author>
-<updated>2026-12-14T06:00:00Z</updated>
+<updated>2026-12-15T06:00:00Z</updated>
+<entry>
+<title>Veille du mardi 15 décembre 2026</title>
+<link href="https://telemetrie.georger.ovh/2026/12/2026-12-15/"/>
+<id>https://telemetrie.georger.ovh/2026/12/2026-12-15/</id>
+<published>2026-12-15T06:00:00Z</published>
+<updated>2026-12-15T06:00:00Z</updated>
+<category term="robotique"/>
+<category term="logiciel"/>
+<category term="embarqué"/>
+<category term="IA"/>
+<category term="spatial"/>
+<category term="matériel"/>
+<category term="open source"/>
+<category term="concept"/>
+<category term="tech"/>
+<summary>RoboFACTS : ne compter que les essais robot qui ont vraiment eu lieu · botsim : simuler une flotte AMR qui parle VDA 5050 · Pixi 0.87 : caches partagés et régression de lockfile corrigée · GeoShake T1 Pro : un sismographe autonome sur ESP32-P4 · Une carte Orange Pi 4 Pro comme accélérateur IA en réseau · Un support LGA pour tester des modules OSM sans soudure · Concept du jour : le déclencheur STA/LTA</summary>
+<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-15/#robofacts-ne-compter-que-les-essais-robot-qui-ont-vraiment-eu-lieu&quot;&gt;RoboFACTS : ne compter que les essais robot qui ont vraiment eu lieu&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Un doctorant de l&#x27;IT University de Copenhague (Spot + drones Crazyflie) a constaté sur 174 essais qu&#x27;un lancement « sans erreur » pouvait cacher un moteur jamais démarré ou un enregistrement incomplet. RoboFACTS (Apache 2.0) déclare une campagne une seule fois : facteurs à faire varier, champs obligatoires, contrôles avant l&#x27;essai (débits de topics, nœuds, paramètres, flux mocap) et vérification du bag après. Seuls les essais validés entrent dans l&#x27;index de couverture, et l&#x27;outil planifie ceux qui manquent. Paquet Python pur plus un backend ROS 2 (Humble) avec adaptateurs Spot, Crazyflie et PX4.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/robofacts-declare-robot-experiments-once-and-count-only-the-trials-that-pass-their-checks-ros-2-or-plain-python/60936&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-15/#botsim-simuler-une-flotte-amr-qui-parle-vda-5050&quot;&gt;botsim : simuler une flotte AMR qui parle VDA 5050&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;VDA 5050 est le protocole standard (MQTT/JSON) entre un gestionnaire de flotte et des robots mobiles de marques différentes. botsim simule une flotte complète (plans LIF, attribution des missions, gestion du trafic, batteries et recharge) sans interface, avec rejeu dans un visualiseur. Pratique pour tester un gestionnaire de flotte sans immobiliser de vrais robots.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://github.com/radevgit/botsim&quot;&gt;GitHub&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-15/#pixi-087-caches-partages-et-regression-de-lockfile-corrigee&quot;&gt;Pixi 0.87 : caches partagés et régression de lockfile corrigée&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;La nouvelle version du gestionnaire d&#x27;environnements conda (très utilisé pour ROS 2) introduit des caches de paquets en couches : une machine multi-utilisateur ou un runner CI peut lire un cache commun en lecture seule. Elle corrige surtout un changement involontaire du format de lockfile v7, qui rendait les fichiers écrits par une version récente illisibles par les anciennes, ainsi que la compilation croisée de messages dans pixi-build-ros. À retenir : figer la version de Pixi en CI évite ce genre de surprise.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://github.com/prefix-dev/pixi/releases/tag/v0.87.0&quot;&gt;GitHub&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-15/#geoshake-t1-pro-un-sismographe-autonome-sur-esp32-p4&quot;&gt;GeoShake T1 Pro : un sismographe autonome sur ESP32-P4&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Géophone 4,5 Hz, ADC delta-sigma 32 bits (jusqu&#x27;à 38 400 échantillons/s), référence de tension 8 ppm/°C, régulateurs linéaires séparés pour l&#x27;analogique et le numérique, PPS GNSS pour dater les échantillons, RS-485 isolé et relais. La détection se fait sur l&#x27;appareil, sans cloud ni ordinateur hôte. Une bonne leçon de conception d&#x27;acquisition bas bruit.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/12/14/geoshake-t1-pro-earthquake-monitoring-sensor-features-a-4-5-hz-geophone-32-bit-adc-wifi-6-and-poe/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-15/#une-carte-orange-pi-4-pro-comme-accelerateur-ia-en-reseau&quot;&gt;Une carte Orange Pi 4 Pro comme accélérateur IA en réseau&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Plutôt qu&#x27;un GPU, un développeur utilise le NPU de 3 TOPS de l&#x27;Allwinner A733 comme coprocesseur en réseau : la carte décode quatre flux RTSP H.264 et exécute YOLOv5s, pour 52 images/s au total, environ 50 ms de latence et 4,85 W mesurés (avec un ESP32-S3 et un INA219). Le modèle « décharger l&#x27;inférence sur une petite carte en Ethernet » s&#x27;applique aussi à un robot.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/12/15/orange-pi-4-pro-sbc-used-as-a-5w-network-connected-ai-accelerator/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-15/#un-support-lga-pour-tester-des-modules-osm-sans-soudure&quot;&gt;Un support LGA pour tester des modules OSM sans soudure&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Le standard OSM définit des SoM conçus pour être soudés directement sur la carte mère, ce qui complique l&#x27;évaluation. Ronetix propose une carte porteuse à support LGA662 avec un couvercle presseur fait sur mesure (d&#x27;après le modèle STEP du module) : on change de module (i.MX93, RZ/G2UL, RZ/V2N…) sans fer à souder.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/12/14/ronetix-osm-v1-2-carrier-board-with-lga662-socket-enables-module-switching-without-soldering/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-15/#concept-du-jour-le-declencheur-stalta&quot;&gt;Concept du jour : le déclencheur STA/LTA&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;C&#x27;est l&#x27;algorithme de détection d&#x27;événement du GeoShake. On calcule en continu deux moyennes de l&#x27;énergie du signal : une courte (STA, environ 1 s) et une longue (LTA, quelques dizaines de secondes). Quand le rapport STA/LTA dépasse un seuil, un événement commence. Comme la LTA suit le bruit de fond, le seuil s&#x27;adapte tout seul à un environnement plus ou moins bruyant. La même idée sert à détecter un choc ou une collision sur un accéléromètre de robot.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Veille du lundi 14 décembre 2026</title>
 <link href="https://telemetrie.georger.ovh/2026/12/2026-12-14/"/>
@@ -626,39 +663,5 @@
 &lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/23/piccola-cnc-open-source-desktop-milling-machine-with-pcb-auto-leveling-and-integrated-cam/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
 &lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-25/#concept-du-jour-la-distillation-de-connaissances&quot;&gt;💡 Concept du jour : la distillation de connaissances&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;On entraîne un petit modèle, l&#x27;« élève », à reproduire les sorties d&#x27;un gros modèle, le « professeur », plutôt que les étiquettes d&#x27;origine. Ces sorties sont plus riches qu&#x27;une étiquette : une carte de profondeur dense ou une distribution de probabilités. L&#x27;élève apprend donc beaucoup avec peu de données annotées. L&#x27;intérêt pour l&#x27;embarqué : l&#x27;architecture de l&#x27;élève est libre. On peut la choisir adaptée à la puce visée (convolutions, pas d&#x27;attention), là où la quantification doit composer avec l&#x27;architecture d&#x27;origine. C&#x27;est exactement ce que fait le papier Hailo ci-dessus.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Veille du mardi 24 novembre 2026</title>
-<link href="https://telemetrie.georger.ovh/2026/11/2026-11-24/"/>
-<id>https://telemetrie.georger.ovh/2026/11/2026-11-24/</id>
-<published>2026-11-24T06:00:00Z</published>
-<updated>2026-11-24T06:00:00Z</updated>
-<category term="robotique"/>
-<category term="matériel"/>
-<category term="logiciel"/>
-<category term="spatial"/>
-<category term="open source"/>
-<category term="concept"/>
-<summary>MOLA cloud : une carte LiDAR à partir d&#x27;un rosbag, dans le navigateur · Enregistrer des images CUDA dans rosbag2 sans pénaliser l&#x27;éditeur · OpenDroneLab : chaque vol simulé reçoit une note, et la CI peut échouer · rqt_execution_flow : voir les actions et services en train de s&#x27;exécuter · NXP i.MX 952 en module : Linux, temps réel et sûreté sur une seule puce · Ladybird, le navigateur au moteur écrit de zéro, passe en alpha · 💡 Concept du jour : l&#x27;alignement d&#x27;Umeyama (et ATE vs RPE)</summary>
-<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-24/#mola-cloud-une-carte-lidar-a-partir-dun-rosbag-dans-le-navigateur&quot;&gt;MOLA cloud : une carte LiDAR à partir d&#x27;un rosbag, dans le navigateur&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;L&#x27;équipe de MOLA, un framework open source d&#x27;odométrie et de SLAM LiDAR pour ROS 2, ouvre un service web gratuit. On envoie un bag ROS 2 (.mcap ou .db3, ROS 1 accepté) et l&#x27;application détecte d&#x27;elle-même les topics LiDAR, IMU, GNSS et odométrie ainsi que le repère du véhicule. Elle lance un SLAM LiDAR-inertiel avec fermetures de boucle et rend la carte en LAS/PLY. Le service tourne avec les mêmes paquets que ceux installés par apt. Il sert surtout à vérifier qu&#x27;un enregistrement est exploitable avant de le traiter pour de bon, et propose aussi un calibrage caméra et LiDAR-caméra.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/mola-cloud-free-online-lidar-slam-from-ros-bags-plus-camera-and-lidar-camera-calibration/60188&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-24/#enregistrer-des-images-cuda-dans-rosbag2-sans-penaliser-lediteur&quot;&gt;Enregistrer des images CUDA dans rosbag2 sans pénaliser l&#x27;éditeur&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Lyrical introduit les backends rosidl::Buffer, qui laissent les messages en mémoire GPU. Le hic : &lt;code&gt;ros2 bag record&lt;/code&gt; n&#x27;accepte que le backend CPU, donc dès qu&#x27;un enregistreur s&#x27;abonne, chaque éditeur doit copier ses buffers vers le CPU et les sérialiser dans publish(). Un prototype déplace ce travail dans le thread de l&#x27;enregistreur. Sur une image 1080p à 30 Hz (RTX 3060), publish() descend de 4,6-6 ms à 0,14 ms, avec des données enregistrées identiques. L&#x27;auteur attend des retours avant de proposer l&#x27;intégration.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/recording-rosidl-buffer-cuda-topics-in-rosbag2-prototype-and-feedback-wanted/60157&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-24/#opendronelab-chaque-vol-simule-recoit-une-note-et-la-ci-peut-echouer&quot;&gt;OpenDroneLab : chaque vol simulé reçoit une note, et la CI peut échouer&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Ce banc open source regroupe PX4 v1.17, ROS 2 Jazzy et Gazebo Harmonic dans une seule image Docker. Il ne se contente pas de « regarder voler » le drone : chaque vol est comparé à la vérité terrain de Gazebo (alignement d&#x27;Umeyama, RMSE). Des seuils écrits dans un fichier YAML font échouer la régression, par exemple 0,39 m pour l&#x27;EKF2 en GPS seul. On y trouve aussi des mondes de stress (peu de texture, vent, vitesse) et un VIO OpenVINS qui tourne en parallèle, sans piloter le drone. C&#x27;est un bon exemple de test de non-régression d&#x27;estimateurs.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/opendronelab-a-containerised-px4-v1-17-ros-2-jazzy-gazebo-harmonic-lab-with-scored-vio-ekf-regression/60162&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-24/#rqtexecutionflow-voir-les-actions-et-services-en-train-de-sexecuter&quot;&gt;rqt_execution_flow : voir les actions et services en train de s&#x27;exécuter&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;rqt_graph montre comment les nœuds sont câblés, mais pas quel goal est en cours, lequel attend, ni pourquoi un autre a été annulé. Ce plugin rqt pour Jazzy affiche en direct l&#x27;arbre des appels (actions et services imbriqués), avec statuts, durées et percentiles. Il sait enregistrer puis rejouer une exécution au ralenti. Il signale aussi les noms de nœuds en double, une cause classique de goals « bloqués ». Il fonctionne en lecture seule, et les services demandent d&#x27;activer l&#x27;introspection.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/new-package-rqt-execution-flow-see-your-actions-and-service-calls-live-jazzy/60168&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-24/#nxp-imx-952-en-module-linux-temps-reel-et-surete-sur-une-seule-puce&quot;&gt;NXP i.MX 952 en module : Linux, temps réel et sûreté sur une seule puce&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Le SoM Forlinx FET-MX952x-C réunit quatre Cortex-A55 pour Linux, un Cortex-M7 à 800 MHz pour le temps réel et un Cortex-M33 dédié à la sûreté, qui vise l&#x27;ASIL B / SIL 2. S&#x27;y ajoutent un NPU de 2 eTOPS, deux Ethernet gigabit TSN, trois CAN FD et un ISP caméra, sur 68 × 50 mm et de -40 à +85 °C. Le M7 peut tenir une boucle de commande moteur pendant que Linux fait la perception.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/24/forlinx-fet-mx952x-c-som-features-nxp-i-mx-952-soc-with-2-tops-npu-three-can-fd-interfaces/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-24/#ladybird-le-navigateur-au-moteur-ecrit-de-zero-passe-en-alpha&quot;&gt;Ladybird, le navigateur au moteur écrit de zéro, passe en alpha&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Ladybird n&#x27;est pas un fork de Chromium ou de WebKit : son moteur web est entièrement neuf. Des binaires sont désormais disponibles pour macOS et Linux sur un canal alpha à mises à jour automatiques. Il gère WebDriver pour les tests automatisés et le protocole des DevTools de Firefox. L&#x27;équipe prévient que certains sites ne marcheront pas et ne promet encore rien côté sécurité.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://ladybird.org/posts/alpha/&quot;&gt;ladybird.org&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-24/#concept-du-jour-lalignement-dumeyama-et-ate-vs-rpe&quot;&gt;💡 Concept du jour : l&#x27;alignement d&#x27;Umeyama (et ATE vs RPE)&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Pour noter une trajectoire estimée, on ne peut pas la comparer telle quelle à la vérité terrain : les deux ne partent pas du même repère. La méthode d&#x27;Umeyama calcule la rotation et la translation (et éventuellement l&#x27;échelle) qui superposent au mieux les deux trajectoires au sens des moindres carrés. On mesure ensuite l&#x27;erreur résiduelle. Après cet alignement, on obtient l&#x27;ATE, l&#x27;erreur de trajectoire absolue : un seul chiffre global, mais qui pénalise fortement une dérive ancienne. La RPE (erreur de pose relative) compare plutôt les déplacements sur des fenêtres courtes : elle mesure la dérive locale, indépendamment de l&#x27;endroit où elle s&#x27;est produite. L&#x27;outil evo calcule les deux.&lt;/p&gt;</content>
 </entry>
 </feed>
