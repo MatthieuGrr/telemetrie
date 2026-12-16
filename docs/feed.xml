@@ -6,7 +6,41 @@
 <link rel="self" href="https://telemetrie.georger.ovh/feed.xml"/>
 <id>https://telemetrie.georger.ovh/</id>
 <author><name>Télémétrie</name></author>
-<updated>2026-12-15T06:00:00Z</updated>
+<updated>2026-12-16T06:00:00Z</updated>
+<entry>
+<title>Veille du mercredi 16 décembre 2026</title>
+<link href="https://telemetrie.georger.ovh/2026/12/2026-12-16/"/>
+<id>https://telemetrie.georger.ovh/2026/12/2026-12-16/</id>
+<published>2026-12-16T06:00:00Z</published>
+<updated>2026-12-16T06:00:00Z</updated>
+<category term="matériel"/>
+<category term="robotique"/>
+<category term="embarqué"/>
+<category term="IA"/>
+<category term="recherche"/>
+<category term="concept"/>
+<summary>Commande en couple calculé sans capteur de couple · SCALPEL : corriger une politique robot sans tout re-tester · Du fichier CAO à un bipède qui marche en 10 minutes · Gazebo : vers une gestion propre des frame_id avec ROS 2 · RPINOW : ESP-NOW sur Raspberry Pi · AG32 : un MCU RISC-V avec un CPLD intégré, dès ~1 $ · 💡 Concept du jour : la commande en couple calculé (computed torque)</summary>
+<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-16/#commande-en-couple-calcule-sans-capteur-de-couple&quot;&gt;Commande en couple calculé sans capteur de couple&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Le « computed torque » suit mieux les trajectoires que l&#x27;asservissement en position, mais les réducteurs (jeu, frottement) cassent la relation courant→couple, et beaucoup d&#x27;actionneurs n&#x27;acceptent qu&#x27;une consigne de position ou de PWM. Ce papier apprend, à partir de simples logs de mouvement en boucle fermée, un modèle qui traduit les couples calculés par la dynamique en commandes brutes d&#x27;actionneur. Utilisé en anticipation (feedforward) avec la boucle existante : −61 % d&#x27;erreur de suivi sur un bras à commande en courant, 1,5-2,1 mm RMS sur un SO-101 à bas coût et 1 mm sur une main à tringlerie.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2612.23672&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-16/#scalpel-corriger-une-politique-robot-sans-tout-re-tester&quot;&gt;SCALPEL : corriger une politique robot sans tout re-tester&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Quand un LLM « répare » une politique écrite en code, il modifie souvent d&#x27;autres fonctions que celle en faute : 73 % des révisions dans leurs essais, et 47 % cassent un cas qui marchait. SCALPEL limite le correctif à l&#x27;action fautive, puis ne teste que cette action et vérifie que sa sortie respecte les préconditions de l&#x27;action suivante, sur un tiers des anciens succès choisis selon le risque.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2612.23648&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-16/#du-fichier-cao-a-un-bipede-qui-marche-en-10-minutes&quot;&gt;Du fichier CAO à un bipède qui marche en 10 minutes&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Un pipeline transforme le STL d&#x27;un bipède de 1,32 m en modèle MuJoCo (segmentation des corps, axes des servos retrouvés depuis la géométrie des équerres), puis entraîne une politique de marche par PPO sur 8192 robots simulés en parallèle (MJX, un seul GPU). 150 millions de pas en 10,4 minutes ; la politique tourne à 50 Hz et envoie des consignes de position suivies par des boucles PD à 250 Hz.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2612.23809&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-16/#gazebo-vers-une-gestion-propre-des-frameid-avec-ros-2&quot;&gt;Gazebo : vers une gestion propre des frame_id avec ROS 2&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Une proposition de design ajoute des règles de nommage des repères au niveau du monde dans gz-sim et une réécriture des frame_id par expressions régulières dans ros_gz_bridge. Objectif : ne plus bricoler à la main les noms de repères entre simulation et TF, tout en restant rétrocompatible.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/proposal-improving-frame-id-management-in-gazebo-and-ros-2/60904&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-16/#rpinow-esp-now-sur-raspberry-pi&quot;&gt;RPINOW : ESP-NOW sur Raspberry Pi&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;ESP-NOW, le protocole léger d&#x27;Espressif, passe par la radio Wi-Fi : un développeur l&#x27;a donc implémenté sur Raspberry Pi (puces BCM43438/CYW43455) via une interface P2P nl80211, avec le firmware radio d&#x27;origine. Astuce : le firmware avale les trames « action » en broadcast, donc chaque ESP32 envoie aussi une copie unicast au Pi. Testé sur Pi Zero W, Zero 2 W et 3A+.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Sources : &lt;a href=&quot;https://github.com/chrmlinux/RPINOW/&quot;&gt;GitHub&lt;/a&gt;, &lt;a href=&quot;https://www.cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-16/#ag32-un-mcu-risc-v-avec-un-cpld-integre-des-1&quot;&gt;AG32 : un MCU RISC-V avec un CPLD intégré, dès ~1 $&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;L&#x27;AG32 d&#x27;AGM Micro combine un cœur RISC-V à 248 MHz (Ethernet, USB OTG, CAN, ADC 3 MSPS en mode entrelacé) et 2K cellules de logique programmable en Verilog, avec 8 Mo de PSRAM en option. Pas tout neuf (datasheet de 2023), mais rare à ce prix : de quoi décharger en logique du décodage d&#x27;encodeurs ou une PWM spéciale. SDK PlatformIO sur GitHub.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Sources : &lt;a href=&quot;https://www.cnx-software.com/2026/12/15/agm-micro-ag32-a-248-mhz-risc-v-mcu-with-cpld-programmable-logic-optional-8mb-psram/&quot;&gt;CNX Software&lt;/a&gt;, &lt;a href=&quot;https://github.com/AGMCU/AGMCU&quot;&gt;GitHub&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-16/#concept-du-jour-la-commande-en-couple-calcule-computed-torque&quot;&gt;💡 Concept du jour : la commande en couple calculé (computed torque)&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Au lieu de corriger l&#x27;erreur après coup, on calcule d&#x27;avance le couple que chaque articulation doit fournir pour suivre la trajectoire : inertie × accélération voulue + effets de Coriolis + gravité (le modèle dynamique du robot).&lt;/li&gt;&lt;li&gt;Ce couple est envoyé en anticipation, et un petit PD ne corrige plus que le résidu : le suivi est bien meilleur à haute vitesse.&lt;/li&gt;&lt;li&gt;Limite pratique : il faut un modèle dynamique correct et des actionneurs qui produisent vraiment le couple demandé, d&#x27;où l&#x27;intérêt de l&#x27;article ci-dessus.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
 <entry>
 <title>Veille du mardi 15 décembre 2026</title>
 <link href="https://telemetrie.georger.ovh/2026/12/2026-12-15/"/>
@@ -628,40 +662,5 @@
 &lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/25/pinscope-a-web-based-remote-access-and-vulnerability-tracking-solution-for-esp32-zephyr-pico-2-w-and-linux-sbcs/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
 &lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-26/#concept-du-jour-loperateur-de-koopman&quot;&gt;💡 Concept du jour : l&#x27;opérateur de Koopman&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;Un système non linéaire, comme un drone ou un bras, est difficile à commander de façon optimale en temps réel. L&#x27;idée de Koopman : au lieu de suivre l&#x27;état lui-même, on suit un grand nombre de fonctions de cet état (les « observables »). Dans ce nouvel espace « relevé », l&#x27;évolution devient linéaire. En pratique, on approche ces fonctions par apprentissage ou par une base choisie (méthode EDMD). On récupère alors tous les outils linéaires : MPC sous forme de QP convexe, calculs précompilés, solveurs rapides. Le prix à payer : l&#x27;approximation n&#x27;est bonne que là où les données couvrent l&#x27;espace d&#x27;état. μMPC, ci-dessus, s&#x27;appuie sur cette idée.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Veille du mercredi 25 novembre 2026</title>
-<link href="https://telemetrie.georger.ovh/2026/11/2026-11-25/"/>
-<id>https://telemetrie.georger.ovh/2026/11/2026-11-25/</id>
-<published>2026-11-25T06:00:00Z</published>
-<updated>2026-11-25T06:00:00Z</updated>
-<category term="robotique"/>
-<category term="embarqué"/>
-<category term="matériel"/>
-<category term="IA"/>
-<category term="logiciel"/>
-<category term="recherche"/>
-<category term="concept"/>
-<summary>ROS 2 Kilted : dernière synchronisation le 30 novembre · pnc-diag-mcp : auditer le timing d&#x27;un rosbag sans installer ROS 2 · Une profondeur monoculaire à 27 i/s sur Raspberry Pi 5 + Hailo-8L · Un miroir suffit à faire échouer les politiques de manipulation · ST VL53LB : un ToF de 4 × 1,8 mm qui porte à 8 m · Piccola CNC : une fraiseuse open hardware à deux RP2350 · 💡 Concept du jour : la distillation de connaissances</summary>
-<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-25/#ros-2-kilted-derniere-synchronisation-le-30-novembre&quot;&gt;ROS 2 Kilted : dernière synchronisation le 30 novembre&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Open Robotics annonce la dernière synchro des paquets Kilted vers les dépôts apt et dnf. La distribution arrive en fin de vie après une fenêtre de support de 18 mois, avec plus de 1 800 paquets publiés. Les PR rosdistro seront gelées à partir du 27 novembre. Ensuite, plus aucun correctif : il faut passer à Lyrical Luth, ou rester sur une LTS comme Jazzy.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/preparing-for-final-kilted-sync-and-patch-release-2026-11-30/60246&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-25/#pnc-diag-mcp-auditer-le-timing-dun-rosbag-sans-installer-ros-2&quot;&gt;pnc-diag-mcp : auditer le timing d&#x27;un rosbag sans installer ROS 2&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Cet outil en Python pur (Apache-2.0) lit des fichiers .mcap, .db3 et .bag de ROS 1 sans désérialiser les messages. Il donne pour chaque topic la fréquence moyenne, la période médiane et P95, la gigue, les trous et les horodatages qui reculent. On sait ainsi en quelques secondes si /scan a perdu des trames ou si /odom a eu un pic de gigue. Il sert aussi de serveur MCP en lecture seule, pour qu&#x27;un agent de code fasse ce tri sans saturer son contexte.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/pnc-diag-mcp-zero-deserialization-offline-timing-inspector-mcp-server-for-mcap-db3-bag-no-ros-2-install-needed/60231&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-25/#une-profondeur-monoculaire-a-27-is-sur-raspberry-pi-5-hailo-8l&quot;&gt;Une profondeur monoculaire à 27 i/s sur Raspberry Pi 5 + Hailo-8L&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Le Hailo-8L calcule toutes ses couches en entiers, attention comprise. Une fois quantifié, Depth Anything V2 perd des pans entiers de la scène. Les auteurs ont trouvé pourquoi : 91 % des poids du softmax tombent sous un seul pas int8, alors qu&#x27;ils portent 17 à 33 % de l&#x27;attention. Leur solution est de distiller le modèle dans un U-Net ResNet-34 sans attention (24,5 M de paramètres). Il tourne à 27,1 i/s, et sa version int8 colle à la version flottante. Sur route réelle, il est aussi précis que le modèle fourni par le fabricant, en plus rapide.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.32718&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-25/#un-miroir-suffit-a-faire-echouer-les-politiques-de-manipulation&quot;&gt;Un miroir suffit à faire échouer les politiques de manipulation&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Ce benchmark ajoute un ou deux miroirs à des tâches de manipulation connues, sans rien changer d&#x27;autre. Les cinq politiques testées (VLA, world-action models, agents) perdent toutes en réussite, de 11 à 57 points en moyenne, et jusqu&#x27;à 62 points avec une table miroir. Des panneaux non réfléchissants de même géométrie servent de témoin. Ils montrent que 50 à 88 % des échecs liés au miroir surviennent sans aucun contact : c&#x27;est bien la perception qui est trompée.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.33010&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-25/#st-vl53lb-un-tof-de-4-18-mm-qui-porte-a-8-m&quot;&gt;ST VL53LB : un ToF de 4 × 1,8 mm qui porte à 8 m&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;C&#x27;est le plus petit capteur temps de vol de la gamme FlightSense, 30 % plus petit que le VL53L3. En dToF à histogramme, il mesure de 5 mm à plus de 8 m avec détection de plusieurs objets. Il peut aussi sortir l&#x27;histogramme brut. En plein soleil (100 klux), la portée tombe à 1,1 m. Il se pilote en I²C ou en I3C.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/24/st-vl53lb-is-the-smallest-flightsense-tof-ranging-sensor-at-just-4-0-x-1-8-x-1-0-mm/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-25/#piccola-cnc-une-fraiseuse-open-hardware-a-deux-rp2350&quot;&gt;Piccola CNC : une fraiseuse open hardware à deux RP2350&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Cette petite CNC allemande (150 × 150 × 70 mm, vis à billes) vise surtout le prototypage de PCB. Son contrôleur sépare deux rôles. Un RP2350 fait tourner grblHAL pour le mouvement temps réel. Un second exécute un firmware « superviseur » chargé des capteurs, de la sécurité et de la gestion de la machine. On y trouve aussi la cartographie de hauteur du PCB par palpage conducteur, une API JSON, le Wi-Fi et une CAO/FAO intégrée.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/23/piccola-cnc-open-source-desktop-milling-machine-with-pcb-auto-leveling-and-integrated-cam/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-25/#concept-du-jour-la-distillation-de-connaissances&quot;&gt;💡 Concept du jour : la distillation de connaissances&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;On entraîne un petit modèle, l&#x27;« élève », à reproduire les sorties d&#x27;un gros modèle, le « professeur », plutôt que les étiquettes d&#x27;origine. Ces sorties sont plus riches qu&#x27;une étiquette : une carte de profondeur dense ou une distribution de probabilités. L&#x27;élève apprend donc beaucoup avec peu de données annotées. L&#x27;intérêt pour l&#x27;embarqué : l&#x27;architecture de l&#x27;élève est libre. On peut la choisir adaptée à la puce visée (convolutions, pas d&#x27;attention), là où la quantification doit composer avec l&#x27;architecture d&#x27;origine. C&#x27;est exactement ce que fait le papier Hailo ci-dessus.&lt;/p&gt;</content>
 </entry>
 </feed>

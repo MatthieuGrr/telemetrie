@@ -8,12 +8,14 @@ search:
 
 # embarqué
 
-55 actus sur ce thème · [tous les thèmes](../tags.md)
+57 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [RPINOW : ESP-NOW sur Raspberry Pi](../2026/12/2026-12-16.md#rpinow-esp-now-sur-raspberry-pi) <span class="carte-meta">16 déc.</span>
+- [AG32 : un MCU RISC-V avec un CPLD intégré, dès ~1 $](../2026/12/2026-12-16.md#ag32-un-mcu-risc-v-avec-un-cpld-integre-des-1) <span class="carte-meta">16 déc.</span>
 - [GeoShake T1 Pro : un sismographe autonome sur ESP32-P4](../2026/12/2026-12-15.md#geoshake-t1-pro-un-sismographe-autonome-sur-esp32-p4) <span class="carte-meta">15 déc.</span>
 - [🔐 Dropbear : des clés ECDSA récupérables à distance par mesure de temps](../2026/12/2026-12-14.md#dropbear-des-cles-ecdsa-recuperables-a-distance-par-mesure-de-temps) <span class="carte-meta">14 déc.</span>
 - [Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique](../2026/12/2026-12-13.md#rouvrir-le-swd-verrouille-dun-efm32-par-impulsion-electromagnetique) <span class="carte-meta">13 déc.</span>

@@ -11,41 +11,41 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[robotique <small>156</small>](#robotique){ .tag } [embarqué <small>55</small>](#embarque){ .tag } [IA <small>55</small>](#ia){ .tag } [spatial <small>3</small>](#spatial){ .tag } [logiciel <small>49</small>](#logiciel){ .tag } [matériel <small>72</small>](#materiel){ .tag } [open source <small>24</small>](#open-source){ .tag } [sécurité <small>19</small>](#securite){ .tag } [recherche <small>29</small>](#recherche){ .tag } [concept <small>48</small>](#concept){ .tag } [tech <small>3</small>](#tech){ .tag }
+[robotique <small>159</small>](#robotique){ .tag } [embarqué <small>57</small>](#embarque){ .tag } [IA <small>56</small>](#ia){ .tag } [spatial <small>3</small>](#spatial){ .tag } [logiciel <small>49</small>](#logiciel){ .tag } [matériel <small>76</small>](#materiel){ .tag } [open source <small>24</small>](#open-source){ .tag } [sécurité <small>19</small>](#securite){ .tag } [recherche <small>30</small>](#recherche){ .tag } [concept <small>49</small>](#concept){ .tag } [tech <small>3</small>](#tech){ .tag }
 { .veille-tags }
 
 ## robotique { #robotique }
 
+- [SCALPEL : corriger une politique robot sans tout re-tester](2026/12/2026-12-16.md#scalpel-corriger-une-politique-robot-sans-tout-re-tester) <span class="carte-meta">16 déc.</span>
+- [Du fichier CAO à un bipède qui marche en 10 minutes](2026/12/2026-12-16.md#du-fichier-cao-a-un-bipede-qui-marche-en-10-minutes) <span class="carte-meta">16 déc.</span>
+- [Gazebo : vers une gestion propre des frame_id avec ROS 2](2026/12/2026-12-16.md#gazebo-vers-une-gestion-propre-des-frameid-avec-ros-2) <span class="carte-meta">16 déc.</span>
 - [RoboFACTS : ne compter que les essais robot qui ont vraiment eu lieu](2026/12/2026-12-15.md#robofacts-ne-compter-que-les-essais-robot-qui-ont-vraiment-eu-lieu) <span class="carte-meta">15 déc.</span>
 - [botsim : simuler une flotte AMR qui parle VDA 5050](2026/12/2026-12-15.md#botsim-simuler-une-flotte-amr-qui-parle-vda-5050) <span class="carte-meta">15 déc.</span>
 - [Pixi 0.87 : caches partagés et régression de lockfile corrigée](2026/12/2026-12-15.md#pixi-087-caches-partages-et-regression-de-lockfile-corrigee) <span class="carte-meta">15 déc.</span>
-- [🦾 ufca_ik : un plugin MoveIt 2 qui trouve toutes les solutions IK de n'importe quel bras 6R](2026/12/2026-12-14.md#ufcaik-un-plugin-moveit-2-qui-trouve-toutes-les-solutions-ik-de-nimporte-quel-bras-6r) <span class="carte-meta">14 déc.</span>
-- [🧰 bagwatch : diagnostiquer un rosbag MCAP de plusieurs Go sans le charger](2026/12/2026-12-14.md#bagwatch-diagnostiquer-un-rosbag-mcap-de-plusieurs-go-sans-le-charger) <span class="carte-meta">14 déc.</span>
-- [📡 Attaquer un robot sans toucher au modèle : retarder ses paquets d'actions](2026/12/2026-12-14.md#attaquer-un-robot-sans-toucher-au-modele-retarder-ses-paquets-dactions) <span class="carte-meta">14 déc.</span>
 
-[Les 156 actus « robotique » →](themes/robotique.md){ .lien-suite }
+[Les 159 actus « robotique » →](themes/robotique.md){ .lien-suite }
 
 ## embarqué { #embarque }
 
+- [RPINOW : ESP-NOW sur Raspberry Pi](2026/12/2026-12-16.md#rpinow-esp-now-sur-raspberry-pi) <span class="carte-meta">16 déc.</span>
+- [AG32 : un MCU RISC-V avec un CPLD intégré, dès ~1 $](2026/12/2026-12-16.md#ag32-un-mcu-risc-v-avec-un-cpld-integre-des-1) <span class="carte-meta">16 déc.</span>
 - [GeoShake T1 Pro : un sismographe autonome sur ESP32-P4](2026/12/2026-12-15.md#geoshake-t1-pro-un-sismographe-autonome-sur-esp32-p4) <span class="carte-meta">15 déc.</span>
 - [🔐 Dropbear : des clés ECDSA récupérables à distance par mesure de temps](2026/12/2026-12-14.md#dropbear-des-cles-ecdsa-recuperables-a-distance-par-mesure-de-temps) <span class="carte-meta">14 déc.</span>
 - [Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique](2026/12/2026-12-13.md#rouvrir-le-swd-verrouille-dun-efm32-par-impulsion-electromagnetique) <span class="carte-meta">13 déc.</span>
 - [Pilote Wi-Fi MediaTek mt_wifi : contournement de WPA2/WPA3 dans de nombreux routeurs](2026/12/2026-12-13.md#pilote-wi-fi-mediatek-mtwifi-contournement-de-wpa2wpa3-dans-de-nombreux-routeurs) <span class="carte-meta">13 déc.</span>
-- [M5Stack Stamp-S3 Mini : un ESP32-S3 avec 8 Mo de PSRAM sur 19 × 18 mm](2026/12/2026-12-12.md#m5stack-stamp-s3-mini-un-esp32-s3-avec-8-mo-de-psram-sur-19-18-mm) <span class="carte-meta">12 déc.</span>
-- [Raspberry Pi 5 : la mise en veille en RAM arrive (230 à 370 mW)](2026/12/2026-12-10.md#raspberry-pi-5-la-mise-en-veille-en-ram-arrive-230-a-370-mw) <span class="carte-meta">10 déc.</span>
 
-[Les 55 actus « embarqué » →](themes/embarque.md){ .lien-suite }
+[Les 57 actus « embarqué » →](themes/embarque.md){ .lien-suite }
 
 ## IA { #ia }
 
+- [SCALPEL : corriger une politique robot sans tout re-tester](2026/12/2026-12-16.md#scalpel-corriger-une-politique-robot-sans-tout-re-tester) <span class="carte-meta">16 déc.</span>
 - [Une carte Orange Pi 4 Pro comme accélérateur IA en réseau](2026/12/2026-12-15.md#une-carte-orange-pi-4-pro-comme-accelerateur-ia-en-reseau) <span class="carte-meta">15 déc.</span>
 - [📺 HDCP 2.x : 12 clés privées extraites de micrologiciels d'écrans par un agent IA](2026/12/2026-12-14.md#hdcp-2x-12-cles-privees-extraites-de-micrologiciels-decrans-par-un-agent-ia) <span class="carte-meta">14 déc.</span>
 - [📡 Attaquer un robot sans toucher au modèle : retarder ses paquets d'actions](2026/12/2026-12-14.md#attaquer-un-robot-sans-toucher-au-modele-retarder-ses-paquets-dactions) <span class="carte-meta">14 déc.</span>
 - [📉 Un réseau de neurones dans un EKF : un résultat négatif bien mené](2026/12/2026-12-14.md#un-reseau-de-neurones-dans-un-ekf-un-resultat-negatif-bien-mene) <span class="carte-meta">14 déc.</span>
 - [ros2-agent-kit : des garde-fous pour les agents de code IA sur ROS 2](2026/12/2026-12-13.md#ros2-agent-kit-des-garde-fous-pour-les-agents-de-code-ia-sur-ros-2) <span class="carte-meta">13 déc.</span>
-- [OpenAI publie des preuves de l'hypothèse de Riemann et de la conjecture abc, vérifiées en Lean](2026/12/2026-12-13.md#openai-publie-des-preuves-de-lhypothese-de-riemann-et-de-la-conjecture-abc-verifiees-en-lean) <span class="carte-meta">13 déc.</span>
 
-[Les 55 actus « IA » →](themes/ia.md){ .lien-suite }
+[Les 56 actus « IA » →](themes/ia.md){ .lien-suite }
 
 ## spatial { #spatial }
 
@@ -68,14 +68,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## matériel { #materiel }
 
+- [Commande en couple calculé sans capteur de couple](2026/12/2026-12-16.md#commande-en-couple-calcule-sans-capteur-de-couple) <span class="carte-meta">16 déc.</span>
+- [Du fichier CAO à un bipède qui marche en 10 minutes](2026/12/2026-12-16.md#du-fichier-cao-a-un-bipede-qui-marche-en-10-minutes) <span class="carte-meta">16 déc.</span>
+- [RPINOW : ESP-NOW sur Raspberry Pi](2026/12/2026-12-16.md#rpinow-esp-now-sur-raspberry-pi) <span class="carte-meta">16 déc.</span>
+- [AG32 : un MCU RISC-V avec un CPLD intégré, dès ~1 $](2026/12/2026-12-16.md#ag32-un-mcu-risc-v-avec-un-cpld-integre-des-1) <span class="carte-meta">16 déc.</span>
 - [Une carte Orange Pi 4 Pro comme accélérateur IA en réseau](2026/12/2026-12-15.md#une-carte-orange-pi-4-pro-comme-accelerateur-ia-en-reseau) <span class="carte-meta">15 déc.</span>
 - [Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique](2026/12/2026-12-13.md#rouvrir-le-swd-verrouille-dun-efm32-par-impulsion-electromagnetique) <span class="carte-meta">13 déc.</span>
-- [Pilote Wi-Fi MediaTek mt_wifi : contournement de WPA2/WPA3 dans de nombreux routeurs](2026/12/2026-12-13.md#pilote-wi-fi-mediatek-mtwifi-contournement-de-wpa2wpa3-dans-de-nombreux-routeurs) <span class="carte-meta">13 déc.</span>
-- [CR-8 : un SDR cohérent à 8 voies abordable](2026/12/2026-12-12.md#cr-8-un-sdr-coherent-a-8-voies-abordable) <span class="carte-meta">12 déc.</span>
-- [M5Stack Stamp-S3 Mini : un ESP32-S3 avec 8 Mo de PSRAM sur 19 × 18 mm](2026/12/2026-12-12.md#m5stack-stamp-s3-mini-un-esp32-s3-avec-8-mo-de-psram-sur-19-18-mm) <span class="carte-meta">12 déc.</span>
-- [Raspberry Pi 5 : la mise en veille en RAM arrive (230 à 370 mW)](2026/12/2026-12-10.md#raspberry-pi-5-la-mise-en-veille-en-ram-arrive-230-a-370-mw) <span class="carte-meta">10 déc.</span>
 
-[Les 72 actus « matériel » →](themes/materiel.md){ .lien-suite }
+[Les 76 actus « matériel » →](themes/materiel.md){ .lien-suite }
 
 ## open source { #open-source }
 
@@ -101,25 +101,25 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## recherche { #recherche }
 
+- [Commande en couple calculé sans capteur de couple](2026/12/2026-12-16.md#commande-en-couple-calcule-sans-capteur-de-couple) <span class="carte-meta">16 déc.</span>
 - [📉 Un réseau de neurones dans un EKF : un résultat négatif bien mené](2026/12/2026-12-14.md#un-reseau-de-neurones-dans-un-ekf-un-resultat-negatif-bien-mene) <span class="carte-meta">14 déc.</span>
 - [WarpVox : réparer une carte TSDF après une fermeture de boucle sans tout recalculer](2026/12/2026-12-11.md#warpvox-reparer-une-carte-tsdf-apres-une-fermeture-de-boucle-sans-tout-recalculer) <span class="carte-meta">11 déc.</span>
 - [Asservissement visuel : pourquoi un petit terme de pose suffit](2026/12/2026-12-11.md#asservissement-visuel-pourquoi-un-petit-terme-de-pose-suffit) <span class="carte-meta">11 déc.</span>
 - [Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive verticale](2026/12/2026-12-10.md#odometrie-roue-camera-utiliser-le-sol-vu-pour-corriger-la-derive-verticale) <span class="carte-meta">10 déc.</span>
 - [Wand3D : le bras retrouve lui-même sa caméra déplacée](2026/12/2026-12-04.md#wand3d-le-bras-retrouve-lui-meme-sa-camera-deplacee) <span class="carte-meta">4 déc.</span>
-- [LeBox : un banc de test qui se remet à zéro tout seul](2026/12/2026-12-03.md#lebox-un-banc-de-test-qui-se-remet-a-zero-tout-seul) <span class="carte-meta">3 déc.</span>
 
-[Les 29 actus « recherche » →](themes/recherche.md){ .lien-suite }
+[Les 30 actus « recherche » →](themes/recherche.md){ .lien-suite }
 
 ## concept { #concept }
 
+- [💡 Concept du jour : la commande en couple calculé (computed torque)](2026/12/2026-12-16.md#concept-du-jour-la-commande-en-couple-calcule-computed-torque) <span class="carte-meta">16 déc.</span>
 - [Concept du jour : le déclencheur STA/LTA](2026/12/2026-12-15.md#concept-du-jour-le-declencheur-stalta) <span class="carte-meta">15 déc.</span>
 - [💡 Concept du jour : le code en temps constant](2026/12/2026-12-14.md#concept-du-jour-le-code-en-temps-constant) <span class="carte-meta">14 déc.</span>
 - [💡 Concept du jour : l'injection de fautes (fault injection)](2026/12/2026-12-13.md#concept-du-jour-linjection-de-fautes-fault-injection) <span class="carte-meta">13 déc.</span>
 - [💡 Concept du jour : le futex](2026/12/2026-12-12.md#concept-du-jour-le-futex) <span class="carte-meta">12 déc.</span>
 - [💡 Concept du jour : la TSDF (Truncated Signed Distance Field)](2026/12/2026-12-11.md#concept-du-jour-la-tsdf-truncated-signed-distance-field) <span class="carte-meta">11 déc.</span>
-- [💡 Concept du jour : la commande par apprentissage itératif (ILC)](2026/12/2026-12-10.md#concept-du-jour-la-commande-par-apprentissage-iteratif-ilc) <span class="carte-meta">10 déc.</span>
 
-[Les 48 actus « concept » →](themes/concept.md){ .lien-suite }
+[Les 49 actus « concept » →](themes/concept.md){ .lien-suite }
 
 ## tech { #tech }
 

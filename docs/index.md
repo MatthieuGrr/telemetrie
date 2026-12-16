@@ -15,87 +15,89 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-15.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-16.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mardi 15 décembre 2026](2026/12/2026-12-15.md) { .jour }
+## [Mercredi 16 décembre 2026](2026/12/2026-12-16.md) { .jour }
 
-**7 actus** · 2 min de lecture
+**7 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### RoboFACTS : ne compter que les essais robot qui ont vraiment eu lieu { #robofacts-ne-compter-que-les-essais-robot-qui-ont-vraiment-eu-lieu data-fav="2026/12/2026-12-15/#robofacts-ne-compter-que-les-essais-robot-qui-ont-vraiment-eu-lieu" }
+### Commande en couple calculé sans capteur de couple { #commande-en-couple-calcule-sans-capteur-de-couple data-fav="2026/12/2026-12-16/#commande-en-couple-calcule-sans-capteur-de-couple" }
 
-Un doctorant de l'IT University de Copenhague (Spot + drones Crazyflie) a constaté sur 174 essais qu'un lancement « sans erreur » pouvait cacher un moteur jamais démarré ou un enregistrement incomplet. RoboFACTS (Apache 2.0) déclare une campagne une seule fois : facteurs à faire varier, champs obligatoires, contrôles avant l'essai (débits de topics, nœuds, paramètres, flux mocap) et vérification du bag après. Seuls les essais validés entrent dans l'index de couverture, et l'outil planifie ceux qui manquent. Paquet Python pur plus un backend ROS 2 (Humble) avec adaptateurs Spot, Crazyflie et PX4.
+Le « computed torque » suit mieux les trajectoires que l'asservissement en position, mais les réducteurs (jeu, frottement) cassent la relation courant→couple, et beaucoup d'actionneurs n'acceptent qu'une consigne de position ou de PWM. Ce papier apprend, à partir de simples logs de mouvement en boucle fermée, un modèle qui traduit les couples calculés par la dynamique en commandes brutes d'actionneur. Utilisé en anticipation (feedforward) avec la boucle existante : −61 % d'erreur de suivi sur un bras à commande en courant, 1,5-2,1 mm RMS sur un SO-101 à bas coût et 1 mm sur une main à tringlerie.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/robofacts-declare-robot-experiments-once-and-count-only-the-trials-that-pass-their-checks-ros-2-or-plain-python/60936){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.23672){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag } [recherche](themes/recherche.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### botsim : simuler une flotte AMR qui parle VDA 5050 { #botsim-simuler-une-flotte-amr-qui-parle-vda-5050 data-fav="2026/12/2026-12-15/#botsim-simuler-une-flotte-amr-qui-parle-vda-5050" }
+### SCALPEL : corriger une politique robot sans tout re-tester { #scalpel-corriger-une-politique-robot-sans-tout-re-tester data-fav="2026/12/2026-12-16/#scalpel-corriger-une-politique-robot-sans-tout-re-tester" }
 
-VDA 5050 est le protocole standard (MQTT/JSON) entre un gestionnaire de flotte et des robots mobiles de marques différentes. botsim simule une flotte complète (plans LIF, attribution des missions, gestion du trafic, batteries et recharge) sans interface, avec rejeu dans un visualiseur. Pratique pour tester un gestionnaire de flotte sans immobiliser de vrais robots.
+Quand un LLM « répare » une politique écrite en code, il modifie souvent d'autres fonctions que celle en faute : 73 % des révisions dans leurs essais, et 47 % cassent un cas qui marchait. SCALPEL limite le correctif à l'action fautive, puis ne teste que cette action et vérifie que sa sortie respecte les préconditions de l'action suivante, sur un tiers des anciens succès choisis selon le risque.
 
-[GitHub](https://github.com/radevgit/botsim){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.23648){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Pixi 0.87 : caches partagés et régression de lockfile corrigée { #pixi-087-caches-partages-et-regression-de-lockfile-corrigee data-fav="2026/12/2026-12-15/#pixi-087-caches-partages-et-regression-de-lockfile-corrigee" }
+### Du fichier CAO à un bipède qui marche en 10 minutes { #du-fichier-cao-a-un-bipede-qui-marche-en-10-minutes data-fav="2026/12/2026-12-16/#du-fichier-cao-a-un-bipede-qui-marche-en-10-minutes" }
 
-La nouvelle version du gestionnaire d'environnements conda (très utilisé pour ROS 2) introduit des caches de paquets en couches : une machine multi-utilisateur ou un runner CI peut lire un cache commun en lecture seule. Elle corrige surtout un changement involontaire du format de lockfile v7, qui rendait les fichiers écrits par une version récente illisibles par les anciennes, ainsi que la compilation croisée de messages dans pixi-build-ros. À retenir : figer la version de Pixi en CI évite ce genre de surprise.
+Un pipeline transforme le STL d'un bipède de 1,32 m en modèle MuJoCo (segmentation des corps, axes des servos retrouvés depuis la géométrie des équerres), puis entraîne une politique de marche par PPO sur 8192 robots simulés en parallèle (MJX, un seul GPU). 150 millions de pas en 10,4 minutes ; la politique tourne à 50 Hz et envoie des consignes de position suivies par des boucles PD à 250 Hz.
 
-[GitHub](https://github.com/prefix-dev/pixi/releases/tag/v0.87.0){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.23809){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### GeoShake T1 Pro : un sismographe autonome sur ESP32-P4 { #geoshake-t1-pro-un-sismographe-autonome-sur-esp32-p4 data-fav="2026/12/2026-12-15/#geoshake-t1-pro-un-sismographe-autonome-sur-esp32-p4" }
+### Gazebo : vers une gestion propre des frame_id avec ROS 2 { #gazebo-vers-une-gestion-propre-des-frameid-avec-ros-2 data-fav="2026/12/2026-12-16/#gazebo-vers-une-gestion-propre-des-frameid-avec-ros-2" }
 
-Géophone 4,5 Hz, ADC delta-sigma 32 bits (jusqu'à 38 400 échantillons/s), référence de tension 8 ppm/°C, régulateurs linéaires séparés pour l'analogique et le numérique, PPS GNSS pour dater les échantillons, RS-485 isolé et relais. La détection se fait sur l'appareil, sans cloud ni ordinateur hôte. Une bonne leçon de conception d'acquisition bas bruit.
+Une proposition de design ajoute des règles de nommage des repères au niveau du monde dans gz-sim et une réécriture des frame_id par expressions régulières dans ros_gz_bridge. Objectif : ne plus bricoler à la main les noms de repères entre simulation et TF, tout en restant rétrocompatible.
 
-[CNX Software](https://www.cnx-software.com/2026/12/14/geoshake-t1-pro-earthquake-monitoring-sensor-features-a-4-5-hz-geophone-32-bit-adc-wifi-6-and-poe/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [spatial](themes/spatial.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/proposal-improving-frame-id-management-in-gazebo-and-ros-2/60904){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Une carte Orange Pi 4 Pro comme accélérateur IA en réseau { #une-carte-orange-pi-4-pro-comme-accelerateur-ia-en-reseau data-fav="2026/12/2026-12-15/#une-carte-orange-pi-4-pro-comme-accelerateur-ia-en-reseau" }
+### RPINOW : ESP-NOW sur Raspberry Pi { #rpinow-esp-now-sur-raspberry-pi data-fav="2026/12/2026-12-16/#rpinow-esp-now-sur-raspberry-pi" }
 
-Plutôt qu'un GPU, un développeur utilise le NPU de 3 TOPS de l'Allwinner A733 comme coprocesseur en réseau : la carte décode quatre flux RTSP H.264 et exécute YOLOv5s, pour 52 images/s au total, environ 50 ms de latence et 4,85 W mesurés (avec un ESP32-S3 et un INA219). Le modèle « décharger l'inférence sur une petite carte en Ethernet » s'applique aussi à un robot.
+ESP-NOW, le protocole léger d'Espressif, passe par la radio Wi-Fi : un développeur l'a donc implémenté sur Raspberry Pi (puces BCM43438/CYW43455) via une interface P2P nl80211, avec le firmware radio d'origine. Astuce : le firmware avale les trames « action » en broadcast, donc chaque ESP32 envoie aussi une copie unicast au Pi. Testé sur Pi Zero W, Zero 2 W et 3A+.
 
-[CNX Software](https://www.cnx-software.com/2026/12/15/orange-pi-4-pro-sbc-used-as-a-5w-network-connected-ai-accelerator/){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[GitHub](https://github.com/chrmlinux/RPINOW/){ .src target="_blank" rel="noopener" } [CNX Software](https://www.cnx-software.com/2026/12/16/rpinow-esp-now-raspberry-pi/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Un support LGA pour tester des modules OSM sans soudure { #un-support-lga-pour-tester-des-modules-osm-sans-soudure data-fav="2026/12/2026-12-15/#un-support-lga-pour-tester-des-modules-osm-sans-soudure" }
+### AG32 : un MCU RISC-V avec un CPLD intégré, dès ~1 $ { #ag32-un-mcu-risc-v-avec-un-cpld-integre-des-1 data-fav="2026/12/2026-12-16/#ag32-un-mcu-risc-v-avec-un-cpld-integre-des-1" }
 
-Le standard OSM définit des SoM conçus pour être soudés directement sur la carte mère, ce qui complique l'évaluation. Ronetix propose une carte porteuse à support LGA662 avec un couvercle presseur fait sur mesure (d'après le modèle STEP du module) : on change de module (i.MX93, RZ/G2UL, RZ/V2N…) sans fer à souder.
+L'AG32 d'AGM Micro combine un cœur RISC-V à 248 MHz (Ethernet, USB OTG, CAN, ADC 3 MSPS en mode entrelacé) et 2K cellules de logique programmable en Verilog, avec 8 Mo de PSRAM en option. Pas tout neuf (datasheet de 2023), mais rare à ce prix : de quoi décharger en logique du décodage d'encodeurs ou une PWM spéciale. SDK PlatformIO sur GitHub.
 
-[CNX Software](https://www.cnx-software.com/2026/12/14/ronetix-osm-v1-2-carrier-board-with-lga662-socket-enables-module-switching-without-soldering/){ .src target="_blank" rel="noopener" } [tech](themes/tech.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/15/agm-micro-ag32-a-248-mhz-risc-v-mcu-with-cpld-programmable-logic-optional-8mb-psram/){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/AGMCU/AGMCU){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### Concept du jour : le déclencheur STA/LTA { #concept-du-jour-le-declencheur-stalta data-fav="2026/12/2026-12-15/#concept-du-jour-le-declencheur-stalta" }
+### 💡 Concept du jour : la commande en couple calculé (computed torque) { #concept-du-jour-la-commande-en-couple-calcule-computed-torque data-fav="2026/12/2026-12-16/#concept-du-jour-la-commande-en-couple-calcule-computed-torque" }
 
-C'est l'algorithme de détection d'événement du GeoShake. On calcule en continu deux moyennes de l'énergie du signal : une courte (STA, environ 1 s) et une longue (LTA, quelques dizaines de secondes). Quand le rapport STA/LTA dépasse un seuil, un événement commence. Comme la LTA suit le bruit de fond, le seuil s'adapte tout seul à un environnement plus ou moins bruyant. La même idée sert à détecter un choc ou une collision sur un accéléromètre de robot.
+- Au lieu de corriger l'erreur après coup, on calcule d'avance le couple que chaque articulation doit fournir pour suivre la trajectoire : inertie × accélération voulue + effets de Coriolis + gravité (le modèle dynamique du robot).
+- Ce couple est envoyé en anticipation, et un petit PD ne corrige plus que le résidu : le suivi est bien meilleur à haute vitesse.
+- Limite pratique : il faut un modèle dynamique correct et des actionneurs qui produisent vraiment le couple demandé, d'où l'intérêt de l'article ci-dessus.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -105,6 +107,13 @@ C'est l'algorithme de détection d'événement du GeoShake. On calcule en contin
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mardi 15 décembre 2026**](2026/12/2026-12-15.md) <span class="carte-meta">7 actus · 2 min</span>
+
+    - RoboFACTS : ne compter que les essais robot qui ont vraiment eu lieu
+    - botsim : simuler une flotte AMR qui parle VDA 5050
+    - Pixi 0.87 : caches partagés et régression de lockfile corrigée
+    - *et 4 autres…*
 
 - [**Lundi 14 décembre 2026**](2026/12/2026-12-14.md) <span class="carte-meta">7 actus · 3 min</span>
 
@@ -141,16 +150,9 @@ C'est l'algorithme de détection d'événement du GeoShake. On calcule en contin
     - Une vieille idée de commande adaptative remise au goût du jour
     - *et 3 autres…*
 
-- [**Mercredi 9 décembre 2026**](2026/12/2026-12-09.md) <span class="carte-meta">6 actus · 3 min</span>
-
-    - Un robot domestique sous ROS 2 dont la sécurité vit hors de ROS
-    - Ce que 40 ms de latence font à une politique de marche apprise
-    - SBOM pour les paquets ROS 2 : le Cyber Resilience Act pousse
-    - *et 3 autres…*
-
 </div>
 
-[Les 50 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 51 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

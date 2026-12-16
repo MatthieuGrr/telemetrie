@@ -8,12 +8,15 @@ search:
 
 # robotique
 
-156 actus sur ce thème · [tous les thèmes](../tags.md)
+159 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [SCALPEL : corriger une politique robot sans tout re-tester](../2026/12/2026-12-16.md#scalpel-corriger-une-politique-robot-sans-tout-re-tester) <span class="carte-meta">16 déc.</span>
+- [Du fichier CAO à un bipède qui marche en 10 minutes](../2026/12/2026-12-16.md#du-fichier-cao-a-un-bipede-qui-marche-en-10-minutes) <span class="carte-meta">16 déc.</span>
+- [Gazebo : vers une gestion propre des frame_id avec ROS 2](../2026/12/2026-12-16.md#gazebo-vers-une-gestion-propre-des-frameid-avec-ros-2) <span class="carte-meta">16 déc.</span>
 - [RoboFACTS : ne compter que les essais robot qui ont vraiment eu lieu](../2026/12/2026-12-15.md#robofacts-ne-compter-que-les-essais-robot-qui-ont-vraiment-eu-lieu) <span class="carte-meta">15 déc.</span>
 - [botsim : simuler une flotte AMR qui parle VDA 5050](../2026/12/2026-12-15.md#botsim-simuler-une-flotte-amr-qui-parle-vda-5050) <span class="carte-meta">15 déc.</span>
 - [Pixi 0.87 : caches partagés et régression de lockfile corrigée](../2026/12/2026-12-15.md#pixi-087-caches-partages-et-regression-de-lockfile-corrigee) <span class="carte-meta">15 déc.</span>

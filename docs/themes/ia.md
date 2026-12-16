@@ -8,12 +8,13 @@ search:
 
 # IA
 
-55 actus sur ce thème · [tous les thèmes](../tags.md)
+56 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [SCALPEL : corriger une politique robot sans tout re-tester](../2026/12/2026-12-16.md#scalpel-corriger-une-politique-robot-sans-tout-re-tester) <span class="carte-meta">16 déc.</span>
 - [Une carte Orange Pi 4 Pro comme accélérateur IA en réseau](../2026/12/2026-12-15.md#une-carte-orange-pi-4-pro-comme-accelerateur-ia-en-reseau) <span class="carte-meta">15 déc.</span>
 - [📺 HDCP 2.x : 12 clés privées extraites de micrologiciels d'écrans par un agent IA](../2026/12/2026-12-14.md#hdcp-2x-12-cles-privees-extraites-de-micrologiciels-decrans-par-un-agent-ia) <span class="carte-meta">14 déc.</span>
 - [📡 Attaquer un robot sans toucher au modèle : retarder ses paquets d'actions](../2026/12/2026-12-14.md#attaquer-un-robot-sans-toucher-au-modele-retarder-ses-paquets-dactions) <span class="carte-meta">14 déc.</span>

@@ -8,12 +8,13 @@ search:
 
 # recherche
 
-29 actus sur ce thème · [tous les thèmes](../tags.md)
+30 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Commande en couple calculé sans capteur de couple](../2026/12/2026-12-16.md#commande-en-couple-calcule-sans-capteur-de-couple) <span class="carte-meta">16 déc.</span>
 - [📉 Un réseau de neurones dans un EKF : un résultat négatif bien mené](../2026/12/2026-12-14.md#un-reseau-de-neurones-dans-un-ekf-un-resultat-negatif-bien-mene) <span class="carte-meta">14 déc.</span>
 - [WarpVox : réparer une carte TSDF après une fermeture de boucle sans tout recalculer](../2026/12/2026-12-11.md#warpvox-reparer-une-carte-tsdf-apres-une-fermeture-de-boucle-sans-tout-recalculer) <span class="carte-meta">11 déc.</span>
 - [Asservissement visuel : pourquoi un petit terme de pose suffit](../2026/12/2026-12-11.md#asservissement-visuel-pourquoi-un-petit-terme-de-pose-suffit) <span class="carte-meta">11 déc.</span>

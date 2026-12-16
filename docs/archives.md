@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-50 veilles et 307 actus, de la plus récente à la plus ancienne.
+51 veilles et 314 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mercredi 16 décembre 2026**](2026/12/2026-12-16.md) <span class="carte-meta">7 actus</span>  
+Commande en couple calculé sans capteur de couple · SCALPEL : corriger une politique robot sans tout re-tester · Du fichier CAO à un bipède qui marche en 10 minutes · Gazebo : vers une gestion propre des frame_id avec ROS 2 · RPINOW : ESP-NOW sur Raspberry Pi · AG32 : un MCU RISC-V avec un CPLD intégré, dès ~1 $
 
 [**Mardi 15 décembre 2026**](2026/12/2026-12-15.md) <span class="carte-meta">7 actus</span>  
 RoboFACTS : ne compter que les essais robot qui ont vraiment eu lieu · botsim : simuler une flotte AMR qui parle VDA 5050 · Pixi 0.87 : caches partagés et régression de lockfile corrigée · GeoShake T1 Pro : un sismographe autonome sur ESP32-P4 · Une carte Orange Pi 4 Pro comme accélérateur IA en réseau · Un support LGA pour tester des modules OSM sans soudure

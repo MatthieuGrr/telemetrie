@@ -8,12 +8,13 @@ search:
 
 # concept
 
-48 actus sur ce thème · [tous les thèmes](../tags.md)
+49 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [💡 Concept du jour : la commande en couple calculé (computed torque)](../2026/12/2026-12-16.md#concept-du-jour-la-commande-en-couple-calcule-computed-torque) <span class="carte-meta">16 déc.</span>
 - [Concept du jour : le déclencheur STA/LTA](../2026/12/2026-12-15.md#concept-du-jour-le-declencheur-stalta) <span class="carte-meta">15 déc.</span>
 - [💡 Concept du jour : le code en temps constant](../2026/12/2026-12-14.md#concept-du-jour-le-code-en-temps-constant) <span class="carte-meta">14 déc.</span>
 - [💡 Concept du jour : l'injection de fautes (fault injection)](../2026/12/2026-12-13.md#concept-du-jour-linjection-de-fautes-fault-injection) <span class="carte-meta">13 déc.</span>
