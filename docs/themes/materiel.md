@@ -8,12 +8,14 @@ search:
 
 # matériel
 
-76 actus sur ce thème · [tous les thèmes](../tags.md)
+78 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au cœur » du solveur](../2026/12/2026-12-17.md#odometrie-visuelle-roues-cuvslam-fusionne-les-encodeurs-au-cur-du-solveur) <span class="carte-meta">17 déc.</span>
+- [Bluetooth HDT : de la vidéo 720p en direct](../2026/12/2026-12-17.md#bluetooth-hdt-de-la-video-720p-en-direct) <span class="carte-meta">17 déc.</span>
 - [Commande en couple calculé sans capteur de couple](../2026/12/2026-12-16.md#commande-en-couple-calcule-sans-capteur-de-couple) <span class="carte-meta">16 déc.</span>
 - [Du fichier CAO à un bipède qui marche en 10 minutes](../2026/12/2026-12-16.md#du-fichier-cao-a-un-bipede-qui-marche-en-10-minutes) <span class="carte-meta">16 déc.</span>
 - [RPINOW : ESP-NOW sur Raspberry Pi](../2026/12/2026-12-16.md#rpinow-esp-now-sur-raspberry-pi) <span class="carte-meta">16 déc.</span>

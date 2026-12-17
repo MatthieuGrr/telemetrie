@@ -8,12 +8,13 @@ search:
 
 # embarqué
 
-57 actus sur ce thème · [tous les thèmes](../tags.md)
+58 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Tweed : le Thread Group annonce un Thread en sub-GHz](../2026/12/2026-12-17.md#tweed-le-thread-group-annonce-un-thread-en-sub-ghz) <span class="carte-meta">17 déc.</span>
 - [RPINOW : ESP-NOW sur Raspberry Pi](../2026/12/2026-12-16.md#rpinow-esp-now-sur-raspberry-pi) <span class="carte-meta">16 déc.</span>
 - [AG32 : un MCU RISC-V avec un CPLD intégré, dès ~1 $](../2026/12/2026-12-16.md#ag32-un-mcu-risc-v-avec-un-cpld-integre-des-1) <span class="carte-meta">16 déc.</span>
 - [GeoShake T1 Pro : un sismographe autonome sur ESP32-P4](../2026/12/2026-12-15.md#geoshake-t1-pro-un-sismographe-autonome-sur-esp32-p4) <span class="carte-meta">15 déc.</span>

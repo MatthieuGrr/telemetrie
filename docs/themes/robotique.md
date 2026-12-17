@@ -8,12 +8,15 @@ search:
 
 # robotique
 
-159 actus sur ce thème · [tous les thèmes](../tags.md)
+162 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au cœur » du solveur](../2026/12/2026-12-17.md#odometrie-visuelle-roues-cuvslam-fusionne-les-encodeurs-au-cur-du-solveur) <span class="carte-meta">17 déc.</span>
+- [SpokeSLAM : naviguer sans GNSS avec le radar de bord d'un navire](../2026/12/2026-12-17.md#spokeslam-naviguer-sans-gnss-avec-le-radar-de-bord-dun-navire) <span class="carte-meta">17 déc.</span>
+- [ROS 2 : Windows arrive sur la buildfarm, grâce à Pixi](../2026/12/2026-12-17.md#ros-2-windows-arrive-sur-la-buildfarm-grace-a-pixi) <span class="carte-meta">17 déc.</span>
 - [SCALPEL : corriger une politique robot sans tout re-tester](../2026/12/2026-12-16.md#scalpel-corriger-une-politique-robot-sans-tout-re-tester) <span class="carte-meta">16 déc.</span>
 - [Du fichier CAO à un bipède qui marche en 10 minutes](../2026/12/2026-12-16.md#du-fichier-cao-a-un-bipede-qui-marche-en-10-minutes) <span class="carte-meta">16 déc.</span>
 - [Gazebo : vers une gestion propre des frame_id avec ROS 2](../2026/12/2026-12-16.md#gazebo-vers-une-gestion-propre-des-frameid-avec-ros-2) <span class="carte-meta">16 déc.</span>

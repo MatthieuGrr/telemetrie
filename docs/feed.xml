@@ -6,7 +6,38 @@
 <link rel="self" href="https://telemetrie.georger.ovh/feed.xml"/>
 <id>https://telemetrie.georger.ovh/</id>
 <author><name>Télémétrie</name></author>
-<updated>2026-12-16T06:00:00Z</updated>
+<updated>2026-12-17T06:00:00Z</updated>
+<entry>
+<title>Veille du jeudi 17 décembre 2026</title>
+<link href="https://telemetrie.georger.ovh/2026/12/2026-12-17/"/>
+<id>https://telemetrie.georger.ovh/2026/12/2026-12-17/</id>
+<published>2026-12-17T06:00:00Z</published>
+<updated>2026-12-17T06:00:00Z</updated>
+<category term="robotique"/>
+<category term="matériel"/>
+<category term="embarqué"/>
+<category term="spatial"/>
+<category term="logiciel"/>
+<category term="concept"/>
+<summary>Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au cœur » du solveur · SpokeSLAM : naviguer sans GNSS avec le radar de bord d&#x27;un navire · ROS 2 : Windows arrive sur la buildfarm, grâce à Pixi · Tweed : le Thread Group annonce un Thread en sub-GHz · Bluetooth HDT : de la vidéo 720p en direct · Concept du jour : le couplage serré (« tightly coupled ») en fusion de capteurs</summary>
+<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-17/#odometrie-visuelle-roues-cuvslam-fusionne-les-encodeurs-au-cur-du-solveur&quot;&gt;Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au cœur » du solveur&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Des chercheurs intègrent l&#x27;odométrie des roues dans cuVSLAM (la VO/SLAM GPU de NVIDIA) comme un facteur à part entière, dans l&#x27;estimateur de pose et dans l&#x27;ajustement de faisceaux, pour des robots différentiels ou Ackermann.&lt;/li&gt;&lt;li&gt;Résultat : erreur de pose moyenne divisée par 2,5 en stéréo sur un benchmark de robots mobiles (0,24 m → 0,10 m), et par 3,8 en monoculaire sur nuScenes, avec l&#x27;échelle métrique retrouvée directement grâce aux roues. Le temps réel est conservé.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2612.25196&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-17/#spokeslam-naviguer-sans-gnss-avec-le-radar-de-bord-dun-navire&quot;&gt;SpokeSLAM : naviguer sans GNSS avec le radar de bord d&#x27;un navire&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Le radar bande X équipe quasiment tous les navires commerciaux et fonctionne dans le brouillard et la nuit. SpokeSLAM travaille directement sur les « rayons » polaires bruts du radar (au lieu d&#x27;images cartésiennes), avec compensation du mouvement rayon par rayon, estimation du cap par corrélation circulaire et un graphe de facteurs à fenêtre glissante.&lt;/li&gt;&lt;li&gt;Évalué sur 241 km de navigation côtière : une piste sérieuse face au brouillage et au leurrage GNSS.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2612.26667&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-17/#ros-2-windows-arrive-sur-la-buildfarm-grace-a-pixi&quot;&gt;ROS 2 : Windows arrive sur la buildfarm, grâce à Pixi&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;L&#x27;infrastructure ROS 2 tourne aujourd&#x27;hui sur deux Jenkins (build.ros2.org pour les paquets, ci.ros2.org pour la CI du cœur) ; le but est de tout regrouper sur la buildfarm, et Windows était le blocage historique.&lt;/li&gt;&lt;li&gt;Le travail en cours remplace l&#x27;environnement Windows unique et figé de la CI par des environnements générés par paquet, avec exactement les dépendances nécessaires, en s&#x27;appuyant sur Pixi. Un bon exemple de dette d&#x27;infra CI qu&#x27;on rembourse.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/windows-implementation-ongoing-on-the-buildfarm/61057&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-17/#tweed-le-thread-group-annonce-un-thread-en-sub-ghz&quot;&gt;Tweed : le Thread Group annonce un Thread en sub-GHz&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Même pile que Thread (IPv6, 6LoWPAN, maillage), mais sur une couche radio 802.15.4 à 868/915 MHz : 100 kbit/s au lieu de 250, en échange de plus de portée et d&#x27;une meilleure traversée des murs. Cible : bâtiments tertiaires, hôpitaux, industrie.&lt;/li&gt;&lt;li&gt;En Europe, contrainte ETSI : +14 dBm et 2,8 % de rapport cyclique pour les nœuds. Silicon Labs, Nordic et TI suivent ; certification visée fin 2027. Concurrent direct : Wi-SUN.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/12/16/tweed-by-thread-group-sub-ghz-wireless-standard-targets-commercial-and-industrial-environments/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-17/#bluetooth-hdt-de-la-video-720p-en-direct&quot;&gt;Bluetooth HDT : de la vidéo 720p en direct&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Le mode High Data Throughput de Bluetooth 7.0 monte à 7,5 Mbit/s. Argenox l&#x27;a démontré en streamant de la vidéo H.264 720p30 avec son stéréo entre deux machines Linux, sans aucune infrastructure réseau.&lt;/li&gt;&lt;li&gt;La démo repose sur leur radio et leur pile propriétaires : rien ne garantit encore les mêmes performances sur d&#x27;autres puces HDT.&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/12/17/bluetooth-hdt-live-video-streaming/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-17/#concept-du-jour-le-couplage-serre-tightly-coupled-en-fusion-de-capteurs&quot;&gt;Concept du jour : le couplage serré (« tightly coupled ») en fusion de capteurs&lt;/a&gt;&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;En fusion &lt;strong&gt;lâche&lt;/strong&gt;, chaque capteur calcule sa propre estimation (la VO donne une pose, les roues une autre), puis on combine les deux résultats. En fusion &lt;strong&gt;serrée&lt;/strong&gt;, on donne au même optimiseur les mesures brutes de tous les capteurs (points suivis dans l&#x27;image + incréments de roues) et il cherche la trajectoire qui explique tout à la fois.&lt;/li&gt;&lt;li&gt;Avantage : quand la caméra n&#x27;a presque plus de texture, ses quelques mesures restantes comptent quand même, contraintes par les roues, au lieu que la VO échoue seule. Coût : un solveur plus complexe et une calibration capteurs (extrinsèques, synchro) beaucoup plus exigeante. C&#x27;est exactement ce que fait le papier cuVSLAM ci-dessus.&lt;/li&gt;&lt;/ul&gt;</content>
+</entry>
 <entry>
 <title>Veille du mercredi 16 décembre 2026</title>
 <link href="https://telemetrie.georger.ovh/2026/12/2026-12-16/"/>
@@ -627,40 +658,5 @@
 &lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnbc.com/2026/11/26/china-ev-xpeng-humanoid-robots-household-chores.html&quot;&gt;cnbc.com&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
 &lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-27/#concept-du-jour-le-tampon-de-gigue-jitter-buffer&quot;&gt;💡 Concept du jour : le tampon de gigue (jitter buffer)&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;Sur un réseau, les paquets n&#x27;arrivent pas à intervalles réguliers : certains ont du retard, d&#x27;autres arrivent groupés. Le récepteur les garde donc un court instant dans un tampon avant de les afficher, pour lisser cette « gigue ». Plus la gigue observée est forte, plus le tampon grandit, donc plus la latence augmente. D&#x27;où le piège de robot_stream : en regroupant les paquets, l&#x27;économie d&#x27;énergie Wi-Fi fait croire à une forte gigue et le flux prend 100 ms de retard sans aucune perte.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Veille du jeudi 26 novembre 2026</title>
-<link href="https://telemetrie.georger.ovh/2026/11/2026-11-26/"/>
-<id>https://telemetrie.georger.ovh/2026/11/2026-11-26/</id>
-<published>2026-11-26T06:00:00Z</published>
-<updated>2026-11-26T06:00:00Z</updated>
-<category term="robotique"/>
-<category term="matériel"/>
-<category term="embarqué"/>
-<category term="logiciel"/>
-<category term="IA"/>
-<category term="recherche"/>
-<category term="concept"/>
-<summary>Gemini Robotics 2.5 : 96 % de réussite en usine, et un banc de « jailbreak » physique · PlotJuggler 4.2 : dans le navigateur, scriptable, pilotable par un agent · μMPC : une MPC non linéaire en 23 µs grâce à Koopman · xFORM : compresser exactement les facteurs d&#x27;une odométrie LiDAR · Caméras de profondeur et imitation : les trous coûtent plus que le bruit · Pinscope : logs, crashs et OTA avec retour arrière pour ESP32, Zephyr et Pico 2 W · 💡 Concept du jour : l&#x27;opérateur de Koopman</summary>
-<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-26/#gemini-robotics-25-96-de-reussite-en-usine-et-un-banc-de-jailbreak-physique&quot;&gt;Gemini Robotics 2.5 : 96 % de réussite en usine, et un banc de « jailbreak » physique&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;DeepMind annonce la version 2.5 de son modèle VLA. Il réussit 30 à 100 % plus de tâches que la 2.0 et va 20 à 30 % plus vite. Le humanoïde Apollo 2 d&#x27;Apptronik a préparé des kits de pièces dans des usines Mercedes-Benz avec 96 % de réussite. Pour un poste répétitif, c&#x27;est encore loin de l&#x27;humain, et l&#x27;équipe juge les 4 % restants difficiles à gagner. Le modèle tourne encore sur des serveurs cloud, donc avec de la latence. DeepMind publie aussi ASIMOV-Jailbreak : 1 500 consignes pensées pour pousser un robot à faire quelque chose de dangereux.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arstechnica.com/google/2026/11/deepmind-reveals-gemini-robotics-2-5-and-open-safety-benchmark-asimov-jailbreak/&quot;&gt;arstechnica.com&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-26/#plotjuggler-42-dans-le-navigateur-scriptable-pilotable-par-un-agent&quot;&gt;PlotJuggler 4.2 : dans le navigateur, scriptable, pilotable par un agent&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Grosse version de l&#x27;outil de tracé de séries temporelles très utilisé avec ROS. Il tourne maintenant dans le navigateur (C++ avec rendu GPU), et des exemples sur de vraies données de robots s&#x27;ouvrent en un clic. Il gagne un serveur MCP pour être piloté par un agent de code, un langage de script Lua/Python pour transformer les données, une vue dédiée aux messages /rosout et un éditeur de marqueurs pour annoter les anomalies.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/plotjuggler-4-2-this-is-the-release-i-dreamed-to-share-with-you-folks/60263&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-26/#mpc-une-mpc-non-lineaire-en-23-s-grace-a-koopman&quot;&gt;μMPC : une MPC non linéaire en 23 µs grâce à Koopman&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Les auteurs apprennent une dynamique linéarisée au sens de Koopman, puis précalculent hors ligne la relation entre les commandes sur l&#x27;horizon et les sorties. En ligne, il ne reste qu&#x27;un QP sur les seules commandes, résolu par produits matrice-vecteur, sans refactorisation quand l&#x27;objectif ou les contraintes changent. Une résolution prend 23 µs sur un CPU de bureau et 24 ms sur le microcontrôleur à 168 MHz d&#x27;un Crazyflie.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.34597&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-26/#xform-compresser-exactement-les-facteurs-dune-odometrie-lidar&quot;&gt;xFORM : compresser exactement les facteurs d&#x27;une odométrie LiDAR&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Dans une odométrie LiDAR à fenêtre glissante, une paire de scans peut produire des centaines de milliers d&#x27;appariements de points. xFORM les remplace par 34 résidus scalaires qui donnent exactement le même système de Gauss-Newton : même solution, beaucoup moins de calcul. Deux variantes existent, l&#x27;une parallélisée sur CPU, l&#x27;autre qui déporte appariement et compression sur GPU.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.34053&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-26/#cameras-de-profondeur-et-imitation-les-trous-coutent-plus-que-le-bruit&quot;&gt;Caméras de profondeur et imitation : les trous coûtent plus que le bruit&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;L&#x27;étude part d&#x27;un modèle de capteur calibré sur une vraie caméra stéréo de poignet. Une profondeur complète ajoute environ 10 points de réussite aux politiques d&#x27;imitation, et ce gain résiste même à 20 fois le bruit réel. En revanche, des trous sur un sixième de l&#x27;image suffisent à l&#x27;annuler. Une politique entraînée sur une profondeur propre peut même faire pire qu&#x27;en RGB seul quand les trous n&#x27;apparaissent qu&#x27;au déploiement. Conclusion : jugez une caméra sur sa couverture plutôt que sur son bruit.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://arxiv.org/abs/2611.33352&quot;&gt;arXiv&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-26/#pinscope-logs-crashs-et-ota-avec-retour-arriere-pour-esp32-zephyr-et-pico-2-w&quot;&gt;Pinscope : logs, crashs et OTA avec retour arrière pour ESP32, Zephyr et Pico 2 W&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Un composant de 7 à 9,4 Ko de RAM donne à chaque carte une adresse HTTPS pour sa propre interface web. Il passe par une seule connexion sortante chiffrée avec le protocole Noise plutôt que TLS, et fonctionne donc derrière un CGNAT ou en 4G. Le service collecte les logs, les métriques (tas, pile libre par tâche) et les backtraces de panic, qui survivent au redémarrage. Il déploie les mises à jour par groupe de cartes : il s&#x27;arrête au premier échec, et le bootloader revient alors au firmware précédent. Il croise aussi le SBOM de chaque build avec les CVE pour le Cyber Resilience Act. Le firmware est open source, le serveur fermé, gratuit jusqu&#x27;à 3 appareils.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/11/25/pinscope-a-web-based-remote-access-and-vulnerability-tracking-solution-for-esp32-zephyr-pico-2-w-and-linux-sbcs/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/11/2026-11-26/#concept-du-jour-loperateur-de-koopman&quot;&gt;💡 Concept du jour : l&#x27;opérateur de Koopman&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Un système non linéaire, comme un drone ou un bras, est difficile à commander de façon optimale en temps réel. L&#x27;idée de Koopman : au lieu de suivre l&#x27;état lui-même, on suit un grand nombre de fonctions de cet état (les « observables »). Dans ce nouvel espace « relevé », l&#x27;évolution devient linéaire. En pratique, on approche ces fonctions par apprentissage ou par une base choisie (méthode EDMD). On récupère alors tous les outils linéaires : MPC sous forme de QP convexe, calculs précompilés, solveurs rapides. Le prix à payer : l&#x27;approximation n&#x27;est bonne que là où les données couvrent l&#x27;espace d&#x27;état. μMPC, ci-dessus, s&#x27;appuie sur cette idée.&lt;/p&gt;</content>
 </entry>
 </feed>

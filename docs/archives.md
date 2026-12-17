@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-51 veilles et 314 actus, de la plus récente à la plus ancienne.
+52 veilles et 320 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Jeudi 17 décembre 2026**](2026/12/2026-12-17.md) <span class="carte-meta">6 actus</span>  
+Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au… · SpokeSLAM : naviguer sans GNSS avec le radar de bord d'un navire · ROS 2 : Windows arrive sur la buildfarm, grâce à Pixi · Tweed : le Thread Group annonce un Thread en sub-GHz · Bluetooth HDT : de la vidéo 720p en direct
 
 [**Mercredi 16 décembre 2026**](2026/12/2026-12-16.md) <span class="carte-meta">7 actus</span>  
 Commande en couple calculé sans capteur de couple · SCALPEL : corriger une politique robot sans tout re-tester · Du fichier CAO à un bipède qui marche en 10 minutes · Gazebo : vers une gestion propre des frame_id avec ROS 2 · RPINOW : ESP-NOW sur Raspberry Pi · AG32 : un MCU RISC-V avec un CPLD intégré, dès ~1 $

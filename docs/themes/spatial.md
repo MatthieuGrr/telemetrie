@@ -8,12 +8,13 @@ search:
 
 # spatial
 
-3 actus sur ce thème · [tous les thèmes](../tags.md)
+4 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [SpokeSLAM : naviguer sans GNSS avec le radar de bord d'un navire](../2026/12/2026-12-17.md#spokeslam-naviguer-sans-gnss-avec-le-radar-de-bord-dun-navire) <span class="carte-meta">17 déc.</span>
 - [GeoShake T1 Pro : un sismographe autonome sur ESP32-P4](../2026/12/2026-12-15.md#geoshake-t1-pro-un-sismographe-autonome-sur-esp32-p4) <span class="carte-meta">15 déc.</span>
 
 ## Novembre 2026

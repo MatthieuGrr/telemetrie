@@ -8,12 +8,13 @@ search:
 
 # concept
 
-49 actus sur ce thème · [tous les thèmes](../tags.md)
+50 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Concept du jour : le couplage serré (« tightly coupled ») en fusion de capteurs](../2026/12/2026-12-17.md#concept-du-jour-le-couplage-serre-tightly-coupled-en-fusion-de-capteurs) <span class="carte-meta">17 déc.</span>
 - [💡 Concept du jour : la commande en couple calculé (computed torque)](../2026/12/2026-12-16.md#concept-du-jour-la-commande-en-couple-calcule-computed-torque) <span class="carte-meta">16 déc.</span>
 - [Concept du jour : le déclencheur STA/LTA](../2026/12/2026-12-15.md#concept-du-jour-le-declencheur-stalta) <span class="carte-meta">15 déc.</span>
 - [💡 Concept du jour : le code en temps constant](../2026/12/2026-12-14.md#concept-du-jour-le-code-en-temps-constant) <span class="carte-meta">14 déc.</span>
