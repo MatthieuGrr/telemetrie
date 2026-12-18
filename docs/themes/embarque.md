@@ -8,12 +8,15 @@ search:
 
 # embarqué
 
-58 actus sur ce thème · [tous les thèmes](../tags.md)
+61 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Micro LIO : un module 3D ToF + IMU open hardware au format caméra Raspberry Pi](../2026/12/2026-12-18.md#micro-lio-un-module-3d-tof-imu-open-hardware-au-format-camera-raspberry-pi) <span class="carte-meta">18 déc.</span>
+- [Distillation sur microcontrôleur : un ViT de 24 M de paramètres enseigne à un CNN de 98 k, sur la même puce](../2026/12/2026-12-18.md#distillation-sur-microcontroleur-un-vit-de-24-m-de-parametres-enseigne-a-un-cnn-de-98-k-sur-la-meme-puce) <span class="carte-meta">18 déc.</span>
+- [NXP MCX N T : secure boot hybride classique + post-quantique](../2026/12/2026-12-18.md#nxp-mcx-n-t-secure-boot-hybride-classique-post-quantique) <span class="carte-meta">18 déc.</span>
 - [Tweed : le Thread Group annonce un Thread en sub-GHz](../2026/12/2026-12-17.md#tweed-le-thread-group-annonce-un-thread-en-sub-ghz) <span class="carte-meta">17 déc.</span>
 - [RPINOW : ESP-NOW sur Raspberry Pi](../2026/12/2026-12-16.md#rpinow-esp-now-sur-raspberry-pi) <span class="carte-meta">16 déc.</span>
 - [AG32 : un MCU RISC-V avec un CPLD intégré, dès ~1 $](../2026/12/2026-12-16.md#ag32-un-mcu-risc-v-avec-un-cpld-integre-des-1) <span class="carte-meta">16 déc.</span>

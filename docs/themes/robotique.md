@@ -8,12 +8,15 @@ search:
 
 # robotique
 
-162 actus sur ce thème · [tous les thèmes](../tags.md)
+165 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Les LiDAR des datasets publics « penchent » : une erreur de calibration mesurée grâce à la gravité](../2026/12/2026-12-18.md#les-lidar-des-datasets-publics-penchent-une-erreur-de-calibration-mesuree-grace-a-la-gravite) <span class="carte-meta">18 déc.</span>
+- [Micro LIO : un module 3D ToF + IMU open hardware au format caméra Raspberry Pi](../2026/12/2026-12-18.md#micro-lio-un-module-3d-tof-imu-open-hardware-au-format-camera-raspberry-pi) <span class="carte-meta">18 déc.</span>
+- [Nav2 face à un VLM quand la carte est fausse](../2026/12/2026-12-18.md#nav2-face-a-un-vlm-quand-la-carte-est-fausse) <span class="carte-meta">18 déc.</span>
 - [Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au cœur » du solveur](../2026/12/2026-12-17.md#odometrie-visuelle-roues-cuvslam-fusionne-les-encodeurs-au-cur-du-solveur) <span class="carte-meta">17 déc.</span>
 - [SpokeSLAM : naviguer sans GNSS avec le radar de bord d'un navire](../2026/12/2026-12-17.md#spokeslam-naviguer-sans-gnss-avec-le-radar-de-bord-dun-navire) <span class="carte-meta">17 déc.</span>
 - [ROS 2 : Windows arrive sur la buildfarm, grâce à Pixi](../2026/12/2026-12-17.md#ros-2-windows-arrive-sur-la-buildfarm-grace-a-pixi) <span class="carte-meta">17 déc.</span>

@@ -15,82 +15,87 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-17.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-18.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Jeudi 17 décembre 2026](2026/12/2026-12-17.md) { .jour }
+## [Vendredi 18 décembre 2026](2026/12/2026-12-18.md) { .jour }
 
-**6 actus** · 2 min de lecture
+**7 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au cœur » du solveur { #odometrie-visuelle-roues-cuvslam-fusionne-les-encodeurs-au-cur-du-solveur data-fav="2026/12/2026-12-17/#odometrie-visuelle-roues-cuvslam-fusionne-les-encodeurs-au-cur-du-solveur" }
+### Les LiDAR des datasets publics « penchent » : une erreur de calibration mesurée grâce à la gravité { #les-lidar-des-datasets-publics-penchent-une-erreur-de-calibration-mesuree-grace-a-la-gravite data-fav="2026/12/2026-12-18/#les-lidar-des-datasets-publics-penchent-une-erreur-de-calibration-mesuree-grace-a-la-gravite" }
 
-- Des chercheurs intègrent l'odométrie des roues dans cuVSLAM (la VO/SLAM GPU de NVIDIA) comme un facteur à part entière, dans l'estimateur de pose et dans l'ajustement de faisceaux, pour des robots différentiels ou Ackermann.
-- Résultat : erreur de pose moyenne divisée par 2,5 en stéréo sur un benchmark de robots mobiles (0,24 m → 0,10 m), et par 3,8 en monoculaire sur nuScenes, avec l'échelle métrique retrouvée directement grâce aux roues. Le temps réel est conservé.
+En faisant tourner cinq méthodes open source d'odométrie LiDAR (et LiDAR-inertielle) avec le même protocole, les auteurs constatent que sur la plupart des datasets publics, toutes les trajectoires se courbent contre la gravité : l'inclinaison croît linéairement avec la distance (quelques dixièmes de degré par 100 m). Le signe dépend de l'unité LiDAR, pas de l'algorithme : chaque faisceau semble avoir une élévation décalée d'une constante (0,075 à 0,24°), ce qui transforme un sol plat en cône très évasé. Ils proposent de mesurer cette courbure avec les accéléromètres du dataset lui-même, sans vérité terrain, et publient une correction par capteur (environ 0,19° pour KITTI). À retenir : un biais de calibration intrinsèque peut ressembler à une dérive d'algorithme.
 
-[arXiv](https://arxiv.org/abs/2612.25196){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.28101){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### SpokeSLAM : naviguer sans GNSS avec le radar de bord d'un navire { #spokeslam-naviguer-sans-gnss-avec-le-radar-de-bord-dun-navire data-fav="2026/12/2026-12-17/#spokeslam-naviguer-sans-gnss-avec-le-radar-de-bord-dun-navire" }
+### Micro LIO : un module 3D ToF + IMU open hardware au format caméra Raspberry Pi { #micro-lio-un-module-3d-tof-imu-open-hardware-au-format-camera-raspberry-pi data-fav="2026/12/2026-12-18/#micro-lio-un-module-3d-tof-imu-open-hardware-au-format-camera-raspberry-pi" }
 
-- Le radar bande X équipe quasiment tous les navires commerciaux et fonctionne dans le brouillard et la nuit. SpokeSLAM travaille directement sur les « rayons » polaires bruts du radar (au lieu d'images cartésiennes), avec compensation du mouvement rayon par rayon, estimation du cap par corrélation circulaire et un graphe de facteurs à fenêtre glissante.
-- Évalué sur 241 km de navigation côtière : une piste sérieuse face au brouillage et au leurrage GNSS.
+Un module USB qui combine le capteur dToF multizone ST VL53L9CX (54×42 zones, 2 268 points par image) et une IMU LSM6DSV16X, piloté par un STM32. Le déclenchement ToF est synchronisé matériellement sur le signal DRDY de l'IMU, avec des horodatages à la microseconde dans le flux USB, et le STM32 calcule le nuage de points embarqué (15 fps, ou 30 fps en données brutes). Fichiers Altium (4 couches, composants sur une seule face), firmware C et driver ROS 2 sont publiés, prêts pour FAST-LIO. Un bon exemple concret de LIO à bas coût pour les petits robots en intérieur.
 
-[arXiv](https://arxiv.org/abs/2612.26667){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [spatial](themes/spatial.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/open-hardware-micro-lio-a-compact-rpi-cam-sized-3d-tof-lidar-imu-module-vl53l9cx-lsm6dsv16x-with-ros-2-driver/61107){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/iDifferent-studio/micro_lio){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### ROS 2 : Windows arrive sur la buildfarm, grâce à Pixi { #ros-2-windows-arrive-sur-la-buildfarm-grace-a-pixi data-fav="2026/12/2026-12-17/#ros-2-windows-arrive-sur-la-buildfarm-grace-a-pixi" }
+### L'erreur de pose expliquée proprement : complexes, quaternions, quaternions duaux { #lerreur-de-pose-expliquee-proprement-complexes-quaternions-quaternions-duaux data-fav="2026/12/2026-12-18/#lerreur-de-pose-expliquee-proprement-complexes-quaternions-quaternions-duaux" }
 
-- L'infrastructure ROS 2 tourne aujourd'hui sur deux Jenkins (build.ros2.org pour les paquets, ci.ros2.org pour la CI du cœur) ; le but est de tout regrouper sur la buildfarm, et Windows était le blocage historique.
-- Le travail en cours remplace l'environnement Windows unique et figé de la CI par des environnements générés par paquet, avec exactement les dépendances nécessaires, en s'appuyant sur Pixi. Un bon exemple de dette d'infra CI qu'on rembourse.
+Un tutoriel qui part d'un seul principe : l'erreur entre la pose actuelle et la pose désirée, c'est la vitesse qui, maintenue constante pendant une unité de temps, amène de l'une à l'autre. Appliqué aux rotations planes (complexes unitaires), aux rotations 3D (quaternions) et aux poses complètes (quaternions duaux, qui donnent un mouvement de vissage), il montre que l'erreur « correcte » est toujours le logarithme de la transformation relative. De quoi éviter les erreurs classiques : différences d'angles d'Euler, ou position et orientation simplement empilées.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/windows-implementation-ongoing-on-the-buildfarm/61057){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.28861){ .src target="_blank" rel="noopener" } [recherche](themes/recherche.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Tweed : le Thread Group annonce un Thread en sub-GHz { #tweed-le-thread-group-annonce-un-thread-en-sub-ghz data-fav="2026/12/2026-12-17/#tweed-le-thread-group-annonce-un-thread-en-sub-ghz" }
+### Nav2 face à un VLM quand la carte est fausse { #nav2-face-a-un-vlm-quand-la-carte-est-fausse data-fav="2026/12/2026-12-18/#nav2-face-a-un-vlm-quand-la-carte-est-fausse" }
 
-- Même pile que Thread (IPv6, 6LoWPAN, maillage), mais sur une couche radio 802.15.4 à 868/915 MHz : 100 kbit/s au lieu de 250, en échange de plus de portée et d'une meilleure traversée des murs. Cible : bâtiments tertiaires, hôpitaux, industrie.
-- En Europe, contrainte ETSI : +14 dBm et 2,8 % de rapport cyclique pour les nœuds. Silicon Labs, Nordic et TI suivent ; certification visée fin 2027. Concurrent direct : Wi-SUN.
+Une étude Isaac Sim compare Nav2 seul à deux architectures où un modèle vision-langage choisit des waypoints que Nav2 exécute, sur des cartes volontairement incomplètes (meubles absents, mur omis, allées bloquées). Nav2 réussit parfaitement quand l'obstacle caché est détecté tôt, mais peine une fois engagé dans une route bloquée. Le VLM sert alors de planificateur global de secours, tandis que localisation, costmaps et contrôle restent confiés à Nav2.
 
-[CNX Software](https://www.cnx-software.com/2026/12/16/tweed-by-thread-group-sub-ghz-wireless-standard-targets-commercial-and-industrial-environments/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.29172){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [recherche](themes/recherche.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Bluetooth HDT : de la vidéo 720p en direct { #bluetooth-hdt-de-la-video-720p-en-direct data-fav="2026/12/2026-12-17/#bluetooth-hdt-de-la-video-720p-en-direct" }
+### Distillation sur microcontrôleur : un ViT de 24 M de paramètres enseigne à un CNN de 98 k, sur la même puce { #distillation-sur-microcontroleur-un-vit-de-24-m-de-parametres-enseigne-a-un-cnn-de-98-k-sur-la-meme-puce data-fav="2026/12/2026-12-18/#distillation-sur-microcontroleur-un-vit-de-24-m-de-parametres-enseigne-a-un-cnn-de-98-k-sur-la-meme-puce" }
 
-- Le mode High Data Throughput de Bluetooth 7.0 monte à 7,5 Mbit/s. Argenox l'a démontré en streamant de la vidéo H.264 720p30 avec son stéréo entre deux machines Linux, sans aucune infrastructure réseau.
-- La démo repose sur leur radio et leur pile propriétaires : rien ne garantit encore les mêmes performances sur d'autres puces HDT.
+Sur un MCU basse consommation GAP9 (moins de 100 mW), un DINOv3 quantifié en INT8 tourne à environ 1 Hz pour produire des pseudo-étiquettes, qui servent à réentraîner sur place un petit CNN tournant à 140 Hz. Sur un dataset de détection de portes pour drones de course, le petit modèle gagne 11,6 points, autant qu'un réentraînement avec les vraies étiquettes, pour 30 minutes et 148 J sur la puce. L'idée : adapter un modèle à son environnement en cours de mission, sans humain dans la boucle.
 
-[CNX Software](https://www.cnx-software.com/2026/12/17/bluetooth-hdt-live-video-streaming/){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.28663){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
+{ .actu-foot }
+
+</section>
+
+<section class="actu" markdown>
+
+### NXP MCX N T : secure boot hybride classique + post-quantique { #nxp-mcx-n-t-secure-boot-hybride-classique-post-quantique data-fav="2026/12/2026-12-18/#nxp-mcx-n-t-secure-boot-hybride-classique-post-quantique" }
+
+NXP sort six variantes de ses MCX N (N24T à N94T), compatibles broche à broche avec les modèles existants. Leur ROM vérifie le firmware au démarrage avec deux signatures, une classique et une post-quantique : l'image reste protégée tant qu'au moins un des deux algorithmes tient. Il faut adapter le logiciel seulement si l'application utilise les API ROM ou démarre depuis la FlexSPI.
+
+[wiot-group.com](https://wiot-group.com/think/en/news/nxp-mcx-microcontrollers-post-quantum-cryptography-iot/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### Concept du jour : le couplage serré (« tightly coupled ») en fusion de capteurs { #concept-du-jour-le-couplage-serre-tightly-coupled-en-fusion-de-capteurs data-fav="2026/12/2026-12-17/#concept-du-jour-le-couplage-serre-tightly-coupled-en-fusion-de-capteurs" }
+### 💡 Concept du jour : la carte logarithme (log map) des rotations { #concept-du-jour-la-carte-logarithme-log-map-des-rotations data-fav="2026/12/2026-12-18/#concept-du-jour-la-carte-logarithme-log-map-des-rotations" }
 
-- En fusion **lâche**, chaque capteur calcule sa propre estimation (la VO donne une pose, les roues une autre), puis on combine les deux résultats. En fusion **serrée**, on donne au même optimiseur les mesures brutes de tous les capteurs (points suivis dans l'image + incréments de roues) et il cherche la trajectoire qui explique tout à la fois.
-- Avantage : quand la caméra n'a presque plus de texture, ses quelques mesures restantes comptent quand même, contraintes par les roues, au lieu que la VO échoue seule. Coût : un solveur plus complexe et une calibration capteurs (extrinsèques, synchro) beaucoup plus exigeante. C'est exactement ce que fait le papier cuVSLAM ci-dessus.
+Les rotations ne forment pas un espace vectoriel : on ne peut pas soustraire deux orientations comme deux positions. La carte logarithme transforme une rotation en un vecteur axe × angle (le « vecteur rotation »), qui appartient à un vrai espace vectoriel : on peut l'additionner, le multiplier par un gain, le moyenner. Pour une erreur d'orientation, on calcule la rotation relative R_err = R_désirée · R_actuelleᵀ puis son log : on obtient l'axe et l'angle à parcourir, directement utilisables par un correcteur. L'opération inverse, l'exponentielle, ramène ce vecteur à une rotation. C'est la brique de base des filtres et optimiseurs sur variétés (EKF sur SO(3), factor graphs).
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -100,6 +105,13 @@ Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, 
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Jeudi 17 décembre 2026**](2026/12/2026-12-17.md) <span class="carte-meta">6 actus · 2 min</span>
+
+    - Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au cœur » du solveur
+    - SpokeSLAM : naviguer sans GNSS avec le radar de bord d'un navire
+    - ROS 2 : Windows arrive sur la buildfarm, grâce à Pixi
+    - *et 3 autres…*
 
 - [**Mercredi 16 décembre 2026**](2026/12/2026-12-16.md) <span class="carte-meta">7 actus · 3 min</span>
 
@@ -136,16 +148,9 @@ Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, 
     - Journaliser les goals d'actions ROS 2 de façon infalsifiable
     - *et 3 autres…*
 
-- [**Vendredi 11 décembre 2026**](2026/12/2026-12-11.md) <span class="carte-meta">6 actus · 3 min</span>
-
-    - Une caméra qui pilote seule un bras UR
-    - WarpVox : réparer une carte TSDF après une fermeture de boucle sans tout recalculer
-    - FACT : quand la majorité des logs d'entraînement sont faux
-    - *et 3 autres…*
-
 </div>
 
-[Les 52 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 53 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

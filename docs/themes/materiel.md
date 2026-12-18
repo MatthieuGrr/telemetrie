@@ -8,12 +8,14 @@ search:
 
 # matériel
 
-78 actus sur ce thème · [tous les thèmes](../tags.md)
+80 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Les LiDAR des datasets publics « penchent » : une erreur de calibration mesurée grâce à la gravité](../2026/12/2026-12-18.md#les-lidar-des-datasets-publics-penchent-une-erreur-de-calibration-mesuree-grace-a-la-gravite) <span class="carte-meta">18 déc.</span>
+- [Distillation sur microcontrôleur : un ViT de 24 M de paramètres enseigne à un CNN de 98 k, sur la même puce](../2026/12/2026-12-18.md#distillation-sur-microcontroleur-un-vit-de-24-m-de-parametres-enseigne-a-un-cnn-de-98-k-sur-la-meme-puce) <span class="carte-meta">18 déc.</span>
 - [Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au cœur » du solveur](../2026/12/2026-12-17.md#odometrie-visuelle-roues-cuvslam-fusionne-les-encodeurs-au-cur-du-solveur) <span class="carte-meta">17 déc.</span>
 - [Bluetooth HDT : de la vidéo 720p en direct](../2026/12/2026-12-17.md#bluetooth-hdt-de-la-video-720p-en-direct) <span class="carte-meta">17 déc.</span>
 - [Commande en couple calculé sans capteur de couple](../2026/12/2026-12-16.md#commande-en-couple-calcule-sans-capteur-de-couple) <span class="carte-meta">16 déc.</span>

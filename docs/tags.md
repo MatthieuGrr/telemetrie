@@ -11,30 +11,30 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[robotique <small>162</small>](#robotique){ .tag } [embarqué <small>58</small>](#embarque){ .tag } [IA <small>56</small>](#ia){ .tag } [spatial <small>4</small>](#spatial){ .tag } [logiciel <small>50</small>](#logiciel){ .tag } [matériel <small>78</small>](#materiel){ .tag } [open source <small>24</small>](#open-source){ .tag } [sécurité <small>19</small>](#securite){ .tag } [recherche <small>30</small>](#recherche){ .tag } [concept <small>50</small>](#concept){ .tag } [tech <small>3</small>](#tech){ .tag }
+[robotique <small>165</small>](#robotique){ .tag } [embarqué <small>61</small>](#embarque){ .tag } [IA <small>56</small>](#ia){ .tag } [spatial <small>4</small>](#spatial){ .tag } [logiciel <small>51</small>](#logiciel){ .tag } [matériel <small>80</small>](#materiel){ .tag } [open source <small>24</small>](#open-source){ .tag } [sécurité <small>19</small>](#securite){ .tag } [recherche <small>32</small>](#recherche){ .tag } [concept <small>51</small>](#concept){ .tag } [tech <small>3</small>](#tech){ .tag }
 { .veille-tags }
 
 ## robotique { #robotique }
 
+- [Les LiDAR des datasets publics « penchent » : une erreur de calibration mesurée grâce à la gravité](2026/12/2026-12-18.md#les-lidar-des-datasets-publics-penchent-une-erreur-de-calibration-mesuree-grace-a-la-gravite) <span class="carte-meta">18 déc.</span>
+- [Micro LIO : un module 3D ToF + IMU open hardware au format caméra Raspberry Pi](2026/12/2026-12-18.md#micro-lio-un-module-3d-tof-imu-open-hardware-au-format-camera-raspberry-pi) <span class="carte-meta">18 déc.</span>
+- [Nav2 face à un VLM quand la carte est fausse](2026/12/2026-12-18.md#nav2-face-a-un-vlm-quand-la-carte-est-fausse) <span class="carte-meta">18 déc.</span>
 - [Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au cœur » du solveur](2026/12/2026-12-17.md#odometrie-visuelle-roues-cuvslam-fusionne-les-encodeurs-au-cur-du-solveur) <span class="carte-meta">17 déc.</span>
 - [SpokeSLAM : naviguer sans GNSS avec le radar de bord d'un navire](2026/12/2026-12-17.md#spokeslam-naviguer-sans-gnss-avec-le-radar-de-bord-dun-navire) <span class="carte-meta">17 déc.</span>
 - [ROS 2 : Windows arrive sur la buildfarm, grâce à Pixi](2026/12/2026-12-17.md#ros-2-windows-arrive-sur-la-buildfarm-grace-a-pixi) <span class="carte-meta">17 déc.</span>
-- [SCALPEL : corriger une politique robot sans tout re-tester](2026/12/2026-12-16.md#scalpel-corriger-une-politique-robot-sans-tout-re-tester) <span class="carte-meta">16 déc.</span>
-- [Du fichier CAO à un bipède qui marche en 10 minutes](2026/12/2026-12-16.md#du-fichier-cao-a-un-bipede-qui-marche-en-10-minutes) <span class="carte-meta">16 déc.</span>
-- [Gazebo : vers une gestion propre des frame_id avec ROS 2](2026/12/2026-12-16.md#gazebo-vers-une-gestion-propre-des-frameid-avec-ros-2) <span class="carte-meta">16 déc.</span>
 
-[Les 162 actus « robotique » →](themes/robotique.md){ .lien-suite }
+[Les 165 actus « robotique » →](themes/robotique.md){ .lien-suite }
 
 ## embarqué { #embarque }
 
+- [Micro LIO : un module 3D ToF + IMU open hardware au format caméra Raspberry Pi](2026/12/2026-12-18.md#micro-lio-un-module-3d-tof-imu-open-hardware-au-format-camera-raspberry-pi) <span class="carte-meta">18 déc.</span>
+- [Distillation sur microcontrôleur : un ViT de 24 M de paramètres enseigne à un CNN de 98 k, sur la même puce](2026/12/2026-12-18.md#distillation-sur-microcontroleur-un-vit-de-24-m-de-parametres-enseigne-a-un-cnn-de-98-k-sur-la-meme-puce) <span class="carte-meta">18 déc.</span>
+- [NXP MCX N T : secure boot hybride classique + post-quantique](2026/12/2026-12-18.md#nxp-mcx-n-t-secure-boot-hybride-classique-post-quantique) <span class="carte-meta">18 déc.</span>
 - [Tweed : le Thread Group annonce un Thread en sub-GHz](2026/12/2026-12-17.md#tweed-le-thread-group-annonce-un-thread-en-sub-ghz) <span class="carte-meta">17 déc.</span>
 - [RPINOW : ESP-NOW sur Raspberry Pi](2026/12/2026-12-16.md#rpinow-esp-now-sur-raspberry-pi) <span class="carte-meta">16 déc.</span>
 - [AG32 : un MCU RISC-V avec un CPLD intégré, dès ~1 $](2026/12/2026-12-16.md#ag32-un-mcu-risc-v-avec-un-cpld-integre-des-1) <span class="carte-meta">16 déc.</span>
-- [GeoShake T1 Pro : un sismographe autonome sur ESP32-P4](2026/12/2026-12-15.md#geoshake-t1-pro-un-sismographe-autonome-sur-esp32-p4) <span class="carte-meta">15 déc.</span>
-- [🔐 Dropbear : des clés ECDSA récupérables à distance par mesure de temps](2026/12/2026-12-14.md#dropbear-des-cles-ecdsa-recuperables-a-distance-par-mesure-de-temps) <span class="carte-meta">14 déc.</span>
-- [Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique](2026/12/2026-12-13.md#rouvrir-le-swd-verrouille-dun-efm32-par-impulsion-electromagnetique) <span class="carte-meta">13 déc.</span>
 
-[Les 58 actus « embarqué » →](themes/embarque.md){ .lien-suite }
+[Les 61 actus « embarqué » →](themes/embarque.md){ .lien-suite }
 
 ## IA { #ia }
 
@@ -58,25 +58,25 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## logiciel { #logiciel }
 
+- [NXP MCX N T : secure boot hybride classique + post-quantique](2026/12/2026-12-18.md#nxp-mcx-n-t-secure-boot-hybride-classique-post-quantique) <span class="carte-meta">18 déc.</span>
 - [Bluetooth HDT : de la vidéo 720p en direct](2026/12/2026-12-17.md#bluetooth-hdt-de-la-video-720p-en-direct) <span class="carte-meta">17 déc.</span>
 - [RoboFACTS : ne compter que les essais robot qui ont vraiment eu lieu](2026/12/2026-12-15.md#robofacts-ne-compter-que-les-essais-robot-qui-ont-vraiment-eu-lieu) <span class="carte-meta">15 déc.</span>
 - [Pixi 0.87 : caches partagés et régression de lockfile corrigée](2026/12/2026-12-15.md#pixi-087-caches-partages-et-regression-de-lockfile-corrigee) <span class="carte-meta">15 déc.</span>
 - [📺 HDCP 2.x : 12 clés privées extraites de micrologiciels d'écrans par un agent IA](2026/12/2026-12-14.md#hdcp-2x-12-cles-privees-extraites-de-micrologiciels-decrans-par-un-agent-ia) <span class="carte-meta">14 déc.</span>
 - [🧰 bagwatch : diagnostiquer un rosbag MCAP de plusieurs Go sans le charger](2026/12/2026-12-14.md#bagwatch-diagnostiquer-un-rosbag-mcap-de-plusieurs-go-sans-le-charger) <span class="carte-meta">14 déc.</span>
-- [OpenAI publie des preuves de l'hypothèse de Riemann et de la conjecture abc, vérifiées en Lean](2026/12/2026-12-13.md#openai-publie-des-preuves-de-lhypothese-de-riemann-et-de-la-conjecture-abc-verifiees-en-lean) <span class="carte-meta">13 déc.</span>
 
-[Les 50 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
+[Les 51 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
 
 ## matériel { #materiel }
 
+- [Les LiDAR des datasets publics « penchent » : une erreur de calibration mesurée grâce à la gravité](2026/12/2026-12-18.md#les-lidar-des-datasets-publics-penchent-une-erreur-de-calibration-mesuree-grace-a-la-gravite) <span class="carte-meta">18 déc.</span>
+- [Distillation sur microcontrôleur : un ViT de 24 M de paramètres enseigne à un CNN de 98 k, sur la même puce](2026/12/2026-12-18.md#distillation-sur-microcontroleur-un-vit-de-24-m-de-parametres-enseigne-a-un-cnn-de-98-k-sur-la-meme-puce) <span class="carte-meta">18 déc.</span>
 - [Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au cœur » du solveur](2026/12/2026-12-17.md#odometrie-visuelle-roues-cuvslam-fusionne-les-encodeurs-au-cur-du-solveur) <span class="carte-meta">17 déc.</span>
 - [Bluetooth HDT : de la vidéo 720p en direct](2026/12/2026-12-17.md#bluetooth-hdt-de-la-video-720p-en-direct) <span class="carte-meta">17 déc.</span>
 - [Commande en couple calculé sans capteur de couple](2026/12/2026-12-16.md#commande-en-couple-calcule-sans-capteur-de-couple) <span class="carte-meta">16 déc.</span>
 - [Du fichier CAO à un bipède qui marche en 10 minutes](2026/12/2026-12-16.md#du-fichier-cao-a-un-bipede-qui-marche-en-10-minutes) <span class="carte-meta">16 déc.</span>
-- [RPINOW : ESP-NOW sur Raspberry Pi](2026/12/2026-12-16.md#rpinow-esp-now-sur-raspberry-pi) <span class="carte-meta">16 déc.</span>
-- [AG32 : un MCU RISC-V avec un CPLD intégré, dès ~1 $](2026/12/2026-12-16.md#ag32-un-mcu-risc-v-avec-un-cpld-integre-des-1) <span class="carte-meta">16 déc.</span>
 
-[Les 78 actus « matériel » →](themes/materiel.md){ .lien-suite }
+[Les 80 actus « matériel » →](themes/materiel.md){ .lien-suite }
 
 ## open source { #open-source }
 
@@ -102,25 +102,25 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## recherche { #recherche }
 
+- [L'erreur de pose expliquée proprement : complexes, quaternions, quaternions duaux](2026/12/2026-12-18.md#lerreur-de-pose-expliquee-proprement-complexes-quaternions-quaternions-duaux) <span class="carte-meta">18 déc.</span>
+- [Nav2 face à un VLM quand la carte est fausse](2026/12/2026-12-18.md#nav2-face-a-un-vlm-quand-la-carte-est-fausse) <span class="carte-meta">18 déc.</span>
 - [Commande en couple calculé sans capteur de couple](2026/12/2026-12-16.md#commande-en-couple-calcule-sans-capteur-de-couple) <span class="carte-meta">16 déc.</span>
 - [📉 Un réseau de neurones dans un EKF : un résultat négatif bien mené](2026/12/2026-12-14.md#un-reseau-de-neurones-dans-un-ekf-un-resultat-negatif-bien-mene) <span class="carte-meta">14 déc.</span>
 - [WarpVox : réparer une carte TSDF après une fermeture de boucle sans tout recalculer](2026/12/2026-12-11.md#warpvox-reparer-une-carte-tsdf-apres-une-fermeture-de-boucle-sans-tout-recalculer) <span class="carte-meta">11 déc.</span>
 - [Asservissement visuel : pourquoi un petit terme de pose suffit](2026/12/2026-12-11.md#asservissement-visuel-pourquoi-un-petit-terme-de-pose-suffit) <span class="carte-meta">11 déc.</span>
-- [Odométrie roue + caméra : utiliser le sol vu pour corriger la dérive verticale](2026/12/2026-12-10.md#odometrie-roue-camera-utiliser-le-sol-vu-pour-corriger-la-derive-verticale) <span class="carte-meta">10 déc.</span>
-- [Wand3D : le bras retrouve lui-même sa caméra déplacée](2026/12/2026-12-04.md#wand3d-le-bras-retrouve-lui-meme-sa-camera-deplacee) <span class="carte-meta">4 déc.</span>
 
-[Les 30 actus « recherche » →](themes/recherche.md){ .lien-suite }
+[Les 32 actus « recherche » →](themes/recherche.md){ .lien-suite }
 
 ## concept { #concept }
 
+- [💡 Concept du jour : la carte logarithme (log map) des rotations](2026/12/2026-12-18.md#concept-du-jour-la-carte-logarithme-log-map-des-rotations) <span class="carte-meta">18 déc.</span>
 - [Concept du jour : le couplage serré (« tightly coupled ») en fusion de capteurs](2026/12/2026-12-17.md#concept-du-jour-le-couplage-serre-tightly-coupled-en-fusion-de-capteurs) <span class="carte-meta">17 déc.</span>
 - [💡 Concept du jour : la commande en couple calculé (computed torque)](2026/12/2026-12-16.md#concept-du-jour-la-commande-en-couple-calcule-computed-torque) <span class="carte-meta">16 déc.</span>
 - [Concept du jour : le déclencheur STA/LTA](2026/12/2026-12-15.md#concept-du-jour-le-declencheur-stalta) <span class="carte-meta">15 déc.</span>
 - [💡 Concept du jour : le code en temps constant](2026/12/2026-12-14.md#concept-du-jour-le-code-en-temps-constant) <span class="carte-meta">14 déc.</span>
 - [💡 Concept du jour : l'injection de fautes (fault injection)](2026/12/2026-12-13.md#concept-du-jour-linjection-de-fautes-fault-injection) <span class="carte-meta">13 déc.</span>
-- [💡 Concept du jour : le futex](2026/12/2026-12-12.md#concept-du-jour-le-futex) <span class="carte-meta">12 déc.</span>
 
-[Les 50 actus « concept » →](themes/concept.md){ .lien-suite }
+[Les 51 actus « concept » →](themes/concept.md){ .lien-suite }
 
 ## tech { #tech }
 

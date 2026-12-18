@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-52 veilles et 320 actus, de la plus récente à la plus ancienne.
+53 veilles et 327 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Vendredi 18 décembre 2026**](2026/12/2026-12-18.md) <span class="carte-meta">7 actus</span>  
+Les LiDAR des datasets publics « penchent » : une erreur de… · Micro LIO : un module 3D ToF + IMU open hardware au format caméra… · L'erreur de pose expliquée proprement : complexes, quaternions… · Nav2 face à un VLM quand la carte est fausse · Distillation sur microcontrôleur : un ViT de 24 M de paramètres… · NXP MCX N T : secure boot hybride classique + post-quantique
 
 [**Jeudi 17 décembre 2026**](2026/12/2026-12-17.md) <span class="carte-meta">6 actus</span>  
 Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au… · SpokeSLAM : naviguer sans GNSS avec le radar de bord d'un navire · ROS 2 : Windows arrive sur la buildfarm, grâce à Pixi · Tweed : le Thread Group annonce un Thread en sub-GHz · Bluetooth HDT : de la vidéo 720p en direct

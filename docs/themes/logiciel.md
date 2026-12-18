@@ -8,12 +8,13 @@ search:
 
 # logiciel
 
-50 actus sur ce thème · [tous les thèmes](../tags.md)
+51 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [NXP MCX N T : secure boot hybride classique + post-quantique](../2026/12/2026-12-18.md#nxp-mcx-n-t-secure-boot-hybride-classique-post-quantique) <span class="carte-meta">18 déc.</span>
 - [Bluetooth HDT : de la vidéo 720p en direct](../2026/12/2026-12-17.md#bluetooth-hdt-de-la-video-720p-en-direct) <span class="carte-meta">17 déc.</span>
 - [RoboFACTS : ne compter que les essais robot qui ont vraiment eu lieu](../2026/12/2026-12-15.md#robofacts-ne-compter-que-les-essais-robot-qui-ont-vraiment-eu-lieu) <span class="carte-meta">15 déc.</span>
 - [Pixi 0.87 : caches partagés et régression de lockfile corrigée](../2026/12/2026-12-15.md#pixi-087-caches-partages-et-regression-de-lockfile-corrigee) <span class="carte-meta">15 déc.</span>
