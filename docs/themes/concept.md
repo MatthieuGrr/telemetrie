@@ -8,12 +8,13 @@ search:
 
 # concept
 
-51 actus sur ce thème · [tous les thèmes](../tags.md)
+52 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [💡 Concept du jour : la TDoA (différence de temps d'arrivée)](../2026/12/2026-12-19.md#concept-du-jour-la-tdoa-difference-de-temps-darrivee) <span class="carte-meta">19 déc.</span>
 - [💡 Concept du jour : la carte logarithme (log map) des rotations](../2026/12/2026-12-18.md#concept-du-jour-la-carte-logarithme-log-map-des-rotations) <span class="carte-meta">18 déc.</span>
 - [Concept du jour : le couplage serré (« tightly coupled ») en fusion de capteurs](../2026/12/2026-12-17.md#concept-du-jour-le-couplage-serre-tightly-coupled-en-fusion-de-capteurs) <span class="carte-meta">17 déc.</span>
 - [💡 Concept du jour : la commande en couple calculé (computed torque)](../2026/12/2026-12-16.md#concept-du-jour-la-commande-en-couple-calcule-computed-torque) <span class="carte-meta">16 déc.</span>

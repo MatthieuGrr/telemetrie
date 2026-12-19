@@ -8,12 +8,16 @@ search:
 
 # robotique
 
-165 actus sur ce thème · [tous les thèmes](../tags.md)
+169 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [rqt_bag revit : index MCAP, mémoire maîtrisée, recherche quasi instantanée](../2026/12/2026-12-19.md#rqtbag-revit-index-mcap-memoire-maitrisee-recherche-quasi-instantanee) <span class="carte-meta">19 déc.</span>
+- [Trois interblocages trouvés en laissant tourner une simulation d'entrepôt 20 minutes](../2026/12/2026-12-19.md#trois-interblocages-trouves-en-laissant-tourner-une-simulation-dentrepot-20-minutes) <span class="carte-meta">19 déc.</span>
+- [gridbased_dmpc : coordination de flotte par A priorisé et MPC local, porté sur ROS 2 Jazzy](../2026/12/2026-12-19.md#gridbaseddmpc-coordination-de-flotte-par-a-priorise-et-mpc-local-porte-sur-ros-2-jazzy) <span class="carte-meta">19 déc.</span>
+- [FOSDEM 2027 : le programme de la salle Robotique & Simulation est sorti](../2026/12/2026-12-19.md#fosdem-2027-le-programme-de-la-salle-robotique-simulation-est-sorti) <span class="carte-meta">19 déc.</span>
 - [Les LiDAR des datasets publics « penchent » : une erreur de calibration mesurée grâce à la gravité](../2026/12/2026-12-18.md#les-lidar-des-datasets-publics-penchent-une-erreur-de-calibration-mesuree-grace-a-la-gravite) <span class="carte-meta">18 déc.</span>
 - [Micro LIO : un module 3D ToF + IMU open hardware au format caméra Raspberry Pi](../2026/12/2026-12-18.md#micro-lio-un-module-3d-tof-imu-open-hardware-au-format-camera-raspberry-pi) <span class="carte-meta">18 déc.</span>
 - [Nav2 face à un VLM quand la carte est fausse](../2026/12/2026-12-18.md#nav2-face-a-un-vlm-quand-la-carte-est-fausse) <span class="carte-meta">18 déc.</span>

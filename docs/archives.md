@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-53 veilles et 327 actus, de la plus récente à la plus ancienne.
+54 veilles et 334 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Samedi 19 décembre 2026**](2026/12/2026-12-19.md) <span class="carte-meta">7 actus</span>  
+rqt_bag revit : index MCAP, mémoire maîtrisée, recherche quasi… · Trois interblocages trouvés en laissant tourner une simulation… · gridbased_dmpc : coordination de flotte par A priorisé et MPC local… · FOSDEM 2027 : le programme de la salle Robotique & Simulation est… · Un shield UWB Arduino à 36 $ : télémétrie radio et localisation… · AstroNav Nano : un ordinateur de vol RP2350 de 16 × 13,6 mm pour…
 
 [**Vendredi 18 décembre 2026**](2026/12/2026-12-18.md) <span class="carte-meta">7 actus</span>  
 Les LiDAR des datasets publics « penchent » : une erreur de… · Micro LIO : un module 3D ToF + IMU open hardware au format caméra… · L'erreur de pose expliquée proprement : complexes, quaternions… · Nav2 face à un VLM quand la carte est fausse · Distillation sur microcontrôleur : un ViT de 24 M de paramètres… · NXP MCX N T : secure boot hybride classique + post-quantique

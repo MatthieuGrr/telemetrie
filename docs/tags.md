@@ -11,30 +11,30 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[robotique <small>165</small>](#robotique){ .tag } [embarqué <small>61</small>](#embarque){ .tag } [IA <small>56</small>](#ia){ .tag } [spatial <small>4</small>](#spatial){ .tag } [logiciel <small>51</small>](#logiciel){ .tag } [matériel <small>80</small>](#materiel){ .tag } [open source <small>24</small>](#open-source){ .tag } [sécurité <small>19</small>](#securite){ .tag } [recherche <small>32</small>](#recherche){ .tag } [concept <small>51</small>](#concept){ .tag } [tech <small>3</small>](#tech){ .tag }
+[robotique <small>169</small>](#robotique){ .tag } [embarqué <small>63</small>](#embarque){ .tag } [IA <small>56</small>](#ia){ .tag } [spatial <small>5</small>](#spatial){ .tag } [logiciel <small>51</small>](#logiciel){ .tag } [matériel <small>82</small>](#materiel){ .tag } [open source <small>26</small>](#open-source){ .tag } [sécurité <small>19</small>](#securite){ .tag } [recherche <small>32</small>](#recherche){ .tag } [concept <small>52</small>](#concept){ .tag } [tech <small>3</small>](#tech){ .tag }
 { .veille-tags }
 
 ## robotique { #robotique }
 
+- [rqt_bag revit : index MCAP, mémoire maîtrisée, recherche quasi instantanée](2026/12/2026-12-19.md#rqtbag-revit-index-mcap-memoire-maitrisee-recherche-quasi-instantanee) <span class="carte-meta">19 déc.</span>
+- [Trois interblocages trouvés en laissant tourner une simulation d'entrepôt 20 minutes](2026/12/2026-12-19.md#trois-interblocages-trouves-en-laissant-tourner-une-simulation-dentrepot-20-minutes) <span class="carte-meta">19 déc.</span>
+- [gridbased_dmpc : coordination de flotte par A priorisé et MPC local, porté sur ROS 2 Jazzy](2026/12/2026-12-19.md#gridbaseddmpc-coordination-de-flotte-par-a-priorise-et-mpc-local-porte-sur-ros-2-jazzy) <span class="carte-meta">19 déc.</span>
+- [FOSDEM 2027 : le programme de la salle Robotique & Simulation est sorti](2026/12/2026-12-19.md#fosdem-2027-le-programme-de-la-salle-robotique-simulation-est-sorti) <span class="carte-meta">19 déc.</span>
 - [Les LiDAR des datasets publics « penchent » : une erreur de calibration mesurée grâce à la gravité](2026/12/2026-12-18.md#les-lidar-des-datasets-publics-penchent-une-erreur-de-calibration-mesuree-grace-a-la-gravite) <span class="carte-meta">18 déc.</span>
 - [Micro LIO : un module 3D ToF + IMU open hardware au format caméra Raspberry Pi](2026/12/2026-12-18.md#micro-lio-un-module-3d-tof-imu-open-hardware-au-format-camera-raspberry-pi) <span class="carte-meta">18 déc.</span>
-- [Nav2 face à un VLM quand la carte est fausse](2026/12/2026-12-18.md#nav2-face-a-un-vlm-quand-la-carte-est-fausse) <span class="carte-meta">18 déc.</span>
-- [Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au cœur » du solveur](2026/12/2026-12-17.md#odometrie-visuelle-roues-cuvslam-fusionne-les-encodeurs-au-cur-du-solveur) <span class="carte-meta">17 déc.</span>
-- [SpokeSLAM : naviguer sans GNSS avec le radar de bord d'un navire](2026/12/2026-12-17.md#spokeslam-naviguer-sans-gnss-avec-le-radar-de-bord-dun-navire) <span class="carte-meta">17 déc.</span>
-- [ROS 2 : Windows arrive sur la buildfarm, grâce à Pixi](2026/12/2026-12-17.md#ros-2-windows-arrive-sur-la-buildfarm-grace-a-pixi) <span class="carte-meta">17 déc.</span>
 
-[Les 165 actus « robotique » →](themes/robotique.md){ .lien-suite }
+[Les 169 actus « robotique » →](themes/robotique.md){ .lien-suite }
 
 ## embarqué { #embarque }
 
+- [FOSDEM 2027 : le programme de la salle Robotique & Simulation est sorti](2026/12/2026-12-19.md#fosdem-2027-le-programme-de-la-salle-robotique-simulation-est-sorti) <span class="carte-meta">19 déc.</span>
+- [AstroNav Nano : un ordinateur de vol RP2350 de 16 × 13,6 mm pour micro-fusées](2026/12/2026-12-19.md#astronav-nano-un-ordinateur-de-vol-rp2350-de-16-136-mm-pour-micro-fusees) <span class="carte-meta">19 déc.</span>
 - [Micro LIO : un module 3D ToF + IMU open hardware au format caméra Raspberry Pi](2026/12/2026-12-18.md#micro-lio-un-module-3d-tof-imu-open-hardware-au-format-camera-raspberry-pi) <span class="carte-meta">18 déc.</span>
 - [Distillation sur microcontrôleur : un ViT de 24 M de paramètres enseigne à un CNN de 98 k, sur la même puce](2026/12/2026-12-18.md#distillation-sur-microcontroleur-un-vit-de-24-m-de-parametres-enseigne-a-un-cnn-de-98-k-sur-la-meme-puce) <span class="carte-meta">18 déc.</span>
 - [NXP MCX N T : secure boot hybride classique + post-quantique](2026/12/2026-12-18.md#nxp-mcx-n-t-secure-boot-hybride-classique-post-quantique) <span class="carte-meta">18 déc.</span>
 - [Tweed : le Thread Group annonce un Thread en sub-GHz](2026/12/2026-12-17.md#tweed-le-thread-group-annonce-un-thread-en-sub-ghz) <span class="carte-meta">17 déc.</span>
-- [RPINOW : ESP-NOW sur Raspberry Pi](2026/12/2026-12-16.md#rpinow-esp-now-sur-raspberry-pi) <span class="carte-meta">16 déc.</span>
-- [AG32 : un MCU RISC-V avec un CPLD intégré, dès ~1 $](2026/12/2026-12-16.md#ag32-un-mcu-risc-v-avec-un-cpld-integre-des-1) <span class="carte-meta">16 déc.</span>
 
-[Les 61 actus « embarqué » →](themes/embarque.md){ .lien-suite }
+[Les 63 actus « embarqué » →](themes/embarque.md){ .lien-suite }
 
 ## IA { #ia }
 
@@ -49,12 +49,13 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## spatial { #spatial }
 
+- [AstroNav Nano : un ordinateur de vol RP2350 de 16 × 13,6 mm pour micro-fusées](2026/12/2026-12-19.md#astronav-nano-un-ordinateur-de-vol-rp2350-de-16-136-mm-pour-micro-fusees) <span class="carte-meta">19 déc.</span>
 - [SpokeSLAM : naviguer sans GNSS avec le radar de bord d'un navire](2026/12/2026-12-17.md#spokeslam-naviguer-sans-gnss-avec-le-radar-de-bord-dun-navire) <span class="carte-meta">17 déc.</span>
 - [GeoShake T1 Pro : un sismographe autonome sur ESP32-P4](2026/12/2026-12-15.md#geoshake-t1-pro-un-sismographe-autonome-sur-esp32-p4) <span class="carte-meta">15 déc.</span>
 - [MOLA cloud : une carte LiDAR à partir d'un rosbag, dans le navigateur](2026/11/2026-11-24.md#mola-cloud-une-carte-lidar-a-partir-dun-rosbag-dans-le-navigateur) <span class="carte-meta">24 nov.</span>
 - [🔌 Embarqué & tech](2026/11/2026-11-22.md#embarque-tech) <span class="carte-meta">22 nov.</span>
 
-[Les 4 actus « spatial » →](themes/spatial.md){ .lien-suite }
+[Les 5 actus « spatial » →](themes/spatial.md){ .lien-suite }
 
 ## logiciel { #logiciel }
 
@@ -69,25 +70,25 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## matériel { #materiel }
 
+- [rqt_bag revit : index MCAP, mémoire maîtrisée, recherche quasi instantanée](2026/12/2026-12-19.md#rqtbag-revit-index-mcap-memoire-maitrisee-recherche-quasi-instantanee) <span class="carte-meta">19 déc.</span>
+- [Un shield UWB Arduino à 36 $ : télémétrie radio et localisation intérieure](2026/12/2026-12-19.md#un-shield-uwb-arduino-a-36-telemetrie-radio-et-localisation-interieure) <span class="carte-meta">19 déc.</span>
 - [Les LiDAR des datasets publics « penchent » : une erreur de calibration mesurée grâce à la gravité](2026/12/2026-12-18.md#les-lidar-des-datasets-publics-penchent-une-erreur-de-calibration-mesuree-grace-a-la-gravite) <span class="carte-meta">18 déc.</span>
 - [Distillation sur microcontrôleur : un ViT de 24 M de paramètres enseigne à un CNN de 98 k, sur la même puce](2026/12/2026-12-18.md#distillation-sur-microcontroleur-un-vit-de-24-m-de-parametres-enseigne-a-un-cnn-de-98-k-sur-la-meme-puce) <span class="carte-meta">18 déc.</span>
 - [Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au cœur » du solveur](2026/12/2026-12-17.md#odometrie-visuelle-roues-cuvslam-fusionne-les-encodeurs-au-cur-du-solveur) <span class="carte-meta">17 déc.</span>
 - [Bluetooth HDT : de la vidéo 720p en direct](2026/12/2026-12-17.md#bluetooth-hdt-de-la-video-720p-en-direct) <span class="carte-meta">17 déc.</span>
-- [Commande en couple calculé sans capteur de couple](2026/12/2026-12-16.md#commande-en-couple-calcule-sans-capteur-de-couple) <span class="carte-meta">16 déc.</span>
-- [Du fichier CAO à un bipède qui marche en 10 minutes](2026/12/2026-12-16.md#du-fichier-cao-a-un-bipede-qui-marche-en-10-minutes) <span class="carte-meta">16 déc.</span>
 
-[Les 80 actus « matériel » →](themes/materiel.md){ .lien-suite }
+[Les 82 actus « matériel » →](themes/materiel.md){ .lien-suite }
 
 ## open source { #open-source }
 
+- [Trois interblocages trouvés en laissant tourner une simulation d'entrepôt 20 minutes](2026/12/2026-12-19.md#trois-interblocages-trouves-en-laissant-tourner-une-simulation-dentrepot-20-minutes) <span class="carte-meta">19 déc.</span>
+- [gridbased_dmpc : coordination de flotte par A priorisé et MPC local, porté sur ROS 2 Jazzy](2026/12/2026-12-19.md#gridbaseddmpc-coordination-de-flotte-par-a-priorise-et-mpc-local-porte-sur-ros-2-jazzy) <span class="carte-meta">19 déc.</span>
 - [botsim : simuler une flotte AMR qui parle VDA 5050](2026/12/2026-12-15.md#botsim-simuler-une-flotte-amr-qui-parle-vda-5050) <span class="carte-meta">15 déc.</span>
 - [Planification de bras : un cours ouvert qui montre ce qu'il y a sous MoveIt](2026/12/2026-12-10.md#planification-de-bras-un-cours-ouvert-qui-montre-ce-quil-y-a-sous-moveit) <span class="carte-meta">10 déc.</span>
 - [Pixi 0.86 : corriger une dépendance vulnérable sans tout remettre à jour](2026/12/2026-12-06.md#pixi-086-corriger-une-dependance-vulnerable-sans-tout-remettre-a-jour) <span class="carte-meta">6 déc.</span>
 - [Primvaria : des objets « difficiles » pour la simulation, tous différents](2026/12/2026-12-05.md#primvaria-des-objets-difficiles-pour-la-simulation-tous-differents) <span class="carte-meta">5 déc.</span>
-- [Cogless : un ESC brushless open source sur un seul MCU RISC-V](2026/12/2026-12-05.md#cogless-un-esc-brushless-open-source-sur-un-seul-mcu-risc-v) <span class="carte-meta">5 déc.</span>
-- [Robot Monitor : un diagnostic ROS 2 en une commande](2026/12/2026-12-04.md#robot-monitor-un-diagnostic-ros-2-en-une-commande) <span class="carte-meta">4 déc.</span>
 
-[Les 24 actus « open source » →](themes/open-source.md){ .lien-suite }
+[Les 26 actus « open source » →](themes/open-source.md){ .lien-suite }
 
 ## sécurité { #securite }
 
@@ -113,14 +114,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## concept { #concept }
 
+- [💡 Concept du jour : la TDoA (différence de temps d'arrivée)](2026/12/2026-12-19.md#concept-du-jour-la-tdoa-difference-de-temps-darrivee) <span class="carte-meta">19 déc.</span>
 - [💡 Concept du jour : la carte logarithme (log map) des rotations](2026/12/2026-12-18.md#concept-du-jour-la-carte-logarithme-log-map-des-rotations) <span class="carte-meta">18 déc.</span>
 - [Concept du jour : le couplage serré (« tightly coupled ») en fusion de capteurs](2026/12/2026-12-17.md#concept-du-jour-le-couplage-serre-tightly-coupled-en-fusion-de-capteurs) <span class="carte-meta">17 déc.</span>
 - [💡 Concept du jour : la commande en couple calculé (computed torque)](2026/12/2026-12-16.md#concept-du-jour-la-commande-en-couple-calcule-computed-torque) <span class="carte-meta">16 déc.</span>
 - [Concept du jour : le déclencheur STA/LTA](2026/12/2026-12-15.md#concept-du-jour-le-declencheur-stalta) <span class="carte-meta">15 déc.</span>
 - [💡 Concept du jour : le code en temps constant](2026/12/2026-12-14.md#concept-du-jour-le-code-en-temps-constant) <span class="carte-meta">14 déc.</span>
-- [💡 Concept du jour : l'injection de fautes (fault injection)](2026/12/2026-12-13.md#concept-du-jour-linjection-de-fautes-fault-injection) <span class="carte-meta">13 déc.</span>
 
-[Les 51 actus « concept » →](themes/concept.md){ .lien-suite }
+[Les 52 actus « concept » →](themes/concept.md){ .lien-suite }
 
 ## tech { #tech }
 

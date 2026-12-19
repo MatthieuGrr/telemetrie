@@ -8,12 +8,14 @@ search:
 
 # embarqué
 
-61 actus sur ce thème · [tous les thèmes](../tags.md)
+63 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [FOSDEM 2027 : le programme de la salle Robotique & Simulation est sorti](../2026/12/2026-12-19.md#fosdem-2027-le-programme-de-la-salle-robotique-simulation-est-sorti) <span class="carte-meta">19 déc.</span>
+- [AstroNav Nano : un ordinateur de vol RP2350 de 16 × 13,6 mm pour micro-fusées](../2026/12/2026-12-19.md#astronav-nano-un-ordinateur-de-vol-rp2350-de-16-136-mm-pour-micro-fusees) <span class="carte-meta">19 déc.</span>
 - [Micro LIO : un module 3D ToF + IMU open hardware au format caméra Raspberry Pi](../2026/12/2026-12-18.md#micro-lio-un-module-3d-tof-imu-open-hardware-au-format-camera-raspberry-pi) <span class="carte-meta">18 déc.</span>
 - [Distillation sur microcontrôleur : un ViT de 24 M de paramètres enseigne à un CNN de 98 k, sur la même puce](../2026/12/2026-12-18.md#distillation-sur-microcontroleur-un-vit-de-24-m-de-parametres-enseigne-a-un-cnn-de-98-k-sur-la-meme-puce) <span class="carte-meta">18 déc.</span>
 - [NXP MCX N T : secure boot hybride classique + post-quantique](../2026/12/2026-12-18.md#nxp-mcx-n-t-secure-boot-hybride-classique-post-quantique) <span class="carte-meta">18 déc.</span>

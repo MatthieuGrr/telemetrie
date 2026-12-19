@@ -8,12 +8,14 @@ search:
 
 # matériel
 
-80 actus sur ce thème · [tous les thèmes](../tags.md)
+82 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [rqt_bag revit : index MCAP, mémoire maîtrisée, recherche quasi instantanée](../2026/12/2026-12-19.md#rqtbag-revit-index-mcap-memoire-maitrisee-recherche-quasi-instantanee) <span class="carte-meta">19 déc.</span>
+- [Un shield UWB Arduino à 36 $ : télémétrie radio et localisation intérieure](../2026/12/2026-12-19.md#un-shield-uwb-arduino-a-36-telemetrie-radio-et-localisation-interieure) <span class="carte-meta">19 déc.</span>
 - [Les LiDAR des datasets publics « penchent » : une erreur de calibration mesurée grâce à la gravité](../2026/12/2026-12-18.md#les-lidar-des-datasets-publics-penchent-une-erreur-de-calibration-mesuree-grace-a-la-gravite) <span class="carte-meta">18 déc.</span>
 - [Distillation sur microcontrôleur : un ViT de 24 M de paramètres enseigne à un CNN de 98 k, sur la même puce](../2026/12/2026-12-18.md#distillation-sur-microcontroleur-un-vit-de-24-m-de-parametres-enseigne-a-un-cnn-de-98-k-sur-la-meme-puce) <span class="carte-meta">18 déc.</span>
 - [Odométrie visuelle + roues : cuVSLAM fusionne les encodeurs « au cœur » du solveur](../2026/12/2026-12-17.md#odometrie-visuelle-roues-cuvslam-fusionne-les-encodeurs-au-cur-du-solveur) <span class="carte-meta">17 déc.</span>

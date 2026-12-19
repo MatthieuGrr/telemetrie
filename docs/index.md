@@ -15,87 +15,87 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-18.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-19.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Vendredi 18 décembre 2026](2026/12/2026-12-18.md) { .jour }
+## [Samedi 19 décembre 2026](2026/12/2026-12-19.md) { .jour }
 
 **7 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Les LiDAR des datasets publics « penchent » : une erreur de calibration mesurée grâce à la gravité { #les-lidar-des-datasets-publics-penchent-une-erreur-de-calibration-mesuree-grace-a-la-gravite data-fav="2026/12/2026-12-18/#les-lidar-des-datasets-publics-penchent-une-erreur-de-calibration-mesuree-grace-a-la-gravite" }
+### rqt_bag revit : index MCAP, mémoire maîtrisée, recherche quasi instantanée { #rqtbag-revit-index-mcap-memoire-maitrisee-recherche-quasi-instantanee data-fav="2026/12/2026-12-19/#rqtbag-revit-index-mcap-memoire-maitrisee-recherche-quasi-instantanee" }
 
-En faisant tourner cinq méthodes open source d'odométrie LiDAR (et LiDAR-inertielle) avec le même protocole, les auteurs constatent que sur la plupart des datasets publics, toutes les trajectoires se courbent contre la gravité : l'inclinaison croît linéairement avec la distance (quelques dixièmes de degré par 100 m). Le signe dépend de l'unité LiDAR, pas de l'algorithme : chaque faisceau semble avoir une élévation décalée d'une constante (0,075 à 0,24°), ce qui transforme un sol plat en cône très évasé. Ils proposent de mesurer cette courbure avec les accéléromètres du dataset lui-même, sans vérité terrain, et publient une correction par capteur (environ 0,19° pour KITTI). À retenir : un biais de calibration intrinsèque peut ressembler à une dérive d'algorithme.
+Longtemps délaissé au profit de PlotJuggler ou Foxglove, rqt_bag a été largement réécrit ces dernières semaines. Il exploite désormais l'index stocké dans les bags : après quelques secondes de traitement initial, se déplacer dans la timeline est presque instantané. Il ne charge plus tout le bag en RAM (il le relisait même plusieurs fois depuis le disque), ouvre les bags compressés en zstd par message, et l'affichage des images est rapide. Astuce donnée au passage : `mcap sort --order topic` évite que de petits messages fréquents partagent leurs chunks avec de gros messages, ce qui accélère l'accès aléatoire. Les correctifs sont sur la branche rolling, pas encore dans une release.
 
-[arXiv](https://arxiv.org/abs/2612.28101){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/rqt-bag-comes-back-to-life/61212){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Micro LIO : un module 3D ToF + IMU open hardware au format caméra Raspberry Pi { #micro-lio-un-module-3d-tof-imu-open-hardware-au-format-camera-raspberry-pi data-fav="2026/12/2026-12-18/#micro-lio-un-module-3d-tof-imu-open-hardware-au-format-camera-raspberry-pi" }
+### Trois interblocages trouvés en laissant tourner une simulation d'entrepôt 20 minutes { #trois-interblocages-trouves-en-laissant-tourner-une-simulation-dentrepot-20-minutes data-fav="2026/12/2026-12-19/#trois-interblocages-trouves-en-laissant-tourner-une-simulation-dentrepot-20-minutes" }
 
-Un module USB qui combine le capteur dToF multizone ST VL53L9CX (54×42 zones, 2 268 points par image) et une IMU LSM6DSV16X, piloté par un STM32. Le déclenchement ToF est synchronisé matériellement sur le signal DRDY de l'IMU, avec des horodatages à la microseconde dans le flux USB, et le STM32 calcule le nuage de points embarqué (15 fps, ou 30 fps en données brutes). Fichiers Altium (4 couches, composants sur une seule face), firmware C et driver ROS 2 sont publiés, prêts pour FAST-LIO. Un bon exemple concret de LIO à bas coût pour les petits robots en intérieur.
+Une simulation Isaac Sim + ROS 2 Jazzy (bras qui chargent des caisses, AMR, chariots, piétons simulés) semblait correcte en démo courte. Les runs de 20 minutes ont révélé trois blocages de trafic. Exemple : un robot arrêté dans la zone de sécurité d'un piéton interdisait tout mouvement, y compris pour s'éloigner, et le piéton attendait le robot. Correction : bloquer seulement le mouvement vers le piéton. L'auteur pose la bonne question pour les tests longs : comment détecter un robot bloqué qui annonce encore un goal actif ?
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/open-hardware-micro-lio-a-compact-rpi-cam-sized-3d-tof-lidar-imu-module-vl53l9cx-lsm6dsv16x-with-ros-2-driver/61107){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/iDifferent-studio/micro_lio){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [robotique](themes/robotique.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/three-traffic-gridlocks-i-found-in-a-ros-2-warehouse-simulation/61208){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/dreamerarun/isaac-warehouse-autonomy){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### L'erreur de pose expliquée proprement : complexes, quaternions, quaternions duaux { #lerreur-de-pose-expliquee-proprement-complexes-quaternions-quaternions-duaux data-fav="2026/12/2026-12-18/#lerreur-de-pose-expliquee-proprement-complexes-quaternions-quaternions-duaux" }
+### gridbased_dmpc : coordination de flotte par A priorisé et MPC local, porté sur ROS 2 Jazzy* { #gridbaseddmpc-coordination-de-flotte-par-a-priorise-et-mpc-local-porte-sur-ros-2-jazzy data-fav="2026/12/2026-12-19/#gridbaseddmpc-coordination-de-flotte-par-a-priorise-et-mpc-local-porte-sur-ros-2-jazzy" }
 
-Un tutoriel qui part d'un seul principe : l'erreur entre la pose actuelle et la pose désirée, c'est la vitesse qui, maintenue constante pendant une unité de temps, amène de l'une à l'autre. Appliqué aux rotations planes (complexes unitaires), aux rotations 3D (quaternions) et aux poses complètes (quaternions duaux, qui donnent un mouvement de vissage), il montre que l'erreur « correcte » est toujours le logarithme de la transformation relative. De quoi éviter les erreurs classiques : différences d'angles d'Euler, ou position et orientation simplement empilées.
+Ce paquet BSD, issu de travaux publiés (IEEE TASE), coordonne des TurtleBot3 dans une usine partagée avec des obstacles et des opérateurs. Un planificateur global transforme la carte d'occupation en graphe et attribue à chaque robot un chemin sans conflit en réservant chaque sommet pour un intervalle de temps. Ensuite, chaque robot suit son chemin avec un MPC à horizon glissant, s'appuyant sur des ensembles commandables précalculés hors ligne. Un exemple lisible de l'architecture « réservation spatio-temporelle + commande locale ».
 
-[arXiv](https://arxiv.org/abs/2612.28861){ .src target="_blank" rel="noopener" } [recherche](themes/recherche.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/gridbased-dmpc-grid-based-distributed-mpc-for-fleets-of-mobile-robots-ros-2-jazzy-gazebo-harmonic/61222){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/antonelloventurino/gridbased_dmpc){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Nav2 face à un VLM quand la carte est fausse { #nav2-face-a-un-vlm-quand-la-carte-est-fausse data-fav="2026/12/2026-12-18/#nav2-face-a-un-vlm-quand-la-carte-est-fausse" }
+### FOSDEM 2027 : le programme de la salle Robotique & Simulation est sorti { #fosdem-2027-le-programme-de-la-salle-robotique-simulation-est-sorti data-fav="2026/12/2026-12-19/#fosdem-2027-le-programme-de-la-salle-robotique-simulation-est-sorti" }
 
-Une étude Isaac Sim compare Nav2 seul à deux architectures où un modèle vision-langage choisit des waypoints que Nav2 exécute, sur des cartes volontairement incomplètes (meubles absents, mur omis, allées bloquées). Nav2 réussit parfaitement quand l'obstacle caché est détecté tôt, mais peine une fois engagé dans une route bloquée. Le VLM sert alors de planificateur global de secours, tandis que localisation, costmaps et contrôle restent confiés à Nav2.
+22 talks le dimanche 31 janvier à Bruxelles, entrée libre. On y trouve notamment des astuces Pixi pour la robotique, un bilan de Copper-rs après un an, la refonte de la journalisation ROS 2 pour qu'elle ne bloque plus, ROS et Gazebo dans un Dev Container, une pile robotique complète sur RISC-V, et un retour sur une flotte mixte qui continue de fonctionner quand robots et réseau tombent.
 
-[arXiv](https://arxiv.org/abs/2612.29172){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [recherche](themes/recherche.md){ .tag }
+[fosdem.org](https://fosdem.org/2027/schedule/track/robotics/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [embarqué](themes/embarque.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Distillation sur microcontrôleur : un ViT de 24 M de paramètres enseigne à un CNN de 98 k, sur la même puce { #distillation-sur-microcontroleur-un-vit-de-24-m-de-parametres-enseigne-a-un-cnn-de-98-k-sur-la-meme-puce data-fav="2026/12/2026-12-18/#distillation-sur-microcontroleur-un-vit-de-24-m-de-parametres-enseigne-a-un-cnn-de-98-k-sur-la-meme-puce" }
+### Un shield UWB Arduino à 36 $ : télémétrie radio et localisation intérieure { #un-shield-uwb-arduino-a-36-telemetrie-radio-et-localisation-interieure data-fav="2026/12/2026-12-19/#un-shield-uwb-arduino-a-36-telemetrie-radio-et-localisation-interieure" }
 
-Sur un MCU basse consommation GAP9 (moins de 100 mW), un DINOv3 quantifié en INT8 tourne à environ 1 Hz pour produire des pseudo-étiquettes, qui servent à réentraîner sur place un petit CNN tournant à 140 Hz. Sur un dataset de détection de portes pour drones de course, le petit modèle gagne 11,6 points, autant qu'un réentraînement avec les vraies étiquettes, pour 30 minutes et 148 J sur la puce. L'idée : adapter un modèle à son environnement en cours de mission, sans humain dans la boucle.
+Basé sur le module Truesense DCU150 (puce NXP Trimension SR150, IEEE 802.15.4z, canaux 5 et 9), il propose deux modes : la mesure de distance aller-retour (TWR) entre deux appareils et la TDoA montante pour localiser des balises. Trois antennes PCB, liaison SPI, translateur de niveaux TXB0108, support dans le cœur Arduino Zephyr 1.1.0. Pour suivre des balises en temps réel, il faut au moins quatre ancres fixes.
 
-[arXiv](https://arxiv.org/abs/2612.28663){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc/){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### NXP MCX N T : secure boot hybride classique + post-quantique { #nxp-mcx-n-t-secure-boot-hybride-classique-post-quantique data-fav="2026/12/2026-12-18/#nxp-mcx-n-t-secure-boot-hybride-classique-post-quantique" }
+### AstroNav Nano : un ordinateur de vol RP2350 de 16 × 13,6 mm pour micro-fusées { #astronav-nano-un-ordinateur-de-vol-rp2350-de-16-136-mm-pour-micro-fusees data-fav="2026/12/2026-12-19/#astronav-nano-un-ordinateur-de-vol-rp2350-de-16-136-mm-pour-micro-fusees" }
 
-NXP sort six variantes de ses MCX N (N24T à N94T), compatibles broche à broche avec les modèles existants. Leur ROM vérifie le firmware au démarrage avec deux signatures, une classique et une post-quantique : l'image reste protégée tant qu'au moins un des deux algorithmes tient. Il faut adapter le logiciel seulement si l'application utilise les API ROM ou démarre depuis la FlexSPI.
+Ce matériel open source réunit un RP2350A, une IMU ICM-45686 (±32 g), un baromètre BMP581, 4 Mo de flash et une sortie de déclenchement du parachute, sur un PCB 4 couches. L'ensemble complet pèse environ 10 g. Pour gagner de la place, le connecteur USB-C et les boutons sont sur une carte de programmation séparée, reliée par une nappe FFC à 8 broches. La carte enregistre à 20 Hz : jusqu'à 5 minutes de vol en RAM, puis environ huit vols d'une minute en flash.
 
-[wiot-group.com](https://wiot-group.com/think/en/news/nxp-mcx-microcontrollers-post-quantum-cryptography-iot/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [spatial](themes/spatial.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : la carte logarithme (log map) des rotations { #concept-du-jour-la-carte-logarithme-log-map-des-rotations data-fav="2026/12/2026-12-18/#concept-du-jour-la-carte-logarithme-log-map-des-rotations" }
+### 💡 Concept du jour : la TDoA (différence de temps d'arrivée) { #concept-du-jour-la-tdoa-difference-de-temps-darrivee data-fav="2026/12/2026-12-19/#concept-du-jour-la-tdoa-difference-de-temps-darrivee" }
 
-Les rotations ne forment pas un espace vectoriel : on ne peut pas soustraire deux orientations comme deux positions. La carte logarithme transforme une rotation en un vecteur axe × angle (le « vecteur rotation »), qui appartient à un vrai espace vectoriel : on peut l'additionner, le multiplier par un gain, le moyenner. Pour une erreur d'orientation, on calcule la rotation relative R_err = R_désirée · R_actuelleᵀ puis son log : on obtient l'axe et l'angle à parcourir, directement utilisables par un correcteur. L'opération inverse, l'exponentielle, ramène ce vecteur à une rotation. C'est la brique de base des filtres et optimiseurs sur variétés (EKF sur SO(3), factor graphs).
+Pour localiser une balise radio, on peut mesurer sa distance à chaque ancre par aller-retour (TWR), mais cela coûte plusieurs échanges par ancre et vide la batterie de la balise. Avec la TDoA, la balise émet un seul bref signal. Des ancres fixes, dont les horloges sont synchronisées, notent son heure d'arrivée. On ne connaît pas l'instant d'émission, mais la différence d'arrivée entre deux ancres donne une différence de distances. Le lieu des points possibles est alors une hyperbole (un hyperboloïde en 3D). Avec quatre ancres, trois hyperboloïdes se croisent en un point : la position. En UWB, 1 ns d'erreur de synchronisation vaut environ 30 cm : toute la difficulté est là.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -105,6 +105,13 @@ Les rotations ne forment pas un espace vectoriel : on ne peut pas soustraire deu
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Vendredi 18 décembre 2026**](2026/12/2026-12-18.md) <span class="carte-meta">7 actus · 3 min</span>
+
+    - Les LiDAR des datasets publics « penchent » : une erreur de calibration mesurée grâce à…
+    - Micro LIO : un module 3D ToF + IMU open hardware au format caméra Raspberry Pi
+    - L'erreur de pose expliquée proprement : complexes, quaternions, quaternions duaux
+    - *et 4 autres…*
 
 - [**Jeudi 17 décembre 2026**](2026/12/2026-12-17.md) <span class="carte-meta">6 actus · 2 min</span>
 
@@ -141,16 +148,9 @@ Les rotations ne forment pas un espace vectoriel : on ne peut pas soustraire deu
     - Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique
     - *et 3 autres…*
 
-- [**Samedi 12 décembre 2026**](2026/12/2026-12-12.md) <span class="carte-meta">6 actus · 3 min</span>
-
-    - tf2_shm : un seul tampon TF partagé par machine
-    - ROS : ménage dans Rolling et Lyrical
-    - Journaliser les goals d'actions ROS 2 de façon infalsifiable
-    - *et 3 autres…*
-
 </div>
 
-[Les 53 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 54 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).
