@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-54 veilles et 334 actus, de la plus récente à la plus ancienne.
+55 veilles et 339 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Dimanche 20 décembre 2026**](2026/12/2026-12-20.md) <span class="carte-meta">5 actus</span>  
+Comment Foxglove a construit la recherche sémantique dans les… · Séparer force de contact et inertie de la charge avec les seuls… · LILYGO T-CAN485 C5 : ESP32-C5 avec CAN, RS485 et Ethernet · Pixel Pump 2 : pick-and-place manuel open source, guidé par logiciel
 
 [**Samedi 19 décembre 2026**](2026/12/2026-12-19.md) <span class="carte-meta">7 actus</span>  
 rqt_bag revit : index MCAP, mémoire maîtrisée, recherche quasi… · Trois interblocages trouvés en laissant tourner une simulation… · gridbased_dmpc : coordination de flotte par A priorisé et MPC local… · FOSDEM 2027 : le programme de la salle Robotique & Simulation est… · Un shield UWB Arduino à 36 $ : télémétrie radio et localisation… · AstroNav Nano : un ordinateur de vol RP2350 de 16 × 13,6 mm pour…

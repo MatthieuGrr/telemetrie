@@ -8,12 +8,14 @@ search:
 
 # robotique
 
-169 actus sur ce thème · [tous les thèmes](../tags.md)
+171 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Comment Foxglove a construit la recherche sémantique dans les enregistrements de robots](../2026/12/2026-12-20.md#comment-foxglove-a-construit-la-recherche-semantique-dans-les-enregistrements-de-robots) <span class="carte-meta">20 déc.</span>
+- [Séparer force de contact et inertie de la charge avec les seuls états articulaires : où ça casse](../2026/12/2026-12-20.md#separer-force-de-contact-et-inertie-de-la-charge-avec-les-seuls-etats-articulaires-ou-ca-casse) <span class="carte-meta">20 déc.</span>
 - [rqt_bag revit : index MCAP, mémoire maîtrisée, recherche quasi instantanée](../2026/12/2026-12-19.md#rqtbag-revit-index-mcap-memoire-maitrisee-recherche-quasi-instantanee) <span class="carte-meta">19 déc.</span>
 - [Trois interblocages trouvés en laissant tourner une simulation d'entrepôt 20 minutes](../2026/12/2026-12-19.md#trois-interblocages-trouves-en-laissant-tourner-une-simulation-dentrepot-20-minutes) <span class="carte-meta">19 déc.</span>
 - [gridbased_dmpc : coordination de flotte par A priorisé et MPC local, porté sur ROS 2 Jazzy](../2026/12/2026-12-19.md#gridbaseddmpc-coordination-de-flotte-par-a-priorise-et-mpc-local-porte-sur-ros-2-jazzy) <span class="carte-meta">19 déc.</span>

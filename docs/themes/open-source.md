@@ -8,12 +8,13 @@ search:
 
 # open source
 
-26 actus sur ce thème · [tous les thèmes](../tags.md)
+27 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Pixel Pump 2 : pick-and-place manuel open source, guidé par logiciel](../2026/12/2026-12-20.md#pixel-pump-2-pick-and-place-manuel-open-source-guide-par-logiciel) <span class="carte-meta">20 déc.</span>
 - [Trois interblocages trouvés en laissant tourner une simulation d'entrepôt 20 minutes](../2026/12/2026-12-19.md#trois-interblocages-trouves-en-laissant-tourner-une-simulation-dentrepot-20-minutes) <span class="carte-meta">19 déc.</span>
 - [gridbased_dmpc : coordination de flotte par A priorisé et MPC local, porté sur ROS 2 Jazzy](../2026/12/2026-12-19.md#gridbaseddmpc-coordination-de-flotte-par-a-priorise-et-mpc-local-porte-sur-ros-2-jazzy) <span class="carte-meta">19 déc.</span>
 - [botsim : simuler une flotte AMR qui parle VDA 5050](../2026/12/2026-12-15.md#botsim-simuler-une-flotte-amr-qui-parle-vda-5050) <span class="carte-meta">15 déc.</span>

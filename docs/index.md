@@ -15,87 +15,65 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-19.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-20.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Samedi 19 décembre 2026](2026/12/2026-12-19.md) { .jour }
+## [Dimanche 20 décembre 2026](2026/12/2026-12-20.md) { .jour }
 
-**7 actus** · 3 min de lecture
+**5 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### rqt_bag revit : index MCAP, mémoire maîtrisée, recherche quasi instantanée { #rqtbag-revit-index-mcap-memoire-maitrisee-recherche-quasi-instantanee data-fav="2026/12/2026-12-19/#rqtbag-revit-index-mcap-memoire-maitrisee-recherche-quasi-instantanee" }
+### Comment Foxglove a construit la recherche sémantique dans les enregistrements de robots { #comment-foxglove-a-construit-la-recherche-semantique-dans-les-enregistrements-de-robots data-fav="2026/12/2026-12-20/#comment-foxglove-a-construit-la-recherche-semantique-dans-les-enregistrements-de-robots" }
 
-Longtemps délaissé au profit de PlotJuggler ou Foxglove, rqt_bag a été largement réécrit ces dernières semaines. Il exploite désormais l'index stocké dans les bags : après quelques secondes de traitement initial, se déplacer dans la timeline est presque instantané. Il ne charge plus tout le bag en RAM (il le relisait même plusieurs fois depuis le disque), ouvre les bags compressés en zstd par message, et l'affichage des images est rapide. Astuce donnée au passage : `mcap sort --order topic` évite que de petits messages fréquents partagent leurs chunks avec de gros messages, ce qui accélère l'accès aléatoire. Les correctifs sont sur la branche rolling, pas encore dans une release.
+Foxglove explique comment fonctionne sa nouvelle recherche en langage naturel (« chariot élévateur qui bloque une porte ») dans des fichiers MCAP de flottes entières. Le billet décrit ce qui sépare une démo d'un service en production. Les modèles d'embedding image-texte (type CLIP) sont entraînés sur des photos d'Internet, rien à voir avec une caméra fisheye montée sur un effecteur : l'équipe a donc construit son propre jeu d'évaluation, étiqueté automatiquement par un modèle vision-langage plus gros. L'unité de résultat n'est pas une image mais un intervalle de temps : un résultat compte comme vrai positif s'il recouvre suffisamment un événement réel (IoU minimale). Côté infra, l'ingestion tourne sur Temporal avec des workers GPU mis à l'échelle par KEDA. Les vecteurs sont stockés dans LanceDB sur du stockage objet (S3/GCS), ce qui permet de viser des milliards d'embeddings, et les requêtes passent par Apache DataFusion. Pour éviter 50 résultats qui seraient 50 images consécutives de la même scène, ils récupèrent dix fois plus de candidats puis dédoublonnent dans le temps.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/rqt-bag-comes-back-to-life/61212){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[Foxglove](https://foxglove.dev/blog/building-semantic-search-for-robotics-data){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Trois interblocages trouvés en laissant tourner une simulation d'entrepôt 20 minutes { #trois-interblocages-trouves-en-laissant-tourner-une-simulation-dentrepot-20-minutes data-fav="2026/12/2026-12-19/#trois-interblocages-trouves-en-laissant-tourner-une-simulation-dentrepot-20-minutes" }
+### Séparer force de contact et inertie de la charge avec les seuls états articulaires : où ça casse { #separer-force-de-contact-et-inertie-de-la-charge-avec-les-seuls-etats-articulaires-ou-ca-casse data-fav="2026/12/2026-12-20/#separer-force-de-contact-et-inertie-de-la-charge-avec-les-seuls-etats-articulaires-ou-ca-casse" }
 
-Une simulation Isaac Sim + ROS 2 Jazzy (bras qui chargent des caisses, AMR, chariots, piétons simulés) semblait correcte en démo courte. Les runs de 20 minutes ont révélé trois blocages de trafic. Exemple : un robot arrêté dans la zone de sécurité d'un piéton interdisait tout mouvement, y compris pour s'éloigner, et le piéton attendait le robot. Correction : bloquer seulement le mouvement vers le piéton. L'auteur pose la bonne question pour les tests longs : comment détecter un robot bloqué qui annonce encore un goal actif ?
+Une discussion ros2_control pose une question très concrète. Sur le papier, un observateur à résidu de moment distingue la charge saisie (une bouteille) d'une force de contact externe à partir des positions, vitesses et couples moteurs d'un bras 6 axes. Sur de vrais bags, le frottement sec, le jeu des réducteurs harmoniques et une petite gigue d'horodatage entre joint_states et la boucle de commande font fusionner les deux effets dans le même résidu. La question posée à ceux qui ont ce cas en production : ont-ils réussi à les séparer (interfaces d'état à plus haute fréquence, meilleure synchronisation), ou ont-ils fini par monter un capteur d'effort au poignet ? C'est un bon rappel des limites d'observabilité réelles d'un estimateur.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/three-traffic-gridlocks-i-found-in-a-ros-2-warehouse-simulation/61208){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/dreamerarun/isaac-warehouse-autonomy){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/estimating-contact-force-vs-payload-inertia-from-ros2-control-joint-states-alone-real-world-observability-limits/61202){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### gridbased_dmpc : coordination de flotte par A priorisé et MPC local, porté sur ROS 2 Jazzy* { #gridbaseddmpc-coordination-de-flotte-par-a-priorise-et-mpc-local-porte-sur-ros-2-jazzy data-fav="2026/12/2026-12-19/#gridbaseddmpc-coordination-de-flotte-par-a-priorise-et-mpc-local-porte-sur-ros-2-jazzy" }
+### LILYGO T-CAN485 C5 : ESP32-C5 avec CAN, RS485 et Ethernet { #lilygo-t-can485-c5-esp32-c5-avec-can-rs485-et-ethernet data-fav="2026/12/2026-12-20/#lilygo-t-can485-c5-esp32-c5-avec-can-rs485-et-ethernet" }
 
-Ce paquet BSD, issu de travaux publiés (IEEE TASE), coordonne des TurtleBot3 dans une usine partagée avec des obstacles et des opérateurs. Un planificateur global transforme la carte d'occupation en graphe et attribue à chaque robot un chemin sans conflit en réservant chaque sommet pour un intervalle de temps. Ensuite, chaque robot suit son chemin avec un MPC à horizon glissant, s'appuyant sur des ensembles commandables précalculés hors ligne. Un exemple lisible de l'architecture « réservation spatio-temporelle + commande locale ».
+LILYGO sort une carte « industrielle » basée sur l'ESP32-C5 (RISC-V 240 MHz, Wi-Fi 6 bi-bande 2,4/5 GHz, BLE, 802.15.4 pour Thread/Zigbee, 8 Mo de PSRAM). Elle porte un bus CAN à 1 Mbit/s (transceiver SN65HVD251), du RS485 semi-duplex (MAX13487E), de l'Ethernet 10/100 via un W5500 en SPI, une entrée analogique 0-10 V, une entrée numérique 3,3-24 V et un connecteur QWIIC, le tout alimenté en 7-24 V. Les schémas et les exemples sont publiés, mais uniquement pour ESP-IDF. Selon CNX, c'est la première carte ESP32-C5 à réunir CAN et RS485.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/gridbased-dmpc-grid-based-distributed-mpc-for-fleets-of-mobile-robots-ros-2-jazzy-gazebo-harmonic/61222){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/antonelloventurino/gridbased_dmpc){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/19/lilygo-t-can485-c5-an-esp32-c5-board-with-can-bus-rs485-ethernet-digital-and-analog-inputs/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### FOSDEM 2027 : le programme de la salle Robotique & Simulation est sorti { #fosdem-2027-le-programme-de-la-salle-robotique-simulation-est-sorti data-fav="2026/12/2026-12-19/#fosdem-2027-le-programme-de-la-salle-robotique-simulation-est-sorti" }
+### Pixel Pump 2 : pick-and-place manuel open source, guidé par logiciel { #pixel-pump-2-pick-and-place-manuel-open-source-guide-par-logiciel data-fav="2026/12/2026-12-20/#pixel-pump-2-pick-and-place-manuel-open-source-guide-par-logiciel" }
 
-22 talks le dimanche 31 janvier à Bruxelles, entrée libre. On y trouve notamment des astuces Pixi pour la robotique, un bilan de Copper-rs après un an, la refonte de la journalisation ROS 2 pour qu'elle ne bloque plus, ROS et Gazebo dans un Dev Container, une pile robotique complète sur RISC-V, et un retour sur une flotte mixte qui continue de fonctionner quand robots et réseau tombent.
+La Pixel Pump revient en version 2 : un stylo à vide (jusqu'à 499 mbar de dépression) avec valve de décharge pour lâcher le composant immédiatement, alimenté et piloté en USB-C. La nouveauté, c'est l'écosystème autour : des magasins modulaires pour bandes CMS de 12 et 16 mm, et le logiciel Boardfactory. Celui-ci importe l'implantation et la nomenclature depuis KiCad ou Altium, puis indique composant par composant où le poser ; la pompe sert de contrôleur HID et une pédale fait passer au composant suivant. Électronique, firmware et fichiers STEP seront publiés après la campagne de financement.
 
-[fosdem.org](https://fosdem.org/2027/schedule/track/robotics/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [embarqué](themes/embarque.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### Un shield UWB Arduino à 36 $ : télémétrie radio et localisation intérieure { #un-shield-uwb-arduino-a-36-telemetrie-radio-et-localisation-interieure data-fav="2026/12/2026-12-19/#un-shield-uwb-arduino-a-36-telemetrie-radio-et-localisation-interieure" }
-
-Basé sur le module Truesense DCU150 (puce NXP Trimension SR150, IEEE 802.15.4z, canaux 5 et 9), il propose deux modes : la mesure de distance aller-retour (TWR) entre deux appareils et la TDoA montante pour localiser des balises. Trois antennes PCB, liaison SPI, translateur de niveaux TXB0108, support dans le cœur Arduino Zephyr 1.1.0. Pour suivre des balises en temps réel, il faut au moins quatre ancres fixes.
-
-[CNX Software](https://www.cnx-software.com/2026/12/18/36-arduino-uno-uwb-shield-adds-indoor-positioning-to-the-uno-q-sbc/){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### AstroNav Nano : un ordinateur de vol RP2350 de 16 × 13,6 mm pour micro-fusées { #astronav-nano-un-ordinateur-de-vol-rp2350-de-16-136-mm-pour-micro-fusees data-fav="2026/12/2026-12-19/#astronav-nano-un-ordinateur-de-vol-rp2350-de-16-136-mm-pour-micro-fusees" }
-
-Ce matériel open source réunit un RP2350A, une IMU ICM-45686 (±32 g), un baromètre BMP581, 4 Mo de flash et une sortie de déclenchement du parachute, sur un PCB 4 couches. L'ensemble complet pèse environ 10 g. Pour gagner de la place, le connecteur USB-C et les boutons sont sur une carte de programmation séparée, reliée par une nappe FFC à 8 broches. La carte enregistre à 20 Hz : jusqu'à 5 minutes de vol en RAM, puis environ huit vols d'une minute en flash.
-
-[CNX Software](https://www.cnx-software.com/2026/12/17/astronav-nano-a-tiny-rp2350a-powered-open-source-flight-computer-for-model-rockets/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [spatial](themes/spatial.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/18/pixel-pump-2-speeds-up-small-volume-pcba-production-with-compact-vacuum-pump-smd-magazines-and-desktop-software/){ .src target="_blank" rel="noopener" } [logiciel](themes/logiciel.md){ .tag } [open source](themes/open-source.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : la TDoA (différence de temps d'arrivée) { #concept-du-jour-la-tdoa-difference-de-temps-darrivee data-fav="2026/12/2026-12-19/#concept-du-jour-la-tdoa-difference-de-temps-darrivee" }
+### Concept du jour : l'index IVF (Inverted File) en recherche vectorielle { #concept-du-jour-lindex-ivf-inverted-file-en-recherche-vectorielle data-fav="2026/12/2026-12-20/#concept-du-jour-lindex-ivf-inverted-file-en-recherche-vectorielle" }
 
-Pour localiser une balise radio, on peut mesurer sa distance à chaque ancre par aller-retour (TWR), mais cela coûte plusieurs échanges par ancre et vide la batterie de la balise. Avec la TDoA, la balise émet un seul bref signal. Des ancres fixes, dont les horloges sont synchronisées, notent son heure d'arrivée. On ne connaît pas l'instant d'émission, mais la différence d'arrivée entre deux ancres donne une différence de distances. Le lieu des points possibles est alors une hyperbole (un hyperboloïde en 3D). Avec quatre ancres, trois hyperboloïdes se croisent en un point : la position. En UWB, 1 ns d'erreur de synchronisation vaut environ 30 cm : toute la difficulté est là.
+Chercher les vecteurs les plus proches d'une requête parmi des milliards en les comparant tous serait beaucoup trop lent. L'index IVF découpe d'abord l'espace en N « partitions » grâce à un k-means : chaque vecteur est rangé dans la partition de son centroïde le plus proche. À la requête, on ne compare la requête qu'aux centroïdes, puis on fouille seulement les quelques partitions les plus proches (le paramètre nprobe). On gagne énormément en vitesse au prix d'un peu de rappel, car un bon voisin peut se trouver juste de l'autre côté d'une frontière. Le réglage du nombre de partitions est un compromis, comme le décrit Foxglove : des partitions trop grosses saturent la mémoire, trop nombreuses elles multiplient les lectures sur le stockage objet. Il faut aussi réintégrer périodiquement dans l'index les vecteurs ajoutés depuis la dernière mise à jour.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -105,6 +83,13 @@ Pour localiser une balise radio, on peut mesurer sa distance à chaque ancre par
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Samedi 19 décembre 2026**](2026/12/2026-12-19.md) <span class="carte-meta">7 actus · 3 min</span>
+
+    - rqt_bag revit : index MCAP, mémoire maîtrisée, recherche quasi instantanée
+    - Trois interblocages trouvés en laissant tourner une simulation d'entrepôt 20 minutes
+    - gridbased_dmpc : coordination de flotte par A priorisé et MPC local, porté sur ROS 2 Jazzy
+    - *et 4 autres…*
 
 - [**Vendredi 18 décembre 2026**](2026/12/2026-12-18.md) <span class="carte-meta">7 actus · 3 min</span>
 
@@ -141,16 +126,9 @@ Pour localiser une balise radio, on peut mesurer sa distance à chaque ancre par
     - 🦾 ufca_ik : un plugin MoveIt 2 qui trouve toutes les solutions IK de n'importe quel bras…
     - *et 4 autres…*
 
-- [**Dimanche 13 décembre 2026**](2026/12/2026-12-13.md) <span class="carte-meta">6 actus · 3 min</span>
-
-    - Nav2 Lyrical 1.5.4 : un changement d'API cassant, et pourquoi
-    - ros2-agent-kit : des garde-fous pour les agents de code IA sur ROS 2
-    - Rouvrir le SWD verrouillé d'un EFM32 par impulsion électromagnétique
-    - *et 3 autres…*
-
 </div>
 
-[Les 54 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 55 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

@@ -8,12 +8,15 @@ search:
 
 # matériel
 
-82 actus sur ce thème · [tous les thèmes](../tags.md)
+85 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Comment Foxglove a construit la recherche sémantique dans les enregistrements de robots](../2026/12/2026-12-20.md#comment-foxglove-a-construit-la-recherche-semantique-dans-les-enregistrements-de-robots) <span class="carte-meta">20 déc.</span>
+- [Séparer force de contact et inertie de la charge avec les seuls états articulaires : où ça casse](../2026/12/2026-12-20.md#separer-force-de-contact-et-inertie-de-la-charge-avec-les-seuls-etats-articulaires-ou-ca-casse) <span class="carte-meta">20 déc.</span>
+- [LILYGO T-CAN485 C5 : ESP32-C5 avec CAN, RS485 et Ethernet](../2026/12/2026-12-20.md#lilygo-t-can485-c5-esp32-c5-avec-can-rs485-et-ethernet) <span class="carte-meta">20 déc.</span>
 - [rqt_bag revit : index MCAP, mémoire maîtrisée, recherche quasi instantanée](../2026/12/2026-12-19.md#rqtbag-revit-index-mcap-memoire-maitrisee-recherche-quasi-instantanee) <span class="carte-meta">19 déc.</span>
 - [Un shield UWB Arduino à 36 $ : télémétrie radio et localisation intérieure](../2026/12/2026-12-19.md#un-shield-uwb-arduino-a-36-telemetrie-radio-et-localisation-interieure) <span class="carte-meta">19 déc.</span>
 - [Les LiDAR des datasets publics « penchent » : une erreur de calibration mesurée grâce à la gravité](../2026/12/2026-12-18.md#les-lidar-des-datasets-publics-penchent-une-erreur-de-calibration-mesuree-grace-a-la-gravite) <span class="carte-meta">18 déc.</span>

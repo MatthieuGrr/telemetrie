@@ -8,12 +8,13 @@ search:
 
 # embarqué
 
-63 actus sur ce thème · [tous les thèmes](../tags.md)
+64 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [LILYGO T-CAN485 C5 : ESP32-C5 avec CAN, RS485 et Ethernet](../2026/12/2026-12-20.md#lilygo-t-can485-c5-esp32-c5-avec-can-rs485-et-ethernet) <span class="carte-meta">20 déc.</span>
 - [FOSDEM 2027 : le programme de la salle Robotique & Simulation est sorti](../2026/12/2026-12-19.md#fosdem-2027-le-programme-de-la-salle-robotique-simulation-est-sorti) <span class="carte-meta">19 déc.</span>
 - [AstroNav Nano : un ordinateur de vol RP2350 de 16 × 13,6 mm pour micro-fusées](../2026/12/2026-12-19.md#astronav-nano-un-ordinateur-de-vol-rp2350-de-16-136-mm-pour-micro-fusees) <span class="carte-meta">19 déc.</span>
 - [Micro LIO : un module 3D ToF + IMU open hardware au format caméra Raspberry Pi](../2026/12/2026-12-18.md#micro-lio-un-module-3d-tof-imu-open-hardware-au-format-camera-raspberry-pi) <span class="carte-meta">18 déc.</span>

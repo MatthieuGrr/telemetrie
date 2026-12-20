@@ -8,12 +8,13 @@ search:
 
 # concept
 
-52 actus sur ce thème · [tous les thèmes](../tags.md)
+53 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Concept du jour : l'index IVF (Inverted File) en recherche vectorielle](../2026/12/2026-12-20.md#concept-du-jour-lindex-ivf-inverted-file-en-recherche-vectorielle) <span class="carte-meta">20 déc.</span>
 - [💡 Concept du jour : la TDoA (différence de temps d'arrivée)](../2026/12/2026-12-19.md#concept-du-jour-la-tdoa-difference-de-temps-darrivee) <span class="carte-meta">19 déc.</span>
 - [💡 Concept du jour : la carte logarithme (log map) des rotations](../2026/12/2026-12-18.md#concept-du-jour-la-carte-logarithme-log-map-des-rotations) <span class="carte-meta">18 déc.</span>
 - [Concept du jour : le couplage serré (« tightly coupled ») en fusion de capteurs](../2026/12/2026-12-17.md#concept-du-jour-le-couplage-serre-tightly-coupled-en-fusion-de-capteurs) <span class="carte-meta">17 déc.</span>
