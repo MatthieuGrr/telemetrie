@@ -8,12 +8,14 @@ search:
 
 # IA
 
-56 actus sur ce thème · [tous les thèmes](../tags.md)
+58 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Robots pilotés par LLM : le refus se dégrade dès que l'image se brouille](../2026/12/2026-12-21.md#robots-pilotes-par-llm-le-refus-se-degrade-des-que-limage-se-brouille) <span class="carte-meta">21 déc.</span>
+- [REPEAT : des bancs de manipulation qui se remettent en place tout seuls](../2026/12/2026-12-21.md#repeat-des-bancs-de-manipulation-qui-se-remettent-en-place-tout-seuls) <span class="carte-meta">21 déc.</span>
 - [SCALPEL : corriger une politique robot sans tout re-tester](../2026/12/2026-12-16.md#scalpel-corriger-une-politique-robot-sans-tout-re-tester) <span class="carte-meta">16 déc.</span>
 - [Une carte Orange Pi 4 Pro comme accélérateur IA en réseau](../2026/12/2026-12-15.md#une-carte-orange-pi-4-pro-comme-accelerateur-ia-en-reseau) <span class="carte-meta">15 déc.</span>
 - [📺 HDCP 2.x : 12 clés privées extraites de micrologiciels d'écrans par un agent IA](../2026/12/2026-12-14.md#hdcp-2x-12-cles-privees-extraites-de-micrologiciels-decrans-par-un-agent-ia) <span class="carte-meta">14 déc.</span>

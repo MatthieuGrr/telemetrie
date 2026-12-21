@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-55 veilles et 339 actus, de la plus récente à la plus ancienne.
+56 veilles et 345 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Lundi 21 décembre 2026**](2026/12/2026-12-21.md) <span class="carte-meta">6 actus</span>  
+MiND-SLAM : un SLAM neuronal dense sur microcontrôleur · Robots pilotés par LLM : le refus se dégrade dès que l'image se… · REPEAT : des bancs de manipulation qui se remettent en place tout… · Conduite autonome : les métriques en boucle ouverte ne prédisent pas… · Mini Pupper 4 : chien robot ouvert à 12 degrés de liberté, au choix…
 
 [**Dimanche 20 décembre 2026**](2026/12/2026-12-20.md) <span class="carte-meta">5 actus</span>  
 Comment Foxglove a construit la recherche sémantique dans les… · Séparer force de contact et inertie de la charge avec les seuls… · LILYGO T-CAN485 C5 : ESP32-C5 avec CAN, RS485 et Ethernet · Pixel Pump 2 : pick-and-place manuel open source, guidé par logiciel

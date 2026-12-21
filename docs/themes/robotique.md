@@ -8,12 +8,16 @@ search:
 
 # robotique
 
-171 actus sur ce thème · [tous les thèmes](../tags.md)
+175 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [MiND-SLAM : un SLAM neuronal dense sur microcontrôleur](../2026/12/2026-12-21.md#mind-slam-un-slam-neuronal-dense-sur-microcontroleur) <span class="carte-meta">21 déc.</span>
+- [Robots pilotés par LLM : le refus se dégrade dès que l'image se brouille](../2026/12/2026-12-21.md#robots-pilotes-par-llm-le-refus-se-degrade-des-que-limage-se-brouille) <span class="carte-meta">21 déc.</span>
+- [REPEAT : des bancs de manipulation qui se remettent en place tout seuls](../2026/12/2026-12-21.md#repeat-des-bancs-de-manipulation-qui-se-remettent-en-place-tout-seuls) <span class="carte-meta">21 déc.</span>
+- [Mini Pupper 4 : chien robot ouvert à 12 degrés de liberté, au choix ESP32-S3, UNO Q ou Pi 5](../2026/12/2026-12-21.md#mini-pupper-4-chien-robot-ouvert-a-12-degres-de-liberte-au-choix-esp32-s3-uno-q-ou-pi-5) <span class="carte-meta">21 déc.</span>
 - [Comment Foxglove a construit la recherche sémantique dans les enregistrements de robots](../2026/12/2026-12-20.md#comment-foxglove-a-construit-la-recherche-semantique-dans-les-enregistrements-de-robots) <span class="carte-meta">20 déc.</span>
 - [Séparer force de contact et inertie de la charge avec les seuls états articulaires : où ça casse](../2026/12/2026-12-20.md#separer-force-de-contact-et-inertie-de-la-charge-avec-les-seuls-etats-articulaires-ou-ca-casse) <span class="carte-meta">20 déc.</span>
 - [rqt_bag revit : index MCAP, mémoire maîtrisée, recherche quasi instantanée](../2026/12/2026-12-19.md#rqtbag-revit-index-mcap-memoire-maitrisee-recherche-quasi-instantanee) <span class="carte-meta">19 déc.</span>

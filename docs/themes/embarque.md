@@ -8,12 +8,14 @@ search:
 
 # embarqué
 
-64 actus sur ce thème · [tous les thèmes](../tags.md)
+66 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [MiND-SLAM : un SLAM neuronal dense sur microcontrôleur](../2026/12/2026-12-21.md#mind-slam-un-slam-neuronal-dense-sur-microcontroleur) <span class="carte-meta">21 déc.</span>
+- [Mini Pupper 4 : chien robot ouvert à 12 degrés de liberté, au choix ESP32-S3, UNO Q ou Pi 5](../2026/12/2026-12-21.md#mini-pupper-4-chien-robot-ouvert-a-12-degres-de-liberte-au-choix-esp32-s3-uno-q-ou-pi-5) <span class="carte-meta">21 déc.</span>
 - [LILYGO T-CAN485 C5 : ESP32-C5 avec CAN, RS485 et Ethernet](../2026/12/2026-12-20.md#lilygo-t-can485-c5-esp32-c5-avec-can-rs485-et-ethernet) <span class="carte-meta">20 déc.</span>
 - [FOSDEM 2027 : le programme de la salle Robotique & Simulation est sorti](../2026/12/2026-12-19.md#fosdem-2027-le-programme-de-la-salle-robotique-simulation-est-sorti) <span class="carte-meta">19 déc.</span>
 - [AstroNav Nano : un ordinateur de vol RP2350 de 16 × 13,6 mm pour micro-fusées](../2026/12/2026-12-19.md#astronav-nano-un-ordinateur-de-vol-rp2350-de-16-136-mm-pour-micro-fusees) <span class="carte-meta">19 déc.</span>
