@@ -8,12 +8,13 @@ search:
 
 # embarqué
 
-66 actus sur ce thème · [tous les thèmes](../tags.md)
+67 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [reComputer J6015 : Jetson Thor T5000 en boîtier compact](../2026/12/2026-12-22.md#recomputer-j6015-jetson-thor-t5000-en-boitier-compact) <span class="carte-meta">22 déc.</span>
 - [MiND-SLAM : un SLAM neuronal dense sur microcontrôleur](../2026/12/2026-12-21.md#mind-slam-un-slam-neuronal-dense-sur-microcontroleur) <span class="carte-meta">21 déc.</span>
 - [Mini Pupper 4 : chien robot ouvert à 12 degrés de liberté, au choix ESP32-S3, UNO Q ou Pi 5](../2026/12/2026-12-21.md#mini-pupper-4-chien-robot-ouvert-a-12-degres-de-liberte-au-choix-esp32-s3-uno-q-ou-pi-5) <span class="carte-meta">21 déc.</span>
 - [LILYGO T-CAN485 C5 : ESP32-C5 avec CAN, RS485 et Ethernet](../2026/12/2026-12-20.md#lilygo-t-can485-c5-esp32-c5-avec-can-rs485-et-ethernet) <span class="carte-meta">20 déc.</span>

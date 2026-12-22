@@ -8,12 +8,16 @@ search:
 
 # robotique
 
-175 actus sur ce thème · [tous les thèmes](../tags.md)
+179 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [vegam : des trajectoires MoveIt 2 limitées en jerk](../2026/12/2026-12-22.md#vegam-des-trajectoires-moveit-2-limitees-en-jerk) <span class="carte-meta">22 déc.</span>
+- [gaitOS : un seul nœud ROS 2 pour plusieurs robots à pattes](../2026/12/2026-12-22.md#gaitos-un-seul-nud-ros-2-pour-plusieurs-robots-a-pattes) <span class="carte-meta">22 déc.</span>
+- [snapshots.ros.org : un incident qui casse des builds en production](../2026/12/2026-12-22.md#snapshotsrosorg-un-incident-qui-casse-des-builds-en-production) <span class="carte-meta">22 déc.</span>
+- [reComputer J6015 : Jetson Thor T5000 en boîtier compact](../2026/12/2026-12-22.md#recomputer-j6015-jetson-thor-t5000-en-boitier-compact) <span class="carte-meta">22 déc.</span>
 - [MiND-SLAM : un SLAM neuronal dense sur microcontrôleur](../2026/12/2026-12-21.md#mind-slam-un-slam-neuronal-dense-sur-microcontroleur) <span class="carte-meta">21 déc.</span>
 - [Robots pilotés par LLM : le refus se dégrade dès que l'image se brouille](../2026/12/2026-12-21.md#robots-pilotes-par-llm-le-refus-se-degrade-des-que-limage-se-brouille) <span class="carte-meta">21 déc.</span>
 - [REPEAT : des bancs de manipulation qui se remettent en place tout seuls](../2026/12/2026-12-21.md#repeat-des-bancs-de-manipulation-qui-se-remettent-en-place-tout-seuls) <span class="carte-meta">21 déc.</span>

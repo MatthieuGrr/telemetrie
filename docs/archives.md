@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-56 veilles et 345 actus, de la plus récente à la plus ancienne.
+57 veilles et 351 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mardi 22 décembre 2026**](2026/12/2026-12-22.md) <span class="carte-meta">6 actus</span>  
+vegam : des trajectoires MoveIt 2 limitées en jerk · gaitOS : un seul nœud ROS 2 pour plusieurs robots à pattes · snapshots.ros.org : un incident qui casse des builds en production · Linux 7.4 est sorti, probable prochain noyau LTS · reComputer J6015 : Jetson Thor T5000 en boîtier compact
 
 [**Lundi 21 décembre 2026**](2026/12/2026-12-21.md) <span class="carte-meta">6 actus</span>  
 MiND-SLAM : un SLAM neuronal dense sur microcontrôleur · Robots pilotés par LLM : le refus se dégrade dès que l'image se… · REPEAT : des bancs de manipulation qui se remettent en place tout… · Conduite autonome : les métriques en boucle ouverte ne prédisent pas… · Mini Pupper 4 : chien robot ouvert à 12 degrés de liberté, au choix…

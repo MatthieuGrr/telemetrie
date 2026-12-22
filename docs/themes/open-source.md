@@ -8,12 +8,14 @@ search:
 
 # open source
 
-27 actus sur ce thème · [tous les thèmes](../tags.md)
+29 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [vegam : des trajectoires MoveIt 2 limitées en jerk](../2026/12/2026-12-22.md#vegam-des-trajectoires-moveit-2-limitees-en-jerk) <span class="carte-meta">22 déc.</span>
+- [snapshots.ros.org : un incident qui casse des builds en production](../2026/12/2026-12-22.md#snapshotsrosorg-un-incident-qui-casse-des-builds-en-production) <span class="carte-meta">22 déc.</span>
 - [Pixel Pump 2 : pick-and-place manuel open source, guidé par logiciel](../2026/12/2026-12-20.md#pixel-pump-2-pick-and-place-manuel-open-source-guide-par-logiciel) <span class="carte-meta">20 déc.</span>
 - [Trois interblocages trouvés en laissant tourner une simulation d'entrepôt 20 minutes](../2026/12/2026-12-19.md#trois-interblocages-trouves-en-laissant-tourner-une-simulation-dentrepot-20-minutes) <span class="carte-meta">19 déc.</span>
 - [gridbased_dmpc : coordination de flotte par A priorisé et MPC local, porté sur ROS 2 Jazzy](../2026/12/2026-12-19.md#gridbaseddmpc-coordination-de-flotte-par-a-priorise-et-mpc-local-porte-sur-ros-2-jazzy) <span class="carte-meta">19 déc.</span>

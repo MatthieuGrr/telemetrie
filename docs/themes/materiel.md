@@ -8,12 +8,14 @@ search:
 
 # matériel
 
-85 actus sur ce thème · [tous les thèmes](../tags.md)
+87 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [gaitOS : un seul nœud ROS 2 pour plusieurs robots à pattes](../2026/12/2026-12-22.md#gaitos-un-seul-nud-ros-2-pour-plusieurs-robots-a-pattes) <span class="carte-meta">22 déc.</span>
+- [Linux 7.4 est sorti, probable prochain noyau LTS](../2026/12/2026-12-22.md#linux-74-est-sorti-probable-prochain-noyau-lts) <span class="carte-meta">22 déc.</span>
 - [Comment Foxglove a construit la recherche sémantique dans les enregistrements de robots](../2026/12/2026-12-20.md#comment-foxglove-a-construit-la-recherche-semantique-dans-les-enregistrements-de-robots) <span class="carte-meta">20 déc.</span>
 - [Séparer force de contact et inertie de la charge avec les seuls états articulaires : où ça casse](../2026/12/2026-12-20.md#separer-force-de-contact-et-inertie-de-la-charge-avec-les-seuls-etats-articulaires-ou-ca-casse) <span class="carte-meta">20 déc.</span>
 - [LILYGO T-CAN485 C5 : ESP32-C5 avec CAN, RS485 et Ethernet](../2026/12/2026-12-20.md#lilygo-t-can485-c5-esp32-c5-avec-can-rs485-et-ethernet) <span class="carte-meta">20 déc.</span>

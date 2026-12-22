@@ -8,12 +8,13 @@ search:
 
 # logiciel
 
-52 actus sur ce thème · [tous les thèmes](../tags.md)
+53 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Linux 7.4 est sorti, probable prochain noyau LTS](../2026/12/2026-12-22.md#linux-74-est-sorti-probable-prochain-noyau-lts) <span class="carte-meta">22 déc.</span>
 - [Pixel Pump 2 : pick-and-place manuel open source, guidé par logiciel](../2026/12/2026-12-20.md#pixel-pump-2-pick-and-place-manuel-open-source-guide-par-logiciel) <span class="carte-meta">20 déc.</span>
 - [NXP MCX N T : secure boot hybride classique + post-quantique](../2026/12/2026-12-18.md#nxp-mcx-n-t-secure-boot-hybride-classique-post-quantique) <span class="carte-meta">18 déc.</span>
 - [Bluetooth HDT : de la vidéo 720p en direct](../2026/12/2026-12-17.md#bluetooth-hdt-de-la-video-720p-en-direct) <span class="carte-meta">17 déc.</span>
