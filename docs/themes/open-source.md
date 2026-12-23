@@ -8,12 +8,13 @@ search:
 
 # open source
 
-29 actus sur ce thème · [tous les thèmes](../tags.md)
+30 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Nav2 annonce « but atteint » alors que le robot est bloqué](../2026/12/2026-12-23.md#nav2-annonce-but-atteint-alors-que-le-robot-est-bloque) <span class="carte-meta">23 déc.</span>
 - [vegam : des trajectoires MoveIt 2 limitées en jerk](../2026/12/2026-12-22.md#vegam-des-trajectoires-moveit-2-limitees-en-jerk) <span class="carte-meta">22 déc.</span>
 - [snapshots.ros.org : un incident qui casse des builds en production](../2026/12/2026-12-22.md#snapshotsrosorg-un-incident-qui-casse-des-builds-en-production) <span class="carte-meta">22 déc.</span>
 - [Pixel Pump 2 : pick-and-place manuel open source, guidé par logiciel](../2026/12/2026-12-20.md#pixel-pump-2-pick-and-place-manuel-open-source-guide-par-logiciel) <span class="carte-meta">20 déc.</span>

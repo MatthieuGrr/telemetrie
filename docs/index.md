@@ -15,76 +15,76 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-22.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-23.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mardi 22 décembre 2026](2026/12/2026-12-22.md) { .jour }
+## [Mercredi 23 décembre 2026](2026/12/2026-12-23.md) { .jour }
 
 **6 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### vegam : des trajectoires MoveIt 2 limitées en jerk { #vegam-des-trajectoires-moveit-2-limitees-en-jerk data-fav="2026/12/2026-12-22/#vegam-des-trajectoires-moveit-2-limitees-en-jerk" }
+### coreography : épingler des nœuds ROS 2 sur des cœurs CPU sans perdre l'intra-process { #coreography-epingler-des-nuds-ros-2-sur-des-curs-cpu-sans-perdre-lintra-process data-fav="2026/12/2026-12-23/#coreography-epingler-des-nuds-ros-2-sur-des-curs-cpu-sans-perdre-lintra-process" }
 
-Nouvelle bibliothèque open source (C++17, dépendance Eigen seule) qui calcule la vitesse d'un bras le long d'un chemin. Elle part de TOPP-RA et ajoute les contraintes d'ordre 3 (le jerk), avec un adaptateur MoveIt 2 qui s'insère dans le pipeline de planification. Le benchmark publié sur un Panda est parlant : la combinaison courante TOTG + Ruckig dépasse les limites d'accélération de plus de 1 000 % sur certains plans, alors que vegam reste sous 100 % de chaque limite et passe même un demi-tour de 180° que TOTG ne sait pas traiter. Limite actuelle : mouvements arrêt-à-arrêt, joints à un seul degré de liberté.
+Une équipe de Formula Student fait tourner toute sa pile (pilotage manuel et autonome, jusqu'à ~50 nœuds) sur un seul Jetson Thor. Problème rencontré : des processus secondaires (bureau à distance, interface Foxglove) volaient du temps CPU au pipeline critique. Leur outil remplace le component container standard et charge les mêmes composants rclcpp sans modifier le code. Des paramètres ROS regroupent les nœuds en exécuteurs, choisissent le type d'exécuteur (events, multithread…) et épinglent chacun sur ses propres cœurs. Comme tout reste dans un seul processus, les nœuds placés sur des cœurs différents continuent d'échanger en intra-process, sans sérialisation.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/jerk-limited-time-parameterization-plugin-for-moveit-2/61324){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/hashb/vegam){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/coreography-pin-ros-2-nodes-to-their-different-cpu-cores-while-keeping-ipc/61356){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/bgfxc4/coreography){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### gaitOS : un seul nœud ROS 2 pour plusieurs robots à pattes { #gaitos-un-seul-nud-ros-2-pour-plusieurs-robots-a-pattes data-fav="2026/12/2026-12-22/#gaitos-un-seul-nud-ros-2-pour-plusieurs-robots-a-pattes" }
+### Nav2 annonce « but atteint » alors que le robot est bloqué { #nav2-annonce-but-atteint-alors-que-le-robot-est-bloque data-fav="2026/12/2026-12-23/#nav2-annonce-but-atteint-alors-que-le-robot-est-bloque" }
 
-Framework open source où un nœud lifecycle par robot fait tourner la boucle temps réel, et où chaque brique (matériel, moteurs, IMU, capteurs de contact, estimateur d'état, contrôleurs, modes) est un plugin pluginlib choisi par paramètres. Il gère le Go2 et le R1 d'Unitree, et le NAO a été ajouté avec seulement son URDF, un SRDF et des fichiers de paramètres. MuJoCo tourne dans le nœud en pas synchronisé et publie /clock ; sous Gazebo, la boucle PD est fermée à chaque pas de physique.
+Retour d'expérience sur un petit quadrupède avec lidar 2D, slam_toolbox et Nav2 : le robot reste coincé 40 s sur la première marche, mais Nav2 valide le but. Il y a deux causes. L'odométrie (vitesse commandée + gyro) continue d'« avancer » alors que le robot est bloqué. Et sous Jazzy, le goal checker utilise la transformée map→odom datant du dernier calcul de plan (replanification à 1 Hz), donc une correction SLAM périmée ; c'est changé dans Lyrical (PR #5499). La leçon tient aussi aux réglages : slam_toolbox ne corrigeait que tous les 18-19 cm malgré un seuil de 10 cm, sauf avec check_min_dist_and_heading_precisely. Un goal checker qui attend simplement 1 s ne suffit pas, il faut attendre une **nouvelle** correction SLAM.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/gaitos-a-ros-2-framework-for-legged-robots-go2-r1-nao-with-mujoco-gazebo-vendor-interface-emulation-and-learned-policies/61303){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/mini-pupper-4-on-an-obstacle-course-nav2-reports-goal-reached-too-early/61373){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/ros-navigation/navigation2/pull/5499){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### snapshots.ros.org : un incident qui casse des builds en production { #snapshotsrosorg-un-incident-qui-casse-des-builds-en-production data-fav="2026/12/2026-12-22/#snapshotsrosorg-un-incident-qui-casse-des-builds-en-production" }
+### CMRX : un RTOS qui isole automatiquement chaque pilote via la MPU { #cmrx-un-rtos-qui-isole-automatiquement-chaque-pilote-via-la-mpu data-fav="2026/12/2026-12-23/#cmrx-un-rtos-qui-isole-automatiquement-chaque-pilote-via-la-mpu" }
 
-Les dépôts « snapshot » de ROS figent l'état exact des paquets à une date donnée, pour des builds et déploiements reproductibles. Ces derniers jours, des chemins datés répondaient 403 et le site présentait un certificat *.cloudfront.net, ce qui a cassé des CI. OSRF a corrigé le 403. Point utile à retenir : le dépôt n'est pas prévu pour HTTPS. C'est la signature GPG des fichiers Release qui garantit l'intégrité côté apt, et une erreur « not signed » vient souvent d'un téléchargement raté, pas d'une clé expirée.
+CMRX est un RTOS open source à micronoyau pour Cortex-M (M0+ à M33) et RISC-V sans MMU, avec un support préliminaire des cœurs Hazard3 du RP2350. Chaque composant (application, pilote) est une bibliothèque statique enregistrée comme processus. Le build calcule ses besoins mémoire et génère la configuration MPU/PMP, que le noyau bascule à chaque changement de thread. Un pilote UART n'accède donc qu'à ses registres et à sa mémoire, et toute autre lecture ou écriture déclenche une faute. FreeRTOS et Zephyr savent aussi le faire, mais il faut y configurer les régions à la main. Le noyau tient dans 1-2 Ko de RAM et 8-13 Ko de flash. Les échanges entre processus passent par RPC avec partage temporaire de tampons, sans copie.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/snapshots-repository-ssl-certificate-failure/61323){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/osrf/infrastructure/issues/22){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/23/cmrx-an-open-source-rtos-with-automatic-memory-protection-for-arm-cortex-m-and-risc-v-microcontrollers/){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/ventZl/cmrx){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Linux 7.4 est sorti, probable prochain noyau LTS { #linux-74-est-sorti-probable-prochain-noyau-lts data-fav="2026/12/2026-12-22/#linux-74-est-sorti-probable-prochain-noyau-lts" }
+### Raspberry Pi 5 : 2 cœurs vont plus vite que 4 pour générer du texte avec un LLM { #raspberry-pi-5-2-curs-vont-plus-vite-que-4-pour-generer-du-texte-avec-un-llm data-fav="2026/12/2026-12-23/#raspberry-pi-5-2-curs-vont-plus-vite-que-4-pour-generer-du-texte-avec-un-llm" }
 
-Au programme : io_uring peut faire des E/S directement entre un tampon DMA-BUF (par exemple la mémoire d'un GPU) et un SSD NVMe, sans passer par la RAM principale. Un nouvel algorithme de congestion TCP, ROCCET, dérivé de CUBIC, ralentit avant de perdre des paquets en surveillant le RTT et le rythme des accusés de réception, pour réduire la latence en 4G/5G. Le driver binder écrit en C est retiré au profit de sa version Rust. Côté SoC, on note le CAN-FD activé sur RK3588.
+Des mesures avec l'outil open source llama-roofline (modèles Qwen2.5 de 0,5 à 1,5 milliard de paramètres) montrent que la phase de génération (decode) plafonne à 2 threads, et qu'utiliser les 4 cœurs est toujours plus lent qu'un seul. La raison : chaque token produit oblige à relire tous les poids du modèle, donc c'est la bande passante mémoire qui limite, et des cœurs en plus ne font que se la disputer. La lecture du prompt (prefill), qui calcule beaucoup sur peu de données, profite au contraire de tous les cœurs. En pratique, -t 2 est le bon réglage, sauf pour les longs prompts suivis de réponses courtes.
 
-[CNX Software](https://www.cnx-software.com/2026/12/21/linux-7-4-release-main-changes-arm-risc-v-and-mips-architectures/){ .src target="_blank" rel="noopener" } [logiciel](themes/logiciel.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/22/when-2-cores-are-faster-than-4-llm-decoding-on-raspberry-pi-5/){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/manunicholasjacob/llama-roofline){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [embarqué](themes/embarque.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### reComputer J6015 : Jetson Thor T5000 en boîtier compact { #recomputer-j6015-jetson-thor-t5000-en-boitier-compact data-fav="2026/12/2026-12-22/#recomputer-j6015-jetson-thor-t5000-en-boitier-compact" }
+### Buildfarm ROS 2 / Gazebo : le bilan 2026 { #buildfarm-ros-2-gazebo-le-bilan-2026 data-fav="2026/12/2026-12-23/#buildfarm-ros-2-gazebo-le-bilan-2026" }
 
-Seeed sort une machine d'inférence embarquée pour la robotique autour du module NVIDIA Jetson Thor T5000 (jusqu'à 2070 TFLOPS annoncés, en précision réduite) avec 1 To de stockage industriel. C'est une étape vers des modèles vision-langage-action exécutés à bord plutôt que dans le cloud.
+Récapitulatif chiffré des problèmes suivis par la ferme de compilation officielle. Côté ROS 2 : 95 tickets ouverts et 88 fermés dans l'année, en 39 jours en moyenne, rclcpp et rclpy en tête. Gazebo en a fermé plus qu'il n'en a ouvert (35 contre 33), gz-sim étant le plus touché. Les trois plus vieux tests instables encore ouverts sont listés pour qui veut contribuer pendant les fêtes : deux concernent rmw_connextdds, le troisième rosidl.
 
-[CNX Software](https://www.cnx-software.com/2026/12/21/recomputer-j6015-a-compact-nvidia-jetson-thor-t5000-edge-ai-box-for-robotics-and-physical-ai/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [embarqué](themes/embarque.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/buildfarm-wrapped-2026-a-year-of-ros-2-and-gazebo-buildfarm-issues/61365){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : le jerk (à-coup) { #concept-du-jour-le-jerk-a-coup data-fav="2026/12/2026-12-22/#concept-du-jour-le-jerk-a-coup" }
+### Concept du jour : le modèle roofline { #concept-du-jour-le-modele-roofline data-fav="2026/12/2026-12-23/#concept-du-jour-le-modele-roofline" }
 
-Le jerk est la dérivée de l'accélération, donc la vitesse à laquelle l'accélération change. Une trajectoire limitée seulement en vitesse et en accélération peut faire « sauter » l'accélération d'un coup. Pour un moteur, ce saut correspond à un échelon de couple : il excite les résonances mécaniques, use les réducteurs et fait vibrer l'outil. Limiter le jerk arrondit ces transitions : le profil de vitesse prend une forme en S au lieu d'un trapèze. Le mouvement prend un peu plus de temps, mais il est plus doux et plus précis. C'est ce qu'ajoute vegam.
+Ce modèle sert à savoir ce qui limite un programme : le calcul ou la mémoire. On calcule son **intensité arithmétique**, c'est-à-dire le nombre d'opérations faites par octet lu en mémoire. On la compare au rapport entre la puissance de calcul de la machine (opérations par seconde) et sa bande passante mémoire (octets par seconde). En dessous de ce rapport, le programme est limité par la mémoire : ajouter des cœurs ne sert à rien, il faut moins de données (quantification, meilleure localité). Au-dessus, il est limité par le calcul et profite du parallélisme. Le decode d'un LLM, qui fait peu d'opérations par poids lu, est un exemple typique du premier cas. Un filtre sur un nuage de points volumineux en ROS 2 souvent aussi.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -94,6 +94,13 @@ Le jerk est la dérivée de l'accélération, donc la vitesse à laquelle l'acc�
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mardi 22 décembre 2026**](2026/12/2026-12-22.md) <span class="carte-meta">6 actus · 3 min</span>
+
+    - vegam : des trajectoires MoveIt 2 limitées en jerk
+    - gaitOS : un seul nœud ROS 2 pour plusieurs robots à pattes
+    - snapshots.ros.org : un incident qui casse des builds en production
+    - *et 3 autres…*
 
 - [**Lundi 21 décembre 2026**](2026/12/2026-12-21.md) <span class="carte-meta">6 actus · 3 min</span>
 
@@ -130,16 +137,9 @@ Le jerk est la dérivée de l'accélération, donc la vitesse à laquelle l'acc�
     - ROS 2 : Windows arrive sur la buildfarm, grâce à Pixi
     - *et 3 autres…*
 
-- [**Mercredi 16 décembre 2026**](2026/12/2026-12-16.md) <span class="carte-meta">7 actus · 3 min</span>
-
-    - Commande en couple calculé sans capteur de couple
-    - SCALPEL : corriger une politique robot sans tout re-tester
-    - Du fichier CAO à un bipède qui marche en 10 minutes
-    - *et 4 autres…*
-
 </div>
 
-[Les 57 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 58 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

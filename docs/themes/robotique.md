@@ -8,12 +8,15 @@ search:
 
 # robotique
 
-179 actus sur ce thème · [tous les thèmes](../tags.md)
+182 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [coreography : épingler des nœuds ROS 2 sur des cœurs CPU sans perdre l'intra-process](../2026/12/2026-12-23.md#coreography-epingler-des-nuds-ros-2-sur-des-curs-cpu-sans-perdre-lintra-process) <span class="carte-meta">23 déc.</span>
+- [Nav2 annonce « but atteint » alors que le robot est bloqué](../2026/12/2026-12-23.md#nav2-annonce-but-atteint-alors-que-le-robot-est-bloque) <span class="carte-meta">23 déc.</span>
+- [Buildfarm ROS 2 / Gazebo : le bilan 2026](../2026/12/2026-12-23.md#buildfarm-ros-2-gazebo-le-bilan-2026) <span class="carte-meta">23 déc.</span>
 - [vegam : des trajectoires MoveIt 2 limitées en jerk](../2026/12/2026-12-22.md#vegam-des-trajectoires-moveit-2-limitees-en-jerk) <span class="carte-meta">22 déc.</span>
 - [gaitOS : un seul nœud ROS 2 pour plusieurs robots à pattes](../2026/12/2026-12-22.md#gaitos-un-seul-nud-ros-2-pour-plusieurs-robots-a-pattes) <span class="carte-meta">22 déc.</span>
 - [snapshots.ros.org : un incident qui casse des builds en production](../2026/12/2026-12-22.md#snapshotsrosorg-un-incident-qui-casse-des-builds-en-production) <span class="carte-meta">22 déc.</span>

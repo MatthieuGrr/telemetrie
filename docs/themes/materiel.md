@@ -8,12 +8,13 @@ search:
 
 # matériel
 
-87 actus sur ce thème · [tous les thèmes](../tags.md)
+88 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [coreography : épingler des nœuds ROS 2 sur des cœurs CPU sans perdre l'intra-process](../2026/12/2026-12-23.md#coreography-epingler-des-nuds-ros-2-sur-des-curs-cpu-sans-perdre-lintra-process) <span class="carte-meta">23 déc.</span>
 - [gaitOS : un seul nœud ROS 2 pour plusieurs robots à pattes](../2026/12/2026-12-22.md#gaitos-un-seul-nud-ros-2-pour-plusieurs-robots-a-pattes) <span class="carte-meta">22 déc.</span>
 - [Linux 7.4 est sorti, probable prochain noyau LTS](../2026/12/2026-12-22.md#linux-74-est-sorti-probable-prochain-noyau-lts) <span class="carte-meta">22 déc.</span>
 - [Comment Foxglove a construit la recherche sémantique dans les enregistrements de robots](../2026/12/2026-12-20.md#comment-foxglove-a-construit-la-recherche-semantique-dans-les-enregistrements-de-robots) <span class="carte-meta">20 déc.</span>

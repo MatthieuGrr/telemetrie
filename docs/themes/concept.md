@@ -8,12 +8,13 @@ search:
 
 # concept
 
-55 actus sur ce thème · [tous les thèmes](../tags.md)
+56 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Concept du jour : le modèle roofline](../2026/12/2026-12-23.md#concept-du-jour-le-modele-roofline) <span class="carte-meta">23 déc.</span>
 - [💡 Concept du jour : le jerk (à-coup)](../2026/12/2026-12-22.md#concept-du-jour-le-jerk-a-coup) <span class="carte-meta">22 déc.</span>
 - [💡 Concept du jour : l'évaluation en boucle ouverte vs en boucle fermée](../2026/12/2026-12-21.md#concept-du-jour-levaluation-en-boucle-ouverte-vs-en-boucle-fermee) <span class="carte-meta">21 déc.</span>
 - [Concept du jour : l'index IVF (Inverted File) en recherche vectorielle](../2026/12/2026-12-20.md#concept-du-jour-lindex-ivf-inverted-file-en-recherche-vectorielle) <span class="carte-meta">20 déc.</span>
