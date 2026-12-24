@@ -8,12 +8,13 @@ search:
 
 # IA
 
-59 actus sur ce thème · [tous les thèmes](../tags.md)
+60 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Quand un LLM pilote un robot, que doit décider le programme seul ?](../2026/12/2026-12-24.md#quand-un-llm-pilote-un-robot-que-doit-decider-le-programme-seul) <span class="carte-meta">24 déc.</span>
 - [Raspberry Pi 5 : 2 cœurs vont plus vite que 4 pour générer du texte avec un LLM](../2026/12/2026-12-23.md#raspberry-pi-5-2-curs-vont-plus-vite-que-4-pour-generer-du-texte-avec-un-llm) <span class="carte-meta">23 déc.</span>
 - [Robots pilotés par LLM : le refus se dégrade dès que l'image se brouille](../2026/12/2026-12-21.md#robots-pilotes-par-llm-le-refus-se-degrade-des-que-limage-se-brouille) <span class="carte-meta">21 déc.</span>
 - [REPEAT : des bancs de manipulation qui se remettent en place tout seuls](../2026/12/2026-12-21.md#repeat-des-bancs-de-manipulation-qui-se-remettent-en-place-tout-seuls) <span class="carte-meta">21 déc.</span>

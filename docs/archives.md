@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-58 veilles et 357 actus, de la plus récente à la plus ancienne.
+59 veilles et 364 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Jeudi 24 décembre 2026**](2026/12/2026-12-24.md) <span class="carte-meta">7 actus</span>  
+Un « gate » cmd_vel derrière Nav2 : le silence au repos le déclenche · RoboChief : une base holonome rapide à base de composants courants · Recalage de scans radar 4D avec l'effet Doppler · Tutoriel : dériver la dynamique d'un robot articulé sans calculer de… · Quand un LLM pilote un robot, que doit décider le programme seul ? · RoboTool : la cinématique calculée directement depuis la CAO dans…
 
 [**Mercredi 23 décembre 2026**](2026/12/2026-12-23.md) <span class="carte-meta">6 actus</span>  
 coreography : épingler des nœuds ROS 2 sur des cœurs CPU sans perdre… · Nav2 annonce « but atteint » alors que le robot est bloqué · CMRX : un RTOS qui isole automatiquement chaque pilote via la MPU · Raspberry Pi 5 : 2 cœurs vont plus vite que 4 pour générer du texte… · Buildfarm ROS 2 / Gazebo : le bilan 2026

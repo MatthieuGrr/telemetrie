@@ -8,12 +8,17 @@ search:
 
 # robotique
 
-182 actus sur ce thème · [tous les thèmes](../tags.md)
+187 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Un « gate » cmd_vel derrière Nav2 : le silence au repos le déclenche](../2026/12/2026-12-24.md#un-gate-cmdvel-derriere-nav2-le-silence-au-repos-le-declenche) <span class="carte-meta">24 déc.</span>
+- [RoboChief : une base holonome rapide à base de composants courants](../2026/12/2026-12-24.md#robochief-une-base-holonome-rapide-a-base-de-composants-courants) <span class="carte-meta">24 déc.</span>
+- [Tutoriel : dériver la dynamique d'un robot articulé sans calculer de jacobienne](../2026/12/2026-12-24.md#tutoriel-deriver-la-dynamique-dun-robot-articule-sans-calculer-de-jacobienne) <span class="carte-meta">24 déc.</span>
+- [Quand un LLM pilote un robot, que doit décider le programme seul ?](../2026/12/2026-12-24.md#quand-un-llm-pilote-un-robot-que-doit-decider-le-programme-seul) <span class="carte-meta">24 déc.</span>
+- [RoboTool : la cinématique calculée directement depuis la CAO dans FreeCAD](../2026/12/2026-12-24.md#robotool-la-cinematique-calculee-directement-depuis-la-cao-dans-freecad) <span class="carte-meta">24 déc.</span>
 - [coreography : épingler des nœuds ROS 2 sur des cœurs CPU sans perdre l'intra-process](../2026/12/2026-12-23.md#coreography-epingler-des-nuds-ros-2-sur-des-curs-cpu-sans-perdre-lintra-process) <span class="carte-meta">23 déc.</span>
 - [Nav2 annonce « but atteint » alors que le robot est bloqué](../2026/12/2026-12-23.md#nav2-annonce-but-atteint-alors-que-le-robot-est-bloque) <span class="carte-meta">23 déc.</span>
 - [Buildfarm ROS 2 / Gazebo : le bilan 2026](../2026/12/2026-12-23.md#buildfarm-ros-2-gazebo-le-bilan-2026) <span class="carte-meta">23 déc.</span>

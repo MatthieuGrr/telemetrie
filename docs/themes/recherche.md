@@ -8,12 +8,13 @@ search:
 
 # recherche
 
-33 actus sur ce thème · [tous les thèmes](../tags.md)
+34 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Recalage de scans radar 4D avec l'effet Doppler](../2026/12/2026-12-24.md#recalage-de-scans-radar-4d-avec-leffet-doppler) <span class="carte-meta">24 déc.</span>
 - [Conduite autonome : les métriques en boucle ouverte ne prédisent pas la robustesse](../2026/12/2026-12-21.md#conduite-autonome-les-metriques-en-boucle-ouverte-ne-predisent-pas-la-robustesse) <span class="carte-meta">21 déc.</span>
 - [L'erreur de pose expliquée proprement : complexes, quaternions, quaternions duaux](../2026/12/2026-12-18.md#lerreur-de-pose-expliquee-proprement-complexes-quaternions-quaternions-duaux) <span class="carte-meta">18 déc.</span>
 - [Nav2 face à un VLM quand la carte est fausse](../2026/12/2026-12-18.md#nav2-face-a-un-vlm-quand-la-carte-est-fausse) <span class="carte-meta">18 déc.</span>

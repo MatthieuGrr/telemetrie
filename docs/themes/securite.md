@@ -8,12 +8,13 @@ search:
 
 # sécurité
 
-19 actus sur ce thème · [tous les thèmes](../tags.md)
+20 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Un « gate » cmd_vel derrière Nav2 : le silence au repos le déclenche](../2026/12/2026-12-24.md#un-gate-cmdvel-derriere-nav2-le-silence-au-repos-le-declenche) <span class="carte-meta">24 déc.</span>
 - [🔐 Dropbear : des clés ECDSA récupérables à distance par mesure de temps](../2026/12/2026-12-14.md#dropbear-des-cles-ecdsa-recuperables-a-distance-par-mesure-de-temps) <span class="carte-meta">14 déc.</span>
 - [Un robot domestique sous ROS 2 dont la sécurité vit hors de ROS](../2026/12/2026-12-09.md#un-robot-domestique-sous-ros-2-dont-la-securite-vit-hors-de-ros) <span class="carte-meta">9 déc.</span>
 - [Linux : un utilisateur sans privilèges peut détourner un port TCP (CVE-2026-143532)](../2026/12/2026-12-08.md#linux-un-utilisateur-sans-privileges-peut-detourner-un-port-tcp-cve-2026-143532) <span class="carte-meta">8 déc.</span>

@@ -8,12 +8,13 @@ search:
 
 # logiciel
 
-55 actus sur ce thème · [tous les thèmes](../tags.md)
+56 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Tutoriel : dériver la dynamique d'un robot articulé sans calculer de jacobienne](../2026/12/2026-12-24.md#tutoriel-deriver-la-dynamique-dun-robot-articule-sans-calculer-de-jacobienne) <span class="carte-meta">24 déc.</span>
 - [CMRX : un RTOS qui isole automatiquement chaque pilote via la MPU](../2026/12/2026-12-23.md#cmrx-un-rtos-qui-isole-automatiquement-chaque-pilote-via-la-mpu) <span class="carte-meta">23 déc.</span>
 - [Buildfarm ROS 2 / Gazebo : le bilan 2026](../2026/12/2026-12-23.md#buildfarm-ros-2-gazebo-le-bilan-2026) <span class="carte-meta">23 déc.</span>
 - [Linux 7.4 est sorti, probable prochain noyau LTS](../2026/12/2026-12-22.md#linux-74-est-sorti-probable-prochain-noyau-lts) <span class="carte-meta">22 déc.</span>
