@@ -8,12 +8,14 @@ search:
 
 # IA
 
-60 actus sur ce thème · [tous les thèmes](../tags.md)
+62 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Apprentissage par imitation ou programmation classique : le vrai coût d'un changement de série](../2026/12/2026-12-25.md#apprentissage-par-imitation-ou-programmation-classique-le-vrai-cout-dun-changement-de-serie) <span class="carte-meta">25 déc.</span>
+- [Thames : un pilote NPU libre pour le TI AM67A (BeagleY-AI)](../2026/12/2026-12-25.md#thames-un-pilote-npu-libre-pour-le-ti-am67a-beagley-ai) <span class="carte-meta">25 déc.</span>
 - [Quand un LLM pilote un robot, que doit décider le programme seul ?](../2026/12/2026-12-24.md#quand-un-llm-pilote-un-robot-que-doit-decider-le-programme-seul) <span class="carte-meta">24 déc.</span>
 - [Raspberry Pi 5 : 2 cœurs vont plus vite que 4 pour générer du texte avec un LLM](../2026/12/2026-12-23.md#raspberry-pi-5-2-curs-vont-plus-vite-que-4-pour-generer-du-texte-avec-un-llm) <span class="carte-meta">23 déc.</span>
 - [Robots pilotés par LLM : le refus se dégrade dès que l'image se brouille](../2026/12/2026-12-21.md#robots-pilotes-par-llm-le-refus-se-degrade-des-que-limage-se-brouille) <span class="carte-meta">21 déc.</span>

@@ -15,87 +15,87 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-24.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-25.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Jeudi 24 décembre 2026](2026/12/2026-12-24.md) { .jour }
+## [Vendredi 25 décembre 2026](2026/12/2026-12-25.md) { .jour }
 
-**7 actus** · 3 min de lecture
+**7 actus** · 4 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Un « gate » cmd_vel derrière Nav2 : le silence au repos le déclenche { #un-gate-cmdvel-derriere-nav2-le-silence-au-repos-le-declenche data-fav="2026/12/2026-12-24/#un-gate-cmdvel-derriere-nav2-le-silence-au-repos-le-declenche" }
+### Open-RMF nouvelle génération : 116 robots en sapin de Noël { #open-rmf-nouvelle-generation-116-robots-en-sapin-de-noel data-fav="2026/12/2026-12-25/#open-rmf-nouvelle-generation-116-robots-en-sapin-de-noel" }
 
-Un mainteneur a placé un nœud de sécurité déterministe (qerra_core, ROS 2 Jazzy) entre Nav2 et diff_drive_controller : il plafonne la vitesse des roues et se verrouille à zéro si le scan est périmé ou si la source de commandes se tait plus de 150 ms. Résultat instructif en simulation (mock hardware) : velocity_smoother n'émet plus rien au repos (un seul zéro environ 1 s après l'arrêt), donc le gate déclenche après chaque objectif ; il a fallu un relais qui répète les zéros explicites. Autres constats : le lifecycle_manager a continué à publier des bonds « actifs » pendant environ 4 s après la mort du smoother, et interdire la marche arrière supprime les comportements de récupération de Nav2. Tous les essais ratés sont conservés dans les données publiées.
+L'équipe Open-RMF a montré l'état de son prototype de gestion de trafic multi-robots : 116 robots simulés forment un sapin, et 100 robots échangent leurs places face à face. Toute la communication passe par ROS 2 Lyrical sur rmw_zenoh, et chaque robot a ses propres topics de commande. Les plans sont calculés avec PiBT, puis transformés en graphe de dépendances d'actions. L'exécuteur en déduit des « zones sûres » de Voronoï par robot, injectées dans la global_costmap de Nav2 : chaque robot garde ainsi de la marge pour contourner un obstacle imprévu sans casser le plan global. C'est un prototype sans garantie d'API, et l'équipe recommande de garder l'Open-RMF actuel en production.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/i-put-a-cmd-vel-gate-behind-nav2-jazzy-idle-silence-tripped-it-right-away/61349){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [sécurité](themes/securite.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/happy-holidays-from-open-rmf-next-gen-prototype-demos/61407){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### RoboChief : une base holonome rapide à base de composants courants { #robochief-une-base-holonome-rapide-a-base-de-composants-courants data-fav="2026/12/2026-12-24/#robochief-une-base-holonome-rapide-a-base-de-composants-courants" }
+### rost2 : la CLI ros2 réécrite en Rust { #rost2-la-cli-ros2-reecrite-en-rust data-fav="2026/12/2026-12-25/#rost2-la-cli-ros2-reecrite-en-rust" }
 
-Plateforme omnidirectionnelle à trois roues (configuration « Kiwi ») pilotée par une carte Linux sous ROS 2, qui commande directement trois contrôleurs FOC de moteurs brushless. Elle atteint 8,7 m/s, et un terme d'anticipation en accélération (feedforward) réduit l'erreur de suivi à 5 m/s de 30,4 à 8,4 cm. Une variante remplace la boucle ROS 2 par un firmware temps réel sur un SoC hétérogène. La pile de commande, les URDF et une interface matérielle simulée sont publiés ; le matériel suivra.
+rost2 reprend les 20 commandes de `ros2` (Lyrical) dans un seul binaire, sans Python : `topic list` passe de 0,52 s à 0,006 s. La commande `rost2 diagnose` observe le graphe quelques secondes et pointe les erreurs classiques, par exemple un publisher BEST_EFFORT face à un subscriber RELIABLE. Un serveur MCP en lecture seule ouvre ces diagnostics à un agent IA. Sur 12 pannes créées par l'auteur sur un robot simulé, l'agent trouve la cause en 26 s en général, contre 79 s avec la CLI d'origine. La comparaison avec `ros2` (2 889 vérifications) a aussi fait apparaître des bugs dans l'outil officiel. Version 0.1 : les launch files Python qui importent rclpy ne fonctionnent pas encore.
 
-[arXiv](https://arxiv.org/abs/2612.38854){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[GitHub](https://github.com/NelsenEW/rost2){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Recalage de scans radar 4D avec l'effet Doppler { #recalage-de-scans-radar-4d-avec-leffet-doppler data-fav="2026/12/2026-12-24/#recalage-de-scans-radar-4d-avec-leffet-doppler" }
+### smf : accélérer IPOPT pour la MPC sans licence HSL { #smf-accelerer-ipopt-pour-la-mpc-sans-licence-hsl data-fav="2026/12/2026-12-25/#smf-accelerer-ipopt-pour-la-mpc-sans-licence-hsl" }
 
-Les radars imageurs 4D voient à travers la pluie et le brouillard, mais leurs nuages de points sont clairsemés et bruités. DRG estime d'abord la vitesse propre du véhicule à partir du Doppler, écarte les points incohérents (objets mobiles, échos parasites), filtre les appariements selon la surface équivalente radar (RCS), puis fusionne la translation géométrique (RANSAC) avec celle déduite du Doppler. C'est surtout cette fusion qui réduit l'erreur en translation face aux méthodes géométriques et apprises. Le code sera publié.
+Avec CasADi + IPOPT, une grande partie du temps de calcul d'une MPC ou d'une optimisation de trajectoire part dans la résolution de systèmes linéaires creux. smf est un solveur libre (MIT, `pip install smf-solver`) qui remplace MUMPS sans toucher au modèle. Sur l'exemple fourni (un drone qui évite 20 obstacles, 1 000 pas de temps), il faut 9,0 s au lieu de 13,5 s. Lors d'une replanification, smf réutilise l'analyse de structure du calcul précédent. Il tourne aussi sur ARM.
 
-[arXiv](https://arxiv.org/abs/2612.38055){ .src target="_blank" rel="noopener" } [recherche](themes/recherche.md){ .tag }
+[GitHub](https://github.com/danlil240/smf-solver){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Tutoriel : dériver la dynamique d'un robot articulé sans calculer de jacobienne { #tutoriel-deriver-la-dynamique-dun-robot-articule-sans-calculer-de-jacobienne data-fav="2026/12/2026-12-24/#tutoriel-deriver-la-dynamique-dun-robot-articule-sans-calculer-de-jacobienne" }
+### Apprentissage par imitation ou programmation classique : le vrai coût d'un changement de série { #apprentissage-par-imitation-ou-programmation-classique-le-vrai-cout-dun-changement-de-serie data-fav="2026/12/2026-12-25/#apprentissage-par-imitation-ou-programmation-classique-le-vrai-cout-dun-changement-de-serie" }
 
-L'optimisation de trajectoire et l'identification de paramètres ont besoin des dérivées de la dynamique. Ce tutoriel montre comment les obtenir analytiquement en conservant la structure récursive des algorithmes (RNEA, ABA), pour un coût linéaire en nombre de corps. Il couvre aussi les contacts, les impacts et les paramètres inertiels. Pseudocode, exemple d'un bras plan à 3 articulations, extraits NumPy et bibliothèque open source Articulus (C++17, CUDA, bindings Python/PyTorch/JAX).
+Ce papier compare les deux approches sur deux séquences de 27 tâches de production en petites séries. L'imitation demande 63 % de temps opérateur en moins, mais immobilise la cellule 38 % plus longtemps, car elle attend la fin de l'entraînement. L'économie dépend donc de ce que fait l'opérateur pendant ce temps. S'il est occupé ailleurs, le coût baisse de 48 à 69 %. S'il attend, l'imitation coûte 7 % plus cher sur l'ensemble des 27 tâches. Les auteurs donnent des seuils de rentabilité qu'un industriel peut comparer à ses propres chiffres. C'est rare : un papier qui chiffre l'IL en conditions d'atelier plutôt qu'en taux de réussite.
 
-[arXiv](https://arxiv.org/abs/2612.38728){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.40286){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [recherche](themes/recherche.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Quand un LLM pilote un robot, que doit décider le programme seul ? { #quand-un-llm-pilote-un-robot-que-doit-decider-le-programme-seul data-fav="2026/12/2026-12-24/#quand-un-llm-pilote-un-robot-que-doit-decider-le-programme-seul" }
+### NeuROAM : un jeu de données SLAM multi-robots avec de vrais liens radio { #neuroam-un-jeu-de-donnees-slam-multi-robots-avec-de-vrais-liens-radio data-fav="2026/12/2026-12-25/#neuroam-un-jeu-de-donnees-slam-multi-robots-avec-de-vrais-liens-radio" }
 
-Robo-Pi est un « harness » minimal : le modèle écrit du Python dans un espace persistant, pendant qu'une boucle de commande lit les capteurs et corrige les ordres sans attendre la réponse suivante du modèle. Avant tout mouvement difficile à annuler, le programme vérifie les collisions du trajet prévu à partir des cartes de profondeur enregistrées. Sur 481 tâches du benchmark EFE, il égale le taux de réussite de Codex avec environ 49 % de tokens d'entrée en moins.
+Cinq robots différents ont enregistré en même temps 3,95 h et 12,7 km sur un campus : 14 étages, 28 trajets en ascenseur, des parcours extérieurs. Les données comprennent stéréo, LiDAR, IMU et statistiques des liens entre robots, toutes horodatées par une horloge commune disciplinée par GNSS. Sur ces parcours, aucun des huit SLAM mono-robot testés ne suit toutes les routes complètes de bout en bout. Les méthodes caméra décrochent dans le noir ou sur les surfaces sans texture, les méthodes LiDAR dans les couloirs géométriquement dégénérés.
 
-[arXiv](https://arxiv.org/abs/2612.38661){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.40204){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [spatial](themes/spatial.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### RoboTool : la cinématique calculée directement depuis la CAO dans FreeCAD { #robotool-la-cinematique-calculee-directement-depuis-la-cao-dans-freecad data-fav="2026/12/2026-12-24/#robotool-la-cinematique-calculee-directement-depuis-la-cao-dans-freecad" }
+### Thames : un pilote NPU libre pour le TI AM67A (BeagleY-AI) { #thames-un-pilote-npu-libre-pour-le-ti-am67a-beagley-ai data-fav="2026/12/2026-12-25/#thames-un-pilote-npu-libre-pour-le-ti-am67a-beagley-ai" }
 
-Bibliothèque de cinématique conçue pour la lisibilité : géométrie directe, jacobiennes vérifiées par différences finies, IK par moindres carrés amortis, détection des singularités. Elle est déjà intégrée à RobotCAD, et l'auteur explore le calcul directement depuis le modèle FreeCAD, sans passer par l'URDF, avec une intégration de Pinocchio.
+Tomeu Vizoso, déjà auteur des pilotes NPU libres pour Rockchip RK3588 et Amlogic, s'attaque aux deux DSP C7x (2 × 2 TOPS) du TI AM67A. Thames fournit tout en open source : pilote Mesa côté utilisateur, pilote noyau Linux et firmware. Il reprend la même pile que les autres SoC, avec LiteRT et le frontend Mesa Teflon. Premier modèle qui tourne : SSDLite MobileDet, en 15,8 ms par inférence sur un seul cœur DSP. On s'approche de NPU utilisables sans SDK propriétaire figé sur un vieux noyau.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/robotool-cad-native-robotics-kinematics-and-pinocchio-integration-in-freecad/61405){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : la pondération par l'inverse de la variance { #concept-du-jour-la-ponderation-par-linverse-de-la-variance data-fav="2026/12/2026-12-24/#concept-du-jour-la-ponderation-par-linverse-de-la-variance" }
+### 💡 Concept du jour : le graphe de dépendances d'actions (ADG) { #concept-du-jour-le-graphe-de-dependances-dactions-adg data-fav="2026/12/2026-12-25/#concept-du-jour-le-graphe-de-dependances-dactions-adg" }
 
-Quand deux mesures indépendantes estiment la même grandeur (ici la translation tirée de la géométrie et celle tirée du Doppler), on les combine en donnant à chacune un poids égal à 1/variance. La mesure la plus fiable pèse donc davantage, et la variance du résultat (1 / (1/σ₁² + 1/σ₂²)) est toujours plus petite que la meilleure des deux. C'est la forme la plus simple de fusion de capteurs : l'étape de mise à jour d'un filtre de Kalman fait exactement cela, mais en version matricielle.
+Quand un planificateur multi-robots produit un plan, l'exécuter « à l'horloge » est fragile : un robot qui prend 2 s de retard suffit à provoquer une collision. L'ADG (Action Dependency Graph) découpe le plan en actions, par exemple « le robot A traverse la case X », et ajoute une flèche chaque fois que deux robots passent au même endroit : B ne peut entrer en X qu'une fois A sorti. Chaque robot avance dès que ses dépendances sont satisfaites, à sa propre vitesse. L'ordre de passage du plan est conservé, sans exiger un timing parfait. C'est ce que fait la démo Open-RMF ci-dessus, et c'est ce qui la rend robuste aux retards et aux petits détours de Nav2.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -105,6 +105,13 @@ Quand deux mesures indépendantes estiment la même grandeur (ici la translation
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Jeudi 24 décembre 2026**](2026/12/2026-12-24.md) <span class="carte-meta">7 actus · 3 min</span>
+
+    - Un « gate » cmd_vel derrière Nav2 : le silence au repos le déclenche
+    - RoboChief : une base holonome rapide à base de composants courants
+    - Recalage de scans radar 4D avec l'effet Doppler
+    - *et 4 autres…*
 
 - [**Mercredi 23 décembre 2026**](2026/12/2026-12-23.md) <span class="carte-meta">6 actus · 3 min</span>
 
@@ -141,16 +148,9 @@ Quand deux mesures indépendantes estiment la même grandeur (ici la translation
     - gridbased_dmpc : coordination de flotte par A priorisé et MPC local, porté sur ROS 2 Jazzy
     - *et 4 autres…*
 
-- [**Vendredi 18 décembre 2026**](2026/12/2026-12-18.md) <span class="carte-meta">7 actus · 3 min</span>
-
-    - Les LiDAR des datasets publics « penchent » : une erreur de calibration mesurée grâce à…
-    - Micro LIO : un module 3D ToF + IMU open hardware au format caméra Raspberry Pi
-    - L'erreur de pose expliquée proprement : complexes, quaternions, quaternions duaux
-    - *et 4 autres…*
-
 </div>
 
-[Les 59 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 60 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

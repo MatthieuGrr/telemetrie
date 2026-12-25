@@ -8,12 +8,13 @@ search:
 
 # concept
 
-57 actus sur ce thème · [tous les thèmes](../tags.md)
+58 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [💡 Concept du jour : le graphe de dépendances d'actions (ADG)](../2026/12/2026-12-25.md#concept-du-jour-le-graphe-de-dependances-dactions-adg) <span class="carte-meta">25 déc.</span>
 - [💡 Concept du jour : la pondération par l'inverse de la variance](../2026/12/2026-12-24.md#concept-du-jour-la-ponderation-par-linverse-de-la-variance) <span class="carte-meta">24 déc.</span>
 - [Concept du jour : le modèle roofline](../2026/12/2026-12-23.md#concept-du-jour-le-modele-roofline) <span class="carte-meta">23 déc.</span>
 - [💡 Concept du jour : le jerk (à-coup)](../2026/12/2026-12-22.md#concept-du-jour-le-jerk-a-coup) <span class="carte-meta">22 déc.</span>

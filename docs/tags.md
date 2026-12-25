@@ -11,19 +11,19 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[robotique <small>187</small>](#robotique){ .tag } [embarqué <small>69</small>](#embarque){ .tag } [IA <small>60</small>](#ia){ .tag } [spatial <small>5</small>](#spatial){ .tag } [logiciel <small>56</small>](#logiciel){ .tag } [matériel <small>89</small>](#materiel){ .tag } [open source <small>30</small>](#open-source){ .tag } [sécurité <small>20</small>](#securite){ .tag } [recherche <small>34</small>](#recherche){ .tag } [concept <small>57</small>](#concept){ .tag } [tech <small>3</small>](#tech){ .tag }
+[robotique <small>191</small>](#robotique){ .tag } [embarqué <small>69</small>](#embarque){ .tag } [IA <small>62</small>](#ia){ .tag } [spatial <small>6</small>](#spatial){ .tag } [logiciel <small>58</small>](#logiciel){ .tag } [matériel <small>89</small>](#materiel){ .tag } [open source <small>31</small>](#open-source){ .tag } [sécurité <small>20</small>](#securite){ .tag } [recherche <small>35</small>](#recherche){ .tag } [concept <small>58</small>](#concept){ .tag } [tech <small>3</small>](#tech){ .tag }
 { .veille-tags }
 
 ## robotique { #robotique }
 
+- [Open-RMF nouvelle génération : 116 robots en sapin de Noël](2026/12/2026-12-25.md#open-rmf-nouvelle-generation-116-robots-en-sapin-de-noel) <span class="carte-meta">25 déc.</span>
+- [rost2 : la CLI ros2 réécrite en Rust](2026/12/2026-12-25.md#rost2-la-cli-ros2-reecrite-en-rust) <span class="carte-meta">25 déc.</span>
+- [smf : accélérer IPOPT pour la MPC sans licence HSL](2026/12/2026-12-25.md#smf-accelerer-ipopt-pour-la-mpc-sans-licence-hsl) <span class="carte-meta">25 déc.</span>
+- [NeuROAM : un jeu de données SLAM multi-robots avec de vrais liens radio](2026/12/2026-12-25.md#neuroam-un-jeu-de-donnees-slam-multi-robots-avec-de-vrais-liens-radio) <span class="carte-meta">25 déc.</span>
 - [Un « gate » cmd_vel derrière Nav2 : le silence au repos le déclenche](2026/12/2026-12-24.md#un-gate-cmdvel-derriere-nav2-le-silence-au-repos-le-declenche) <span class="carte-meta">24 déc.</span>
 - [RoboChief : une base holonome rapide à base de composants courants](2026/12/2026-12-24.md#robochief-une-base-holonome-rapide-a-base-de-composants-courants) <span class="carte-meta">24 déc.</span>
-- [Tutoriel : dériver la dynamique d'un robot articulé sans calculer de jacobienne](2026/12/2026-12-24.md#tutoriel-deriver-la-dynamique-dun-robot-articule-sans-calculer-de-jacobienne) <span class="carte-meta">24 déc.</span>
-- [Quand un LLM pilote un robot, que doit décider le programme seul ?](2026/12/2026-12-24.md#quand-un-llm-pilote-un-robot-que-doit-decider-le-programme-seul) <span class="carte-meta">24 déc.</span>
-- [RoboTool : la cinématique calculée directement depuis la CAO dans FreeCAD](2026/12/2026-12-24.md#robotool-la-cinematique-calculee-directement-depuis-la-cao-dans-freecad) <span class="carte-meta">24 déc.</span>
-- [coreography : épingler des nœuds ROS 2 sur des cœurs CPU sans perdre l'intra-process](2026/12/2026-12-23.md#coreography-epingler-des-nuds-ros-2-sur-des-curs-cpu-sans-perdre-lintra-process) <span class="carte-meta">23 déc.</span>
 
-[Les 187 actus « robotique » →](themes/robotique.md){ .lien-suite }
+[Les 191 actus « robotique » →](themes/robotique.md){ .lien-suite }
 
 ## embarqué { #embarque }
 
@@ -38,35 +38,36 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## IA { #ia }
 
+- [Apprentissage par imitation ou programmation classique : le vrai coût d'un changement de série](2026/12/2026-12-25.md#apprentissage-par-imitation-ou-programmation-classique-le-vrai-cout-dun-changement-de-serie) <span class="carte-meta">25 déc.</span>
+- [Thames : un pilote NPU libre pour le TI AM67A (BeagleY-AI)](2026/12/2026-12-25.md#thames-un-pilote-npu-libre-pour-le-ti-am67a-beagley-ai) <span class="carte-meta">25 déc.</span>
 - [Quand un LLM pilote un robot, que doit décider le programme seul ?](2026/12/2026-12-24.md#quand-un-llm-pilote-un-robot-que-doit-decider-le-programme-seul) <span class="carte-meta">24 déc.</span>
 - [Raspberry Pi 5 : 2 cœurs vont plus vite que 4 pour générer du texte avec un LLM](2026/12/2026-12-23.md#raspberry-pi-5-2-curs-vont-plus-vite-que-4-pour-generer-du-texte-avec-un-llm) <span class="carte-meta">23 déc.</span>
 - [Robots pilotés par LLM : le refus se dégrade dès que l'image se brouille](2026/12/2026-12-21.md#robots-pilotes-par-llm-le-refus-se-degrade-des-que-limage-se-brouille) <span class="carte-meta">21 déc.</span>
 - [REPEAT : des bancs de manipulation qui se remettent en place tout seuls](2026/12/2026-12-21.md#repeat-des-bancs-de-manipulation-qui-se-remettent-en-place-tout-seuls) <span class="carte-meta">21 déc.</span>
-- [SCALPEL : corriger une politique robot sans tout re-tester](2026/12/2026-12-16.md#scalpel-corriger-une-politique-robot-sans-tout-re-tester) <span class="carte-meta">16 déc.</span>
-- [Une carte Orange Pi 4 Pro comme accélérateur IA en réseau](2026/12/2026-12-15.md#une-carte-orange-pi-4-pro-comme-accelerateur-ia-en-reseau) <span class="carte-meta">15 déc.</span>
 
-[Les 60 actus « IA » →](themes/ia.md){ .lien-suite }
+[Les 62 actus « IA » →](themes/ia.md){ .lien-suite }
 
 ## spatial { #spatial }
 
+- [NeuROAM : un jeu de données SLAM multi-robots avec de vrais liens radio](2026/12/2026-12-25.md#neuroam-un-jeu-de-donnees-slam-multi-robots-avec-de-vrais-liens-radio) <span class="carte-meta">25 déc.</span>
 - [AstroNav Nano : un ordinateur de vol RP2350 de 16 × 13,6 mm pour micro-fusées](2026/12/2026-12-19.md#astronav-nano-un-ordinateur-de-vol-rp2350-de-16-136-mm-pour-micro-fusees) <span class="carte-meta">19 déc.</span>
 - [SpokeSLAM : naviguer sans GNSS avec le radar de bord d'un navire](2026/12/2026-12-17.md#spokeslam-naviguer-sans-gnss-avec-le-radar-de-bord-dun-navire) <span class="carte-meta">17 déc.</span>
 - [GeoShake T1 Pro : un sismographe autonome sur ESP32-P4](2026/12/2026-12-15.md#geoshake-t1-pro-un-sismographe-autonome-sur-esp32-p4) <span class="carte-meta">15 déc.</span>
 - [MOLA cloud : une carte LiDAR à partir d'un rosbag, dans le navigateur](2026/11/2026-11-24.md#mola-cloud-une-carte-lidar-a-partir-dun-rosbag-dans-le-navigateur) <span class="carte-meta">24 nov.</span>
 - [🔌 Embarqué & tech](2026/11/2026-11-22.md#embarque-tech) <span class="carte-meta">22 nov.</span>
 
-[Les 5 actus « spatial » →](themes/spatial.md){ .lien-suite }
+[Les 6 actus « spatial » →](themes/spatial.md){ .lien-suite }
 
 ## logiciel { #logiciel }
 
+- [rost2 : la CLI ros2 réécrite en Rust](2026/12/2026-12-25.md#rost2-la-cli-ros2-reecrite-en-rust) <span class="carte-meta">25 déc.</span>
+- [Thames : un pilote NPU libre pour le TI AM67A (BeagleY-AI)](2026/12/2026-12-25.md#thames-un-pilote-npu-libre-pour-le-ti-am67a-beagley-ai) <span class="carte-meta">25 déc.</span>
 - [Tutoriel : dériver la dynamique d'un robot articulé sans calculer de jacobienne](2026/12/2026-12-24.md#tutoriel-deriver-la-dynamique-dun-robot-articule-sans-calculer-de-jacobienne) <span class="carte-meta">24 déc.</span>
 - [CMRX : un RTOS qui isole automatiquement chaque pilote via la MPU](2026/12/2026-12-23.md#cmrx-un-rtos-qui-isole-automatiquement-chaque-pilote-via-la-mpu) <span class="carte-meta">23 déc.</span>
 - [Buildfarm ROS 2 / Gazebo : le bilan 2026](2026/12/2026-12-23.md#buildfarm-ros-2-gazebo-le-bilan-2026) <span class="carte-meta">23 déc.</span>
 - [Linux 7.4 est sorti, probable prochain noyau LTS](2026/12/2026-12-22.md#linux-74-est-sorti-probable-prochain-noyau-lts) <span class="carte-meta">22 déc.</span>
-- [Pixel Pump 2 : pick-and-place manuel open source, guidé par logiciel](2026/12/2026-12-20.md#pixel-pump-2-pick-and-place-manuel-open-source-guide-par-logiciel) <span class="carte-meta">20 déc.</span>
-- [NXP MCX N T : secure boot hybride classique + post-quantique](2026/12/2026-12-18.md#nxp-mcx-n-t-secure-boot-hybride-classique-post-quantique) <span class="carte-meta">18 déc.</span>
 
-[Les 56 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
+[Les 58 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
 
 ## matériel { #materiel }
 
@@ -81,14 +82,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## open source { #open-source }
 
+- [smf : accélérer IPOPT pour la MPC sans licence HSL](2026/12/2026-12-25.md#smf-accelerer-ipopt-pour-la-mpc-sans-licence-hsl) <span class="carte-meta">25 déc.</span>
 - [Nav2 annonce « but atteint » alors que le robot est bloqué](2026/12/2026-12-23.md#nav2-annonce-but-atteint-alors-que-le-robot-est-bloque) <span class="carte-meta">23 déc.</span>
 - [vegam : des trajectoires MoveIt 2 limitées en jerk](2026/12/2026-12-22.md#vegam-des-trajectoires-moveit-2-limitees-en-jerk) <span class="carte-meta">22 déc.</span>
 - [snapshots.ros.org : un incident qui casse des builds en production](2026/12/2026-12-22.md#snapshotsrosorg-un-incident-qui-casse-des-builds-en-production) <span class="carte-meta">22 déc.</span>
 - [Pixel Pump 2 : pick-and-place manuel open source, guidé par logiciel](2026/12/2026-12-20.md#pixel-pump-2-pick-and-place-manuel-open-source-guide-par-logiciel) <span class="carte-meta">20 déc.</span>
 - [Trois interblocages trouvés en laissant tourner une simulation d'entrepôt 20 minutes](2026/12/2026-12-19.md#trois-interblocages-trouves-en-laissant-tourner-une-simulation-dentrepot-20-minutes) <span class="carte-meta">19 déc.</span>
-- [gridbased_dmpc : coordination de flotte par A priorisé et MPC local, porté sur ROS 2 Jazzy](2026/12/2026-12-19.md#gridbaseddmpc-coordination-de-flotte-par-a-priorise-et-mpc-local-porte-sur-ros-2-jazzy) <span class="carte-meta">19 déc.</span>
 
-[Les 30 actus « open source » →](themes/open-source.md){ .lien-suite }
+[Les 31 actus « open source » →](themes/open-source.md){ .lien-suite }
 
 ## sécurité { #securite }
 
@@ -103,25 +104,25 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## recherche { #recherche }
 
+- [Apprentissage par imitation ou programmation classique : le vrai coût d'un changement de série](2026/12/2026-12-25.md#apprentissage-par-imitation-ou-programmation-classique-le-vrai-cout-dun-changement-de-serie) <span class="carte-meta">25 déc.</span>
 - [Recalage de scans radar 4D avec l'effet Doppler](2026/12/2026-12-24.md#recalage-de-scans-radar-4d-avec-leffet-doppler) <span class="carte-meta">24 déc.</span>
 - [Conduite autonome : les métriques en boucle ouverte ne prédisent pas la robustesse](2026/12/2026-12-21.md#conduite-autonome-les-metriques-en-boucle-ouverte-ne-predisent-pas-la-robustesse) <span class="carte-meta">21 déc.</span>
 - [L'erreur de pose expliquée proprement : complexes, quaternions, quaternions duaux](2026/12/2026-12-18.md#lerreur-de-pose-expliquee-proprement-complexes-quaternions-quaternions-duaux) <span class="carte-meta">18 déc.</span>
 - [Nav2 face à un VLM quand la carte est fausse](2026/12/2026-12-18.md#nav2-face-a-un-vlm-quand-la-carte-est-fausse) <span class="carte-meta">18 déc.</span>
 - [Commande en couple calculé sans capteur de couple](2026/12/2026-12-16.md#commande-en-couple-calcule-sans-capteur-de-couple) <span class="carte-meta">16 déc.</span>
-- [📉 Un réseau de neurones dans un EKF : un résultat négatif bien mené](2026/12/2026-12-14.md#un-reseau-de-neurones-dans-un-ekf-un-resultat-negatif-bien-mene) <span class="carte-meta">14 déc.</span>
 
-[Les 34 actus « recherche » →](themes/recherche.md){ .lien-suite }
+[Les 35 actus « recherche » →](themes/recherche.md){ .lien-suite }
 
 ## concept { #concept }
 
+- [💡 Concept du jour : le graphe de dépendances d'actions (ADG)](2026/12/2026-12-25.md#concept-du-jour-le-graphe-de-dependances-dactions-adg) <span class="carte-meta">25 déc.</span>
 - [💡 Concept du jour : la pondération par l'inverse de la variance](2026/12/2026-12-24.md#concept-du-jour-la-ponderation-par-linverse-de-la-variance) <span class="carte-meta">24 déc.</span>
 - [Concept du jour : le modèle roofline](2026/12/2026-12-23.md#concept-du-jour-le-modele-roofline) <span class="carte-meta">23 déc.</span>
 - [💡 Concept du jour : le jerk (à-coup)](2026/12/2026-12-22.md#concept-du-jour-le-jerk-a-coup) <span class="carte-meta">22 déc.</span>
 - [💡 Concept du jour : l'évaluation en boucle ouverte vs en boucle fermée](2026/12/2026-12-21.md#concept-du-jour-levaluation-en-boucle-ouverte-vs-en-boucle-fermee) <span class="carte-meta">21 déc.</span>
 - [Concept du jour : l'index IVF (Inverted File) en recherche vectorielle](2026/12/2026-12-20.md#concept-du-jour-lindex-ivf-inverted-file-en-recherche-vectorielle) <span class="carte-meta">20 déc.</span>
-- [💡 Concept du jour : la TDoA (différence de temps d'arrivée)](2026/12/2026-12-19.md#concept-du-jour-la-tdoa-difference-de-temps-darrivee) <span class="carte-meta">19 déc.</span>
 
-[Les 57 actus « concept » →](themes/concept.md){ .lien-suite }
+[Les 58 actus « concept » →](themes/concept.md){ .lien-suite }
 
 ## tech { #tech }
 

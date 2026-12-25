@@ -8,12 +8,16 @@ search:
 
 # robotique
 
-187 actus sur ce thème · [tous les thèmes](../tags.md)
+191 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Open-RMF nouvelle génération : 116 robots en sapin de Noël](../2026/12/2026-12-25.md#open-rmf-nouvelle-generation-116-robots-en-sapin-de-noel) <span class="carte-meta">25 déc.</span>
+- [rost2 : la CLI ros2 réécrite en Rust](../2026/12/2026-12-25.md#rost2-la-cli-ros2-reecrite-en-rust) <span class="carte-meta">25 déc.</span>
+- [smf : accélérer IPOPT pour la MPC sans licence HSL](../2026/12/2026-12-25.md#smf-accelerer-ipopt-pour-la-mpc-sans-licence-hsl) <span class="carte-meta">25 déc.</span>
+- [NeuROAM : un jeu de données SLAM multi-robots avec de vrais liens radio](../2026/12/2026-12-25.md#neuroam-un-jeu-de-donnees-slam-multi-robots-avec-de-vrais-liens-radio) <span class="carte-meta">25 déc.</span>
 - [Un « gate » cmd_vel derrière Nav2 : le silence au repos le déclenche](../2026/12/2026-12-24.md#un-gate-cmdvel-derriere-nav2-le-silence-au-repos-le-declenche) <span class="carte-meta">24 déc.</span>
 - [RoboChief : une base holonome rapide à base de composants courants](../2026/12/2026-12-24.md#robochief-une-base-holonome-rapide-a-base-de-composants-courants) <span class="carte-meta">24 déc.</span>
 - [Tutoriel : dériver la dynamique d'un robot articulé sans calculer de jacobienne](../2026/12/2026-12-24.md#tutoriel-deriver-la-dynamique-dun-robot-articule-sans-calculer-de-jacobienne) <span class="carte-meta">24 déc.</span>

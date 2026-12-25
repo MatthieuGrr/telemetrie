@@ -8,12 +8,14 @@ search:
 
 # logiciel
 
-56 actus sur ce thème · [tous les thèmes](../tags.md)
+58 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [rost2 : la CLI ros2 réécrite en Rust](../2026/12/2026-12-25.md#rost2-la-cli-ros2-reecrite-en-rust) <span class="carte-meta">25 déc.</span>
+- [Thames : un pilote NPU libre pour le TI AM67A (BeagleY-AI)](../2026/12/2026-12-25.md#thames-un-pilote-npu-libre-pour-le-ti-am67a-beagley-ai) <span class="carte-meta">25 déc.</span>
 - [Tutoriel : dériver la dynamique d'un robot articulé sans calculer de jacobienne](../2026/12/2026-12-24.md#tutoriel-deriver-la-dynamique-dun-robot-articule-sans-calculer-de-jacobienne) <span class="carte-meta">24 déc.</span>
 - [CMRX : un RTOS qui isole automatiquement chaque pilote via la MPU](../2026/12/2026-12-23.md#cmrx-un-rtos-qui-isole-automatiquement-chaque-pilote-via-la-mpu) <span class="carte-meta">23 déc.</span>
 - [Buildfarm ROS 2 / Gazebo : le bilan 2026](../2026/12/2026-12-23.md#buildfarm-ros-2-gazebo-le-bilan-2026) <span class="carte-meta">23 déc.</span>

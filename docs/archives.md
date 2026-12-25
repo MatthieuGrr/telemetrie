@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-59 veilles et 364 actus, de la plus récente à la plus ancienne.
+60 veilles et 371 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Vendredi 25 décembre 2026**](2026/12/2026-12-25.md) <span class="carte-meta">7 actus</span>  
+Open-RMF nouvelle génération : 116 robots en sapin de Noël · rost2 : la CLI ros2 réécrite en Rust · smf : accélérer IPOPT pour la MPC sans licence HSL · Apprentissage par imitation ou programmation classique : le vrai… · NeuROAM : un jeu de données SLAM multi-robots avec de vrais liens… · Thames : un pilote NPU libre pour le TI AM67A (BeagleY-AI)
 
 [**Jeudi 24 décembre 2026**](2026/12/2026-12-24.md) <span class="carte-meta">7 actus</span>  
 Un « gate » cmd_vel derrière Nav2 : le silence au repos le déclenche · RoboChief : une base holonome rapide à base de composants courants · Recalage de scans radar 4D avec l'effet Doppler · Tutoriel : dériver la dynamique d'un robot articulé sans calculer de… · Quand un LLM pilote un robot, que doit décider le programme seul ? · RoboTool : la cinématique calculée directement depuis la CAO dans…
