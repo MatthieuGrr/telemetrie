@@ -8,12 +8,13 @@ search:
 
 # embarqué
 
-69 actus sur ce thème · [tous les thèmes](../tags.md)
+70 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [L'ESP32-S31 arrive sur des cartes de dev](../2026/12/2026-12-26.md#lesp32-s31-arrive-sur-des-cartes-de-dev) <span class="carte-meta">26 déc.</span>
 - [CMRX : un RTOS qui isole automatiquement chaque pilote via la MPU](../2026/12/2026-12-23.md#cmrx-un-rtos-qui-isole-automatiquement-chaque-pilote-via-la-mpu) <span class="carte-meta">23 déc.</span>
 - [Raspberry Pi 5 : 2 cœurs vont plus vite que 4 pour générer du texte avec un LLM](../2026/12/2026-12-23.md#raspberry-pi-5-2-curs-vont-plus-vite-que-4-pour-generer-du-texte-avec-un-llm) <span class="carte-meta">23 déc.</span>
 - [reComputer J6015 : Jetson Thor T5000 en boîtier compact](../2026/12/2026-12-22.md#recomputer-j6015-jetson-thor-t5000-en-boitier-compact) <span class="carte-meta">22 déc.</span>

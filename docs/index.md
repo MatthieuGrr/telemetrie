@@ -15,87 +15,76 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-25.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-26.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Vendredi 25 décembre 2026](2026/12/2026-12-25.md) { .jour }
+## [Samedi 26 décembre 2026](2026/12/2026-12-26.md) { .jour }
 
-**7 actus** · 4 min de lecture
+**6 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Open-RMF nouvelle génération : 116 robots en sapin de Noël { #open-rmf-nouvelle-generation-116-robots-en-sapin-de-noel data-fav="2026/12/2026-12-25/#open-rmf-nouvelle-generation-116-robots-en-sapin-de-noel" }
+### Open-RMF : un mémoire pour faire cohabiter robots sur rails et robots libres { #open-rmf-un-memoire-pour-faire-cohabiter-robots-sur-rails-et-robots-libres data-fav="2026/12/2026-12-26/#open-rmf-un-memoire-pour-faire-cohabiter-robots-sur-rails-et-robots-libres" }
 
-L'équipe Open-RMF a montré l'état de son prototype de gestion de trafic multi-robots : 116 robots simulés forment un sapin, et 100 robots échangent leurs places face à face. Toute la communication passe par ROS 2 Lyrical sur rmw_zenoh, et chaque robot a ses propres topics de commande. Les plans sont calculés avec PiBT, puis transformés en graphe de dépendances d'actions. L'exécuteur en déduit des « zones sûres » de Voronoï par robot, injectées dans la global_costmap de Nav2 : chaque robot garde ainsi de la marge pour contourner un obstacle imprévu sans casser le plan global. C'est un prototype sans garantie d'API, et l'équipe recommande de garder l'Open-RMF actuel en production.
+Un étudiant en master propose d'étendre le prototype « next-gen » d'Open-RMF pour gérer des flottes hybrides : certains robots suivent des chemins fixes déclarés, d'autres sont replanifiés librement par un planificateur MAPF (PIBT), le tout sous un gestionnaire de trafic unique qui tranche la priorité selon le retard, l'attente ou l'énergie, en évitant les interblocages. Il a lu le code de près : l'interface `~/destination/path` existe, mais le serveur de chemins ne l'exploite pas encore, et PIBT est appelé avec une liste vide de « trajectoires externes ». Le fil vaut le détour pour ses questions de conception (où placer les décisions de priorité, comment distinguer un robot qui peut s'arrêter d'un robot non pilotable), et l'évaluation est prévue sur trois robots Nav2 réels avec résultats publiés.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/happy-holidays-from-open-rmf-next-gen-prototype-demos/61407){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/hybrid-fleets-on-next-gen-open-rmf-combining-fixed-path-and-mapf-planned-robots-masters-thesis/61454){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### rost2 : la CLI ros2 réécrite en Rust { #rost2-la-cli-ros2-reecrite-en-rust data-fav="2026/12/2026-12-25/#rost2-la-cli-ros2-reecrite-en-rust" }
+### ai-path : un cursus robotique « des premiers principes », sous licence MIT { #ai-path-un-cursus-robotique-des-premiers-principes-sous-licence-mit data-fav="2026/12/2026-12-26/#ai-path-un-cursus-robotique-des-premiers-principes-sous-licence-mit" }
 
-rost2 reprend les 20 commandes de `ros2` (Lyrical) dans un seul binaire, sans Python : `topic list` passe de 0,52 s à 0,006 s. La commande `rost2 diagnose` observe le graphe quelques secondes et pointe les erreurs classiques, par exemple un publisher BEST_EFFORT face à un subscriber RELIABLE. Un serveur MCP en lecture seule ouvre ces diagnostics à un agent IA. Sur 12 pannes créées par l'auteur sur un robot simulé, l'agent trouve la cause en 26 s en général, contre 79 s avec la CLI d'origine. La comparaison avec `ros2` (2 889 vérifications) a aussi fait apparaître des bugs dans l'outil officiel. Version 0.1 : les launch files Python qui importent rclpy ne fonctionnent pas encore.
+Un dépôt qui organise les fondations de l'autonomie : algèbre linéaire, groupes de Lie SO(3)/SE(3), Gauss-Newton/Levenberg-Marquardt, localité de cache, DDS, C++ moderne, SLAM (VIO, graphes de facteurs), EKF/UKF, préintégration IMU, LQR/MPC. Les modules terminés vont plus loin qu'une liste de liens : dérivations écrites, preuves manuscrites, figures reproductibles et code Python/C++ testé qui vérifie les formules, plus des cours gratuits choisis (Stachniss, MIT OCW, Strang). Le projet est encore incomplet, mais c'est une bonne trame pour s'autoformer.
 
-[GitHub](https://github.com/NelsenEW/rost2){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[GitHub](https://github.com/emrealtindag/ai-path){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### smf : accélérer IPOPT pour la MPC sans licence HSL { #smf-accelerer-ipopt-pour-la-mpc-sans-licence-hsl data-fav="2026/12/2026-12-25/#smf-accelerer-ipopt-pour-la-mpc-sans-licence-hsl" }
+### rmw_zenoh 0.14.3 { #rmwzenoh-0143 data-fav="2026/12/2026-12-26/#rmwzenoh-0143" }
 
-Avec CasADi + IPOPT, une grande partie du temps de calcul d'une MPC ou d'une optimisation de trajectoire part dans la résolution de systèmes linéaires creux. smf est un solveur libre (MIT, `pip install smf-solver`) qui remplace MUMPS sans toucher au modèle. Sur l'exemple fourni (un drone qui évite 20 obstacles, 1 000 pas de temps), il faut 9,0 s au lieu de 13,5 s. Lors d'une replanification, smf réutilise l'analyse de structure du calcul précédent. Il tourne aussi sur ARM.
+Nouvelle version de maintenance (23/12) de la couche middleware Zenoh pour ROS 2, en parallèle d'une 0.10.10 pour les branches plus anciennes.
 
-[GitHub](https://github.com/danlil240/smf-solver){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
+[GitHub](https://github.com/ros2/rmw_zenoh/releases/tag/0.14.3){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Apprentissage par imitation ou programmation classique : le vrai coût d'un changement de série { #apprentissage-par-imitation-ou-programmation-classique-le-vrai-cout-dun-changement-de-serie data-fav="2026/12/2026-12-25/#apprentissage-par-imitation-ou-programmation-classique-le-vrai-cout-dun-changement-de-serie" }
+### L'ESP32-S31 arrive sur des cartes de dev { #lesp32-s31-arrive-sur-des-cartes-de-dev data-fav="2026/12/2026-12-26/#lesp32-s31-arrive-sur-des-cartes-de-dev" }
 
-Ce papier compare les deux approches sur deux séquences de 27 tâches de production en petites séries. L'imitation demande 63 % de temps opérateur en moins, mais immobilise la cellule 38 % plus longtemps, car elle attend la fin de l'entraînement. L'économie dépend donc de ce que fait l'opérateur pendant ce temps. S'il est occupé ailleurs, le coût baisse de 48 à 69 %. S'il attend, l'imitation coûte 7 % plus cher sur l'ensemble des 27 tâches. Les auteurs donnent des seuils de rentabilité qu'un industriel peut comparer à ses propres chiffres. C'est rare : un papier qui chiffre l'IL en conditions d'atelier plutôt qu'en taux de réussite.
+Le nouveau SoC d'Espressif (cœur RISC-V à 320 MHz avec FPU et SIMD, plus un cœur basse consommation, Wi-Fi 6, Bluetooth 5.4 Classic + LE Audio, 802.15.4 pour Thread/Zigbee) apparaît sur une carte au format Feather d'UnexpectedMaker : 16 Mo de PSRAM, 16 Mo de flash, jauge de batterie MAX17048, sélection d'antenne par logiciel. Elle supporte CircuitPython, Arduino et ESP-IDF. Le même jour sortait le DeskNob de VIEWE, un bouton rotatif à écran rond basé sur la même puce, signe que l'écosystème démarre.
 
-[arXiv](https://arxiv.org/abs/2612.40286){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [recherche](themes/recherche.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### NeuROAM : un jeu de données SLAM multi-robots avec de vrais liens radio { #neuroam-un-jeu-de-donnees-slam-multi-robots-avec-de-vrais-liens-radio data-fav="2026/12/2026-12-25/#neuroam-un-jeu-de-donnees-slam-multi-robots-avec-de-vrais-liens-radio" }
+### CIX P1 : la communauté relance une puce Arm qu'on disait abandonnée { #cix-p1-la-communaute-relance-une-puce-arm-quon-disait-abandonnee data-fav="2026/12/2026-12-26/#cix-p1-la-communaute-relance-une-puce-arm-quon-disait-abandonnee" }
 
-Cinq robots différents ont enregistré en même temps 3,95 h et 12,7 km sur un campus : 14 étages, 28 trajets en ascenseur, des parcours extérieurs. Les données comprennent stéréo, LiDAR, IMU et statistiques des liens entre robots, toutes horodatées par une horloge commune disciplinée par GNSS. Sur ces parcours, aucun des huit SLAM mono-robot testés ne suit toutes les routes complètes de bout en bout. Les méthodes caméra décrochent dans le noir ou sur les surfaces sans texture, les méthodes LiDAR dans les couloirs géométriquement dégénérés.
+Le SoC 12 cœurs Armv9 (Orion O6/O6N, Orange Pi 6) souffrait d'un support logiciel décevant. Un développeur a monté une image Linux 7.3 quasi mainline (86 correctifs CIX, 15 d'Armbian) : avec un correctif Mali, llama.cpp en Vulkan devient plus rapide sur le GPU que sur le CPU pour le traitement du prompt, et le décodage/encodage vidéo matériel gagne de 10 à 36 % en 1080p. Une leçon classique : sur ces SBC, le matériel compte moins que la maturité des pilotes.
 
-[arXiv](https://arxiv.org/abs/2612.40204){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [spatial](themes/spatial.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### Thames : un pilote NPU libre pour le TI AM67A (BeagleY-AI) { #thames-un-pilote-npu-libre-pour-le-ti-am67a-beagley-ai data-fav="2026/12/2026-12-25/#thames-un-pilote-npu-libre-pour-le-ti-am67a-beagley-ai" }
-
-Tomeu Vizoso, déjà auteur des pilotes NPU libres pour Rockchip RK3588 et Amlogic, s'attaque aux deux DSP C7x (2 × 2 TOPS) du TI AM67A. Thames fournit tout en open source : pilote Mesa côté utilisateur, pilote noyau Linux et firmware. Il reprend la même pile que les autres SoC, avec LiteRT et le frontend Mesa Teflon. Premier modèle qui tourne : SSDLite MobileDet, en 15,8 ms par inférence sur un seul cœur DSP. On s'approche de NPU utilisables sans SDK propriétaire figé sur un vieux noyau.
-
-[CNX Software](https://www.cnx-software.com/2026/12/24/beagley-ai-ti-am67a-sbc-gains-thames-open-source-npu-driver/){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/24/cix-p1-soc-gets-faster-llm-inference-improved-hardware-video-decoding-encoding-performance/){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : le graphe de dépendances d'actions (ADG) { #concept-du-jour-le-graphe-de-dependances-dactions-adg data-fav="2026/12/2026-12-25/#concept-du-jour-le-graphe-de-dependances-dactions-adg" }
+### 💡 Concept du jour : le MAPF (Multi-Agent Path Finding) { #concept-du-jour-le-mapf-multi-agent-path-finding data-fav="2026/12/2026-12-26/#concept-du-jour-le-mapf-multi-agent-path-finding" }
 
-Quand un planificateur multi-robots produit un plan, l'exécuter « à l'horloge » est fragile : un robot qui prend 2 s de retard suffit à provoquer une collision. L'ADG (Action Dependency Graph) découpe le plan en actions, par exemple « le robot A traverse la case X », et ajoute une flèche chaque fois que deux robots passent au même endroit : B ne peut entrer en X qu'une fois A sorti. Chaque robot avance dès que ses dépendances sont satisfaites, à sa propre vitesse. L'ordre de passage du plan est conservé, sans exiger un timing parfait. C'est ce que fait la démo Open-RMF ci-dessus, et c'est ce qui la rend robuste aux retards et aux petits détours de Nav2.
+Le MAPF consiste à calculer simultanément les chemins de N robots sur un graphe partagé (souvent une grille ou un réseau de voies) pour qu'aucun ne se trouve au même nœud, ou ne traverse la même arête, au même instant. Planifier chaque robot seul puis « réparer » les conflits marche mal dès que la densité monte : on obtient des interblocages. Les solveurs optimaux (CBS, Conflict-Based Search) deviennent vite trop coûteux. Des méthodes rapides comme PIBT (Priority Inheritance with Backtracking) choisissent donc le mouvement de chaque robot pas à pas, selon des priorités : un robot bloqué « prête » sa priorité à celui qui le gêne pour le faire dégager. On perd l'optimalité, mais le calcul se fait en temps réel pour des centaines de robots.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -105,6 +94,13 @@ Quand un planificateur multi-robots produit un plan, l'exécuter « à l'horloge
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Vendredi 25 décembre 2026**](2026/12/2026-12-25.md) <span class="carte-meta">7 actus · 4 min</span>
+
+    - Open-RMF nouvelle génération : 116 robots en sapin de Noël
+    - rost2 : la CLI ros2 réécrite en Rust
+    - smf : accélérer IPOPT pour la MPC sans licence HSL
+    - *et 4 autres…*
 
 - [**Jeudi 24 décembre 2026**](2026/12/2026-12-24.md) <span class="carte-meta">7 actus · 3 min</span>
 
@@ -141,16 +137,9 @@ Quand un planificateur multi-robots produit un plan, l'exécuter « à l'horloge
     - LILYGO T-CAN485 C5 : ESP32-C5 avec CAN, RS485 et Ethernet
     - *et 2 autres…*
 
-- [**Samedi 19 décembre 2026**](2026/12/2026-12-19.md) <span class="carte-meta">7 actus · 3 min</span>
-
-    - rqt_bag revit : index MCAP, mémoire maîtrisée, recherche quasi instantanée
-    - Trois interblocages trouvés en laissant tourner une simulation d'entrepôt 20 minutes
-    - gridbased_dmpc : coordination de flotte par A priorisé et MPC local, porté sur ROS 2 Jazzy
-    - *et 4 autres…*
-
 </div>
 
-[Les 60 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 61 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

@@ -8,12 +8,14 @@ search:
 
 # logiciel
 
-58 actus sur ce thème · [tous les thèmes](../tags.md)
+60 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [ai-path : un cursus robotique « des premiers principes », sous licence MIT](../2026/12/2026-12-26.md#ai-path-un-cursus-robotique-des-premiers-principes-sous-licence-mit) <span class="carte-meta">26 déc.</span>
+- [CIX P1 : la communauté relance une puce Arm qu'on disait abandonnée](../2026/12/2026-12-26.md#cix-p1-la-communaute-relance-une-puce-arm-quon-disait-abandonnee) <span class="carte-meta">26 déc.</span>
 - [rost2 : la CLI ros2 réécrite en Rust](../2026/12/2026-12-25.md#rost2-la-cli-ros2-reecrite-en-rust) <span class="carte-meta">25 déc.</span>
 - [Thames : un pilote NPU libre pour le TI AM67A (BeagleY-AI)](../2026/12/2026-12-25.md#thames-un-pilote-npu-libre-pour-le-ti-am67a-beagley-ai) <span class="carte-meta">25 déc.</span>
 - [Tutoriel : dériver la dynamique d'un robot articulé sans calculer de jacobienne](../2026/12/2026-12-24.md#tutoriel-deriver-la-dynamique-dun-robot-articule-sans-calculer-de-jacobienne) <span class="carte-meta">24 déc.</span>

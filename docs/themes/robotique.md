@@ -8,12 +8,15 @@ search:
 
 # robotique
 
-191 actus sur ce thème · [tous les thèmes](../tags.md)
+194 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Open-RMF : un mémoire pour faire cohabiter robots sur rails et robots libres](../2026/12/2026-12-26.md#open-rmf-un-memoire-pour-faire-cohabiter-robots-sur-rails-et-robots-libres) <span class="carte-meta">26 déc.</span>
+- [ai-path : un cursus robotique « des premiers principes », sous licence MIT](../2026/12/2026-12-26.md#ai-path-un-cursus-robotique-des-premiers-principes-sous-licence-mit) <span class="carte-meta">26 déc.</span>
+- [rmw_zenoh 0.14.3](../2026/12/2026-12-26.md#rmwzenoh-0143) <span class="carte-meta">26 déc.</span>
 - [Open-RMF nouvelle génération : 116 robots en sapin de Noël](../2026/12/2026-12-25.md#open-rmf-nouvelle-generation-116-robots-en-sapin-de-noel) <span class="carte-meta">25 déc.</span>
 - [rost2 : la CLI ros2 réécrite en Rust](../2026/12/2026-12-25.md#rost2-la-cli-ros2-reecrite-en-rust) <span class="carte-meta">25 déc.</span>
 - [smf : accélérer IPOPT pour la MPC sans licence HSL](../2026/12/2026-12-25.md#smf-accelerer-ipopt-pour-la-mpc-sans-licence-hsl) <span class="carte-meta">25 déc.</span>

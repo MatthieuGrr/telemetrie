@@ -8,12 +8,14 @@ search:
 
 # matériel
 
-89 actus sur ce thème · [tous les thèmes](../tags.md)
+91 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [L'ESP32-S31 arrive sur des cartes de dev](../2026/12/2026-12-26.md#lesp32-s31-arrive-sur-des-cartes-de-dev) <span class="carte-meta">26 déc.</span>
+- [CIX P1 : la communauté relance une puce Arm qu'on disait abandonnée](../2026/12/2026-12-26.md#cix-p1-la-communaute-relance-une-puce-arm-quon-disait-abandonnee) <span class="carte-meta">26 déc.</span>
 - [RoboChief : une base holonome rapide à base de composants courants](../2026/12/2026-12-24.md#robochief-une-base-holonome-rapide-a-base-de-composants-courants) <span class="carte-meta">24 déc.</span>
 - [coreography : épingler des nœuds ROS 2 sur des cœurs CPU sans perdre l'intra-process](../2026/12/2026-12-23.md#coreography-epingler-des-nuds-ros-2-sur-des-curs-cpu-sans-perdre-lintra-process) <span class="carte-meta">23 déc.</span>
 - [gaitOS : un seul nœud ROS 2 pour plusieurs robots à pattes](../2026/12/2026-12-22.md#gaitos-un-seul-nud-ros-2-pour-plusieurs-robots-a-pattes) <span class="carte-meta">22 déc.</span>
