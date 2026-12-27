@@ -15,76 +15,76 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-26.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-27.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Samedi 26 décembre 2026](2026/12/2026-12-26.md) { .jour }
+## [Dimanche 27 décembre 2026](2026/12/2026-12-27.md) { .jour }
 
 **6 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Open-RMF : un mémoire pour faire cohabiter robots sur rails et robots libres { #open-rmf-un-memoire-pour-faire-cohabiter-robots-sur-rails-et-robots-libres data-fav="2026/12/2026-12-26/#open-rmf-un-memoire-pour-faire-cohabiter-robots-sur-rails-et-robots-libres" }
+### ROS 2 : vision industrielle, intra-process ou mémoire partagée ? { #ros-2-vision-industrielle-intra-process-ou-memoire-partagee data-fav="2026/12/2026-12-27/#ros-2-vision-industrielle-intra-process-ou-memoire-partagee" }
 
-Un étudiant en master propose d'étendre le prototype « next-gen » d'Open-RMF pour gérer des flottes hybrides : certains robots suivent des chemins fixes déclarés, d'autres sont replanifiés librement par un planificateur MAPF (PIBT), le tout sous un gestionnaire de trafic unique qui tranche la priorité selon le retard, l'attente ou l'énergie, en évitant les interblocages. Il a lu le code de près : l'interface `~/destination/path` existe, mais le serveur de chemins ne l'exploite pas encore, et PIBT est appelé avec une liste vide de « trajectoires externes ». Le fil vaut le détour pour ses questions de conception (où placer les décisions de priorité, comment distinguer un robot qui peut s'arrêter d'un robot non pilotable), et l'évaluation est prévue sur trois robots Nav2 réels avec résultats publiés.
+Une équipe conçoit une chaîne d'inspection visuelle (plusieurs caméras 2K, inférence GPU, nœuds de log et d'alerte) et pose deux vraies questions de production : regrouper caméras et inférence dans un même conteneur de composants (zéro copie intra-process) ou garder des processus séparés en mémoire partagée pour qu'un crash ou un rechargement de modèle ne coupe pas le driver caméra ; et quelle QoS pour jeter les images périmées plutôt que d'accumuler du retard. Réponse d'un mainteneur : l'intra-process est fortement préféré, les « rosidl buffers » de Lyrical permettent de passer des buffers GPU sans copie même entre processus, et le BEST_EFFORT est un piège dès qu'une image traverse le réseau : elle est découpée en des centaines de fragments, et un seul fragment perdu fait jeter l'image entière.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/hybrid-fleets-on-next-gen-open-rmf-combining-fixed-path-and-mapf-planned-robots-masters-thesis/61454){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/choosing-ros-2-dds-qos-and-intra-process-zero-copy-pipelines-for-high-throughput-industrial-vision-inspection-nodes/61497){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### ai-path : un cursus robotique « des premiers principes », sous licence MIT { #ai-path-un-cursus-robotique-des-premiers-principes-sous-licence-mit data-fav="2026/12/2026-12-26/#ai-path-un-cursus-robotique-des-premiers-principes-sous-licence-mit" }
+### 2026 en robotique, vu par IEEE Spectrum { #2026-en-robotique-vu-par-ieee-spectrum data-fav="2026/12/2026-12-27/#2026-en-robotique-vu-par-ieee-spectrum" }
 
-Un dépôt qui organise les fondations de l'autonomie : algèbre linéaire, groupes de Lie SO(3)/SE(3), Gauss-Newton/Levenberg-Marquardt, localité de cache, DDS, C++ moderne, SLAM (VIO, graphes de facteurs), EKF/UKF, préintégration IMU, LQR/MPC. Les modules terminés vont plus loin qu'une liste de liens : dérivations écrites, preuves manuscrites, figures reproductibles et code Python/C++ testé qui vérifie les formules, plus des cours gratuits choisis (Stachniss, MIT OCW, Strang). Le projet est encore incomplet, mais c'est une bonne trame pour s'autoformer.
+Le bilan annuel d'Evan Ackerman décrit une année « un peu plus raisonnable » : moins de promesses de robots humanoïdes universels, plus d'applications ciblées. À retenir : la robotique « agentique » (des agents IA qui écrivent du code et passent par la simulation) comme alternative au tout-données, Digit 5 d'Agility présenté comme le premier humanoïde industriel certifiable côté sécurité (il passe en état basse énergie quand un humain approche), les torses humanoïdes sur base à roues, et la façon dont le JPL fait encore progresser Curiosity après 13 ans.
 
-[GitHub](https://github.com/emrealtindag/ai-path){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[spectrum.ieee.org](https://spectrum.ieee.org/top-robots-stories-2026){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### rmw_zenoh 0.14.3 { #rmwzenoh-0143 data-fav="2026/12/2026-12-26/#rmwzenoh-0143" }
+### XIAO CH32X035 : une carte RISC-V USB-C à un dollar { #xiao-ch32x035-une-carte-risc-v-usb-c-a-un-dollar data-fav="2026/12/2026-12-27/#xiao-ch32x035-une-carte-risc-v-usb-c-a-un-dollar" }
 
-Nouvelle version de maintenance (23/12) de la couche middleware Zenoh pour ROS 2, en parallèle d'une 0.10.10 pour les branches plus anciennes.
+Seeed sort sa XIAO la moins chère : un WCH CH32X035 (RISC-V RV32IMAC à 48 MHz), 20 Ko de SRAM, 62 Ko de flash (46 Ko utilisables avec TinyUF2), USB-C natif, 18 GPIO, mesure de tension batterie et LED RGB. Pas de radio : c'est un module minimal pour capteurs, petits périphériques USB ou à souder comme module sur un PCB.
 
-[GitHub](https://github.com/ros2/rmw_zenoh/releases/tag/0.14.3){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [open source](themes/open-source.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### L'ESP32-S31 arrive sur des cartes de dev { #lesp32-s31-arrive-sur-des-cartes-de-dev data-fav="2026/12/2026-12-26/#lesp32-s31-arrive-sur-des-cartes-de-dev" }
+### L'IA de pointe tourne sur un portable environ 11 mois plus tard { #lia-de-pointe-tourne-sur-un-portable-environ-11-mois-plus-tard data-fav="2026/12/2026-12-27/#lia-de-pointe-tourne-sur-un-portable-environ-11-mois-plus-tard" }
 
-Le nouveau SoC d'Espressif (cœur RISC-V à 320 MHz avec FPU et SIMD, plus un cœur basse consommation, Wi-Fi 6, Bluetooth 5.4 Classic + LE Audio, 802.15.4 pour Thread/Zigbee) apparaît sur une carte au format Feather d'UnexpectedMaker : 16 Mo de PSRAM, 16 Mo de flash, jauge de batterie MAX17048, sélection d'antenne par logiciel. Elle supporte CircuitPython, Arduino et ESP-IDF. Le même jour sortait le DeskNob de VIEWE, un bouton rotatif à écran rond basé sur la même puce, signe que l'écosystème démarre.
+Epoch AI mesure que les meilleurs modèles ouverts de moins de 40 milliards de paramètres (exécutables sur un portable à 48 Go) atteignent le niveau de la frontière avec environ 11 mois de retard. L'écart varie beaucoup selon la tâche : 5 à 7 mois pour le code agentique et le raisonnement scientifique, mais environ 28 mois pour la mémoire factuelle, qui dépend directement du nombre de paramètres. Les gains viennent de techniques concrètes : prédiction multi-jetons, mixture d'experts, attention creuse, tables de n-grammes déportées en RAM ou sur SSD.
 
-[CNX Software](https://www.cnx-software.com/2026/12/23/feathers31d-an-esp32-s31-board-in-adafruit-feather-form-factor/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[epoch.ai](https://epoch.ai/data-insights/laptop-open-models-eci-gap){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### CIX P1 : la communauté relance une puce Arm qu'on disait abandonnée { #cix-p1-la-communaute-relance-une-puce-arm-quon-disait-abandonnee data-fav="2026/12/2026-12-26/#cix-p1-la-communaute-relance-une-puce-arm-quon-disait-abandonnee" }
+### Parrot : des tests qui passent sans rien vérifier { #parrot-des-tests-qui-passent-sans-rien-verifier data-fav="2026/12/2026-12-27/#parrot-des-tests-qui-passent-sans-rien-verifier" }
 
-Le SoC 12 cœurs Armv9 (Orion O6/O6N, Orange Pi 6) souffrait d'un support logiciel décevant. Un développeur a monté une image Linux 7.3 quasi mainline (86 correctifs CIX, 15 d'Armbian) : avec un correctif Mali, llama.cpp en Vulkan devient plus rapide sur le GPU que sur le CPU pour le traitement du prompt, et le décodage/encodage vidéo matériel gagne de 10 à 36 % en 1080p. Une leçon classique : sur ces SBC, le matériel compte moins que la maturité des pilotes.
+Un outil en Rust (TypeScript/JavaScript, Python, Rust) qui ne regarde que le diff Git : il signale les tests sans vraie assertion, ceux qui ne testent que des mocks, ou les oracles qui recopient l'implémentation, puis il mute le code modifié pour voir si la suite le remarque. Sortie SARIF et GitHub pour la CI.
 
-[CNX Software](https://www.cnx-software.com/2026/12/24/cix-p1-soc-gets-faster-llm-inference-improved-hardware-video-decoding-encoding-performance/){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[GitHub](https://github.com/ghassan-gaidi/parrot){ .src target="_blank" rel="noopener" } [logiciel](themes/logiciel.md){ .tag } [open source](themes/open-source.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : le MAPF (Multi-Agent Path Finding) { #concept-du-jour-le-mapf-multi-agent-path-finding data-fav="2026/12/2026-12-26/#concept-du-jour-le-mapf-multi-agent-path-finding" }
+### 💡 Concept du jour : le test de mutation { #concept-du-jour-le-test-de-mutation data-fav="2026/12/2026-12-27/#concept-du-jour-le-test-de-mutation" }
 
-Le MAPF consiste à calculer simultanément les chemins de N robots sur un graphe partagé (souvent une grille ou un réseau de voies) pour qu'aucun ne se trouve au même nœud, ou ne traverse la même arête, au même instant. Planifier chaque robot seul puis « réparer » les conflits marche mal dès que la densité monte : on obtient des interblocages. Les solveurs optimaux (CBS, Conflict-Based Search) deviennent vite trop coûteux. Des méthodes rapides comme PIBT (Priority Inheritance with Backtracking) choisissent donc le mouvement de chaque robot pas à pas, selon des priorités : un robot bloqué « prête » sa priorité à celui qui le gêne pour le faire dégager. On perd l'optimalité, mais le calcul se fait en temps réel pour des centaines de robots.
+Pour savoir si des tests protègent vraiment un code, on y introduit volontairement de petites erreurs (« mutants ») : un `<` qui devient `<=`, un `*` remplacé par `/`, une condition inversée, un `return` modifié. On relance ensuite les tests. Si un test échoue, le mutant est « tué » ; si tout passe encore, il « survit », ce qui prouve qu'aucun test ne vérifie ce comportement. Le taux de mutants tués mesure la qualité des tests bien mieux que la couverture de lignes, car une ligne peut être exécutée sans que son résultat soit jamais contrôlé. Comme c'est coûteux (une exécution de la suite par mutant), les outils récents se limitent aux lignes modifiées dans le diff.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -94,6 +94,13 @@ Le MAPF consiste à calculer simultanément les chemins de N robots sur un graph
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Samedi 26 décembre 2026**](2026/12/2026-12-26.md) <span class="carte-meta">6 actus · 3 min</span>
+
+    - Open-RMF : un mémoire pour faire cohabiter robots sur rails et robots libres
+    - ai-path : un cursus robotique « des premiers principes », sous licence MIT
+    - rmw_zenoh 0.14.3
+    - *et 3 autres…*
 
 - [**Vendredi 25 décembre 2026**](2026/12/2026-12-25.md) <span class="carte-meta">7 actus · 4 min</span>
 
@@ -130,16 +137,9 @@ Le MAPF consiste à calculer simultanément les chemins de N robots sur un graph
     - REPEAT : des bancs de manipulation qui se remettent en place tout seuls
     - *et 3 autres…*
 
-- [**Dimanche 20 décembre 2026**](2026/12/2026-12-20.md) <span class="carte-meta">5 actus · 3 min</span>
-
-    - Comment Foxglove a construit la recherche sémantique dans les enregistrements de robots
-    - Séparer force de contact et inertie de la charge avec les seuls états articulaires : où…
-    - LILYGO T-CAN485 C5 : ESP32-C5 avec CAN, RS485 et Ethernet
-    - *et 2 autres…*
-
 </div>
 
-[Les 61 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 62 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

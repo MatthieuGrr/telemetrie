@@ -8,12 +8,15 @@ search:
 
 # matériel
 
-91 actus sur ce thème · [tous les thèmes](../tags.md)
+94 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [ROS 2 : vision industrielle, intra-process ou mémoire partagée ?](../2026/12/2026-12-27.md#ros-2-vision-industrielle-intra-process-ou-memoire-partagee) <span class="carte-meta">27 déc.</span>
+- [XIAO CH32X035 : une carte RISC-V USB-C à un dollar](../2026/12/2026-12-27.md#xiao-ch32x035-une-carte-risc-v-usb-c-a-un-dollar) <span class="carte-meta">27 déc.</span>
+- [L'IA de pointe tourne sur un portable environ 11 mois plus tard](../2026/12/2026-12-27.md#lia-de-pointe-tourne-sur-un-portable-environ-11-mois-plus-tard) <span class="carte-meta">27 déc.</span>
 - [L'ESP32-S31 arrive sur des cartes de dev](../2026/12/2026-12-26.md#lesp32-s31-arrive-sur-des-cartes-de-dev) <span class="carte-meta">26 déc.</span>
 - [CIX P1 : la communauté relance une puce Arm qu'on disait abandonnée](../2026/12/2026-12-26.md#cix-p1-la-communaute-relance-une-puce-arm-quon-disait-abandonnee) <span class="carte-meta">26 déc.</span>
 - [RoboChief : une base holonome rapide à base de composants courants](../2026/12/2026-12-24.md#robochief-une-base-holonome-rapide-a-base-de-composants-courants) <span class="carte-meta">24 déc.</span>

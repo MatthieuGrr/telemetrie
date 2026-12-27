@@ -8,12 +8,13 @@ search:
 
 # embarqué
 
-70 actus sur ce thème · [tous les thèmes](../tags.md)
+71 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [XIAO CH32X035 : une carte RISC-V USB-C à un dollar](../2026/12/2026-12-27.md#xiao-ch32x035-une-carte-risc-v-usb-c-a-un-dollar) <span class="carte-meta">27 déc.</span>
 - [L'ESP32-S31 arrive sur des cartes de dev](../2026/12/2026-12-26.md#lesp32-s31-arrive-sur-des-cartes-de-dev) <span class="carte-meta">26 déc.</span>
 - [CMRX : un RTOS qui isole automatiquement chaque pilote via la MPU](../2026/12/2026-12-23.md#cmrx-un-rtos-qui-isole-automatiquement-chaque-pilote-via-la-mpu) <span class="carte-meta">23 déc.</span>
 - [Raspberry Pi 5 : 2 cœurs vont plus vite que 4 pour générer du texte avec un LLM](../2026/12/2026-12-23.md#raspberry-pi-5-2-curs-vont-plus-vite-que-4-pour-generer-du-texte-avec-un-llm) <span class="carte-meta">23 déc.</span>

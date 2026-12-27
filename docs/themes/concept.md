@@ -8,12 +8,13 @@ search:
 
 # concept
 
-59 actus sur ce thème · [tous les thèmes](../tags.md)
+60 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [💡 Concept du jour : le test de mutation](../2026/12/2026-12-27.md#concept-du-jour-le-test-de-mutation) <span class="carte-meta">27 déc.</span>
 - [💡 Concept du jour : le MAPF (Multi-Agent Path Finding)](../2026/12/2026-12-26.md#concept-du-jour-le-mapf-multi-agent-path-finding) <span class="carte-meta">26 déc.</span>
 - [💡 Concept du jour : le graphe de dépendances d'actions (ADG)](../2026/12/2026-12-25.md#concept-du-jour-le-graphe-de-dependances-dactions-adg) <span class="carte-meta">25 déc.</span>
 - [💡 Concept du jour : la pondération par l'inverse de la variance](../2026/12/2026-12-24.md#concept-du-jour-la-ponderation-par-linverse-de-la-variance) <span class="carte-meta">24 déc.</span>

@@ -8,12 +8,13 @@ search:
 
 # logiciel
 
-60 actus sur ce thème · [tous les thèmes](../tags.md)
+61 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Parrot : des tests qui passent sans rien vérifier](../2026/12/2026-12-27.md#parrot-des-tests-qui-passent-sans-rien-verifier) <span class="carte-meta">27 déc.</span>
 - [ai-path : un cursus robotique « des premiers principes », sous licence MIT](../2026/12/2026-12-26.md#ai-path-un-cursus-robotique-des-premiers-principes-sous-licence-mit) <span class="carte-meta">26 déc.</span>
 - [CIX P1 : la communauté relance une puce Arm qu'on disait abandonnée](../2026/12/2026-12-26.md#cix-p1-la-communaute-relance-une-puce-arm-quon-disait-abandonnee) <span class="carte-meta">26 déc.</span>
 - [rost2 : la CLI ros2 réécrite en Rust](../2026/12/2026-12-25.md#rost2-la-cli-ros2-reecrite-en-rust) <span class="carte-meta">25 déc.</span>

@@ -8,12 +8,14 @@ search:
 
 # robotique
 
-194 actus sur ce thème · [tous les thèmes](../tags.md)
+196 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [ROS 2 : vision industrielle, intra-process ou mémoire partagée ?](../2026/12/2026-12-27.md#ros-2-vision-industrielle-intra-process-ou-memoire-partagee) <span class="carte-meta">27 déc.</span>
+- [2026 en robotique, vu par IEEE Spectrum](../2026/12/2026-12-27.md#2026-en-robotique-vu-par-ieee-spectrum) <span class="carte-meta">27 déc.</span>
 - [Open-RMF : un mémoire pour faire cohabiter robots sur rails et robots libres](../2026/12/2026-12-26.md#open-rmf-un-memoire-pour-faire-cohabiter-robots-sur-rails-et-robots-libres) <span class="carte-meta">26 déc.</span>
 - [ai-path : un cursus robotique « des premiers principes », sous licence MIT](../2026/12/2026-12-26.md#ai-path-un-cursus-robotique-des-premiers-principes-sous-licence-mit) <span class="carte-meta">26 déc.</span>
 - [rmw_zenoh 0.14.3](../2026/12/2026-12-26.md#rmwzenoh-0143) <span class="carte-meta">26 déc.</span>

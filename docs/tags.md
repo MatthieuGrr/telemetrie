@@ -11,41 +11,41 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[robotique <small>194</small>](#robotique){ .tag } [embarqué <small>70</small>](#embarque){ .tag } [IA <small>62</small>](#ia){ .tag } [spatial <small>6</small>](#spatial){ .tag } [logiciel <small>60</small>](#logiciel){ .tag } [matériel <small>91</small>](#materiel){ .tag } [open source <small>32</small>](#open-source){ .tag } [sécurité <small>20</small>](#securite){ .tag } [recherche <small>35</small>](#recherche){ .tag } [concept <small>59</small>](#concept){ .tag } [tech <small>3</small>](#tech){ .tag }
+[robotique <small>196</small>](#robotique){ .tag } [embarqué <small>71</small>](#embarque){ .tag } [IA <small>64</small>](#ia){ .tag } [spatial <small>6</small>](#spatial){ .tag } [logiciel <small>61</small>](#logiciel){ .tag } [matériel <small>94</small>](#materiel){ .tag } [open source <small>33</small>](#open-source){ .tag } [sécurité <small>20</small>](#securite){ .tag } [recherche <small>35</small>](#recherche){ .tag } [concept <small>60</small>](#concept){ .tag } [tech <small>3</small>](#tech){ .tag }
 { .veille-tags }
 
 ## robotique { #robotique }
 
+- [ROS 2 : vision industrielle, intra-process ou mémoire partagée ?](2026/12/2026-12-27.md#ros-2-vision-industrielle-intra-process-ou-memoire-partagee) <span class="carte-meta">27 déc.</span>
+- [2026 en robotique, vu par IEEE Spectrum](2026/12/2026-12-27.md#2026-en-robotique-vu-par-ieee-spectrum) <span class="carte-meta">27 déc.</span>
 - [Open-RMF : un mémoire pour faire cohabiter robots sur rails et robots libres](2026/12/2026-12-26.md#open-rmf-un-memoire-pour-faire-cohabiter-robots-sur-rails-et-robots-libres) <span class="carte-meta">26 déc.</span>
 - [ai-path : un cursus robotique « des premiers principes », sous licence MIT](2026/12/2026-12-26.md#ai-path-un-cursus-robotique-des-premiers-principes-sous-licence-mit) <span class="carte-meta">26 déc.</span>
 - [rmw_zenoh 0.14.3](2026/12/2026-12-26.md#rmwzenoh-0143) <span class="carte-meta">26 déc.</span>
 - [Open-RMF nouvelle génération : 116 robots en sapin de Noël](2026/12/2026-12-25.md#open-rmf-nouvelle-generation-116-robots-en-sapin-de-noel) <span class="carte-meta">25 déc.</span>
-- [rost2 : la CLI ros2 réécrite en Rust](2026/12/2026-12-25.md#rost2-la-cli-ros2-reecrite-en-rust) <span class="carte-meta">25 déc.</span>
-- [smf : accélérer IPOPT pour la MPC sans licence HSL](2026/12/2026-12-25.md#smf-accelerer-ipopt-pour-la-mpc-sans-licence-hsl) <span class="carte-meta">25 déc.</span>
 
-[Les 194 actus « robotique » →](themes/robotique.md){ .lien-suite }
+[Les 196 actus « robotique » →](themes/robotique.md){ .lien-suite }
 
 ## embarqué { #embarque }
 
+- [XIAO CH32X035 : une carte RISC-V USB-C à un dollar](2026/12/2026-12-27.md#xiao-ch32x035-une-carte-risc-v-usb-c-a-un-dollar) <span class="carte-meta">27 déc.</span>
 - [L'ESP32-S31 arrive sur des cartes de dev](2026/12/2026-12-26.md#lesp32-s31-arrive-sur-des-cartes-de-dev) <span class="carte-meta">26 déc.</span>
 - [CMRX : un RTOS qui isole automatiquement chaque pilote via la MPU](2026/12/2026-12-23.md#cmrx-un-rtos-qui-isole-automatiquement-chaque-pilote-via-la-mpu) <span class="carte-meta">23 déc.</span>
 - [Raspberry Pi 5 : 2 cœurs vont plus vite que 4 pour générer du texte avec un LLM](2026/12/2026-12-23.md#raspberry-pi-5-2-curs-vont-plus-vite-que-4-pour-generer-du-texte-avec-un-llm) <span class="carte-meta">23 déc.</span>
 - [reComputer J6015 : Jetson Thor T5000 en boîtier compact](2026/12/2026-12-22.md#recomputer-j6015-jetson-thor-t5000-en-boitier-compact) <span class="carte-meta">22 déc.</span>
 - [MiND-SLAM : un SLAM neuronal dense sur microcontrôleur](2026/12/2026-12-21.md#mind-slam-un-slam-neuronal-dense-sur-microcontroleur) <span class="carte-meta">21 déc.</span>
-- [Mini Pupper 4 : chien robot ouvert à 12 degrés de liberté, au choix ESP32-S3, UNO Q ou Pi 5](2026/12/2026-12-21.md#mini-pupper-4-chien-robot-ouvert-a-12-degres-de-liberte-au-choix-esp32-s3-uno-q-ou-pi-5) <span class="carte-meta">21 déc.</span>
 
-[Les 70 actus « embarqué » →](themes/embarque.md){ .lien-suite }
+[Les 71 actus « embarqué » →](themes/embarque.md){ .lien-suite }
 
 ## IA { #ia }
 
+- [2026 en robotique, vu par IEEE Spectrum](2026/12/2026-12-27.md#2026-en-robotique-vu-par-ieee-spectrum) <span class="carte-meta">27 déc.</span>
+- [L'IA de pointe tourne sur un portable environ 11 mois plus tard](2026/12/2026-12-27.md#lia-de-pointe-tourne-sur-un-portable-environ-11-mois-plus-tard) <span class="carte-meta">27 déc.</span>
 - [Apprentissage par imitation ou programmation classique : le vrai coût d'un changement de série](2026/12/2026-12-25.md#apprentissage-par-imitation-ou-programmation-classique-le-vrai-cout-dun-changement-de-serie) <span class="carte-meta">25 déc.</span>
 - [Thames : un pilote NPU libre pour le TI AM67A (BeagleY-AI)](2026/12/2026-12-25.md#thames-un-pilote-npu-libre-pour-le-ti-am67a-beagley-ai) <span class="carte-meta">25 déc.</span>
 - [Quand un LLM pilote un robot, que doit décider le programme seul ?](2026/12/2026-12-24.md#quand-un-llm-pilote-un-robot-que-doit-decider-le-programme-seul) <span class="carte-meta">24 déc.</span>
 - [Raspberry Pi 5 : 2 cœurs vont plus vite que 4 pour générer du texte avec un LLM](2026/12/2026-12-23.md#raspberry-pi-5-2-curs-vont-plus-vite-que-4-pour-generer-du-texte-avec-un-llm) <span class="carte-meta">23 déc.</span>
-- [Robots pilotés par LLM : le refus se dégrade dès que l'image se brouille](2026/12/2026-12-21.md#robots-pilotes-par-llm-le-refus-se-degrade-des-que-limage-se-brouille) <span class="carte-meta">21 déc.</span>
-- [REPEAT : des bancs de manipulation qui se remettent en place tout seuls](2026/12/2026-12-21.md#repeat-des-bancs-de-manipulation-qui-se-remettent-en-place-tout-seuls) <span class="carte-meta">21 déc.</span>
 
-[Les 62 actus « IA » →](themes/ia.md){ .lien-suite }
+[Les 64 actus « IA » →](themes/ia.md){ .lien-suite }
 
 ## spatial { #spatial }
 
@@ -60,36 +60,36 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## logiciel { #logiciel }
 
+- [Parrot : des tests qui passent sans rien vérifier](2026/12/2026-12-27.md#parrot-des-tests-qui-passent-sans-rien-verifier) <span class="carte-meta">27 déc.</span>
 - [ai-path : un cursus robotique « des premiers principes », sous licence MIT](2026/12/2026-12-26.md#ai-path-un-cursus-robotique-des-premiers-principes-sous-licence-mit) <span class="carte-meta">26 déc.</span>
 - [CIX P1 : la communauté relance une puce Arm qu'on disait abandonnée](2026/12/2026-12-26.md#cix-p1-la-communaute-relance-une-puce-arm-quon-disait-abandonnee) <span class="carte-meta">26 déc.</span>
 - [rost2 : la CLI ros2 réécrite en Rust](2026/12/2026-12-25.md#rost2-la-cli-ros2-reecrite-en-rust) <span class="carte-meta">25 déc.</span>
 - [Thames : un pilote NPU libre pour le TI AM67A (BeagleY-AI)](2026/12/2026-12-25.md#thames-un-pilote-npu-libre-pour-le-ti-am67a-beagley-ai) <span class="carte-meta">25 déc.</span>
 - [Tutoriel : dériver la dynamique d'un robot articulé sans calculer de jacobienne](2026/12/2026-12-24.md#tutoriel-deriver-la-dynamique-dun-robot-articule-sans-calculer-de-jacobienne) <span class="carte-meta">24 déc.</span>
-- [CMRX : un RTOS qui isole automatiquement chaque pilote via la MPU](2026/12/2026-12-23.md#cmrx-un-rtos-qui-isole-automatiquement-chaque-pilote-via-la-mpu) <span class="carte-meta">23 déc.</span>
 
-[Les 60 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
+[Les 61 actus « logiciel » →](themes/logiciel.md){ .lien-suite }
 
 ## matériel { #materiel }
 
+- [ROS 2 : vision industrielle, intra-process ou mémoire partagée ?](2026/12/2026-12-27.md#ros-2-vision-industrielle-intra-process-ou-memoire-partagee) <span class="carte-meta">27 déc.</span>
+- [XIAO CH32X035 : une carte RISC-V USB-C à un dollar](2026/12/2026-12-27.md#xiao-ch32x035-une-carte-risc-v-usb-c-a-un-dollar) <span class="carte-meta">27 déc.</span>
+- [L'IA de pointe tourne sur un portable environ 11 mois plus tard](2026/12/2026-12-27.md#lia-de-pointe-tourne-sur-un-portable-environ-11-mois-plus-tard) <span class="carte-meta">27 déc.</span>
 - [L'ESP32-S31 arrive sur des cartes de dev](2026/12/2026-12-26.md#lesp32-s31-arrive-sur-des-cartes-de-dev) <span class="carte-meta">26 déc.</span>
 - [CIX P1 : la communauté relance une puce Arm qu'on disait abandonnée](2026/12/2026-12-26.md#cix-p1-la-communaute-relance-une-puce-arm-quon-disait-abandonnee) <span class="carte-meta">26 déc.</span>
 - [RoboChief : une base holonome rapide à base de composants courants](2026/12/2026-12-24.md#robochief-une-base-holonome-rapide-a-base-de-composants-courants) <span class="carte-meta">24 déc.</span>
-- [coreography : épingler des nœuds ROS 2 sur des cœurs CPU sans perdre l'intra-process](2026/12/2026-12-23.md#coreography-epingler-des-nuds-ros-2-sur-des-curs-cpu-sans-perdre-lintra-process) <span class="carte-meta">23 déc.</span>
-- [gaitOS : un seul nœud ROS 2 pour plusieurs robots à pattes](2026/12/2026-12-22.md#gaitos-un-seul-nud-ros-2-pour-plusieurs-robots-a-pattes) <span class="carte-meta">22 déc.</span>
-- [Linux 7.4 est sorti, probable prochain noyau LTS](2026/12/2026-12-22.md#linux-74-est-sorti-probable-prochain-noyau-lts) <span class="carte-meta">22 déc.</span>
 
-[Les 91 actus « matériel » →](themes/materiel.md){ .lien-suite }
+[Les 94 actus « matériel » →](themes/materiel.md){ .lien-suite }
 
 ## open source { #open-source }
 
+- [Parrot : des tests qui passent sans rien vérifier](2026/12/2026-12-27.md#parrot-des-tests-qui-passent-sans-rien-verifier) <span class="carte-meta">27 déc.</span>
 - [rmw_zenoh 0.14.3](2026/12/2026-12-26.md#rmwzenoh-0143) <span class="carte-meta">26 déc.</span>
 - [smf : accélérer IPOPT pour la MPC sans licence HSL](2026/12/2026-12-25.md#smf-accelerer-ipopt-pour-la-mpc-sans-licence-hsl) <span class="carte-meta">25 déc.</span>
 - [Nav2 annonce « but atteint » alors que le robot est bloqué](2026/12/2026-12-23.md#nav2-annonce-but-atteint-alors-que-le-robot-est-bloque) <span class="carte-meta">23 déc.</span>
 - [vegam : des trajectoires MoveIt 2 limitées en jerk](2026/12/2026-12-22.md#vegam-des-trajectoires-moveit-2-limitees-en-jerk) <span class="carte-meta">22 déc.</span>
 - [snapshots.ros.org : un incident qui casse des builds en production](2026/12/2026-12-22.md#snapshotsrosorg-un-incident-qui-casse-des-builds-en-production) <span class="carte-meta">22 déc.</span>
-- [Pixel Pump 2 : pick-and-place manuel open source, guidé par logiciel](2026/12/2026-12-20.md#pixel-pump-2-pick-and-place-manuel-open-source-guide-par-logiciel) <span class="carte-meta">20 déc.</span>
 
-[Les 32 actus « open source » →](themes/open-source.md){ .lien-suite }
+[Les 33 actus « open source » →](themes/open-source.md){ .lien-suite }
 
 ## sécurité { #securite }
 
@@ -115,14 +115,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## concept { #concept }
 
+- [💡 Concept du jour : le test de mutation](2026/12/2026-12-27.md#concept-du-jour-le-test-de-mutation) <span class="carte-meta">27 déc.</span>
 - [💡 Concept du jour : le MAPF (Multi-Agent Path Finding)](2026/12/2026-12-26.md#concept-du-jour-le-mapf-multi-agent-path-finding) <span class="carte-meta">26 déc.</span>
 - [💡 Concept du jour : le graphe de dépendances d'actions (ADG)](2026/12/2026-12-25.md#concept-du-jour-le-graphe-de-dependances-dactions-adg) <span class="carte-meta">25 déc.</span>
 - [💡 Concept du jour : la pondération par l'inverse de la variance](2026/12/2026-12-24.md#concept-du-jour-la-ponderation-par-linverse-de-la-variance) <span class="carte-meta">24 déc.</span>
 - [Concept du jour : le modèle roofline](2026/12/2026-12-23.md#concept-du-jour-le-modele-roofline) <span class="carte-meta">23 déc.</span>
 - [💡 Concept du jour : le jerk (à-coup)](2026/12/2026-12-22.md#concept-du-jour-le-jerk-a-coup) <span class="carte-meta">22 déc.</span>
-- [💡 Concept du jour : l'évaluation en boucle ouverte vs en boucle fermée](2026/12/2026-12-21.md#concept-du-jour-levaluation-en-boucle-ouverte-vs-en-boucle-fermee) <span class="carte-meta">21 déc.</span>
 
-[Les 59 actus « concept » →](themes/concept.md){ .lien-suite }
+[Les 60 actus « concept » →](themes/concept.md){ .lien-suite }
 
 ## tech { #tech }
 

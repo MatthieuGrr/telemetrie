@@ -8,12 +8,14 @@ search:
 
 # IA
 
-62 actus sur ce thème · [tous les thèmes](../tags.md)
+64 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [2026 en robotique, vu par IEEE Spectrum](../2026/12/2026-12-27.md#2026-en-robotique-vu-par-ieee-spectrum) <span class="carte-meta">27 déc.</span>
+- [L'IA de pointe tourne sur un portable environ 11 mois plus tard](../2026/12/2026-12-27.md#lia-de-pointe-tourne-sur-un-portable-environ-11-mois-plus-tard) <span class="carte-meta">27 déc.</span>
 - [Apprentissage par imitation ou programmation classique : le vrai coût d'un changement de série](../2026/12/2026-12-25.md#apprentissage-par-imitation-ou-programmation-classique-le-vrai-cout-dun-changement-de-serie) <span class="carte-meta">25 déc.</span>
 - [Thames : un pilote NPU libre pour le TI AM67A (BeagleY-AI)](../2026/12/2026-12-25.md#thames-un-pilote-npu-libre-pour-le-ti-am67a-beagley-ai) <span class="carte-meta">25 déc.</span>
 - [Quand un LLM pilote un robot, que doit décider le programme seul ?](../2026/12/2026-12-24.md#quand-un-llm-pilote-un-robot-que-doit-decider-le-programme-seul) <span class="carte-meta">24 déc.</span>

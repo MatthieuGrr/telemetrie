@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-61 veilles et 377 actus, de la plus récente à la plus ancienne.
+62 veilles et 383 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Dimanche 27 décembre 2026**](2026/12/2026-12-27.md) <span class="carte-meta">6 actus</span>  
+ROS 2 : vision industrielle, intra-process ou mémoire partagée ? · 2026 en robotique, vu par IEEE Spectrum · XIAO CH32X035 : une carte RISC-V USB-C à un dollar · L'IA de pointe tourne sur un portable environ 11 mois plus tard · Parrot : des tests qui passent sans rien vérifier
 
 [**Samedi 26 décembre 2026**](2026/12/2026-12-26.md) <span class="carte-meta">6 actus</span>  
 Open-RMF : un mémoire pour faire cohabiter robots sur rails et… · ai-path : un cursus robotique « des premiers principes », sous… · rmw_zenoh 0.14.3 · L'ESP32-S31 arrive sur des cartes de dev · CIX P1 : la communauté relance une puce Arm qu'on disait abandonnée
