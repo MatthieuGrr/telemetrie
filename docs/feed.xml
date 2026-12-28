@@ -6,7 +6,41 @@
 <link rel="self" href="https://telemetrie.georger.ovh/feed.xml"/>
 <id>https://telemetrie.georger.ovh/</id>
 <author><name>Télémétrie</name></author>
-<updated>2026-12-27T06:00:00Z</updated>
+<updated>2026-12-28T06:00:00Z</updated>
+<entry>
+<title>Veille du lundi 28 décembre 2026</title>
+<link href="https://telemetrie.georger.ovh/2026/12/2026-12-28/"/>
+<id>https://telemetrie.georger.ovh/2026/12/2026-12-28/</id>
+<published>2026-12-28T06:00:00Z</published>
+<updated>2026-12-28T06:00:00Z</updated>
+<category term="robotique"/>
+<category term="embarqué"/>
+<category term="logiciel"/>
+<category term="matériel"/>
+<category term="sécurité"/>
+<category term="recherche"/>
+<category term="concept"/>
+<summary>🛰️ Télémétrie — lundi 28 décembre 2026 · ROS 2 : dernier bilan de l&#x27;année côté PMC · Asahi Linux : un bug I2S qui ne sortait qu&#x27;à 96 kHz · Parser du JSON sur GPU · SHA-512 : collisions pratiques sur des versions réduites · Congatec conga-PC300 : du Wildcat Lake en Pico-ITX avec CAN · 💡 Concept du jour : le scan préfixe (somme préfixe parallèle)</summary>
+<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-28/#telemetrie-lundi-28-decembre-2026&quot;&gt;🛰️ Télémétrie — lundi 28 décembre 2026&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Semaine de fêtes : arXiv et le Discourse ROS sont presque à l&#x27;arrêt, alors place à quelques lectures de fond.&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-28/#ros-2-dernier-bilan-de-lannee-cote-pmc&quot;&gt;ROS 2 : dernier bilan de l&#x27;année côté PMC&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Le comité technique de ROS 2 a tenu sa dernière réunion de 2026 avec peu de monde. Au menu : la synchronisation Jazzy est sortie le 22 décembre, le vote sur la révision de la charte (statut des membres du PMC) est repoussé à janvier, et un nouveau test instable est signalé : &lt;code&gt;tf2_ros_test_transform_listener&lt;/code&gt; expire sans aucune sortie dans les builds nocturnes Connext (Humble et Jazzy). Un tableau de bord public recense les 25 problèmes de buildfarm toujours ouverts, une bonne porte d&#x27;entrée pour contribuer.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/ros-pmc-minutes-for-december-22-2026/61422&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-28/#asahi-linux-un-bug-i2s-qui-ne-sortait-qua-96-khz&quot;&gt;Asahi Linux : un bug I2S qui ne sortait qu&#x27;à 96 kHz&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;En autorisant les haut-parleurs des Mac M1 à tourner à 96 kHz au lieu de 48 kHz, l&#x27;équipe Asahi a vu planter son démon de protection des haut-parleurs, qui recevait des mesures de tension et de courant corrompues (des trames remplies de 1). Ils ont trouvé la cause dans le driver de l&#x27;ampli TI TAS2770 : sur ces machines où l&#x27;horloge de bit (BCLK) est inversée, il configurait le front de réception mais laissait le front d&#x27;émission par défaut, si bien qu&#x27;émission et réception tombaient sur le même front. À 48 kHz, ça marchait par chance. C&#x27;est une excellente leçon sur les fronts d&#x27;horloge d&#x27;un bus série synchrone. Le correctif est intégré à Linux 7.4.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://asahilinux.org/2026/12/progress-report-7-4/&quot;&gt;asahilinux.org&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-28/#parser-du-json-sur-gpu&quot;&gt;Parser du JSON sur GPU&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Une série de billets montre comment parser du JSON entièrement sur GPU, alors que le problème paraît séquentiel : pour savoir si une virgule est dans une chaîne, il faut connaître tout ce qui la précède. L&#x27;astuce consiste à décrire la détection des chaînes comme une machine à états, puis à composer les transitions de tous les octets en parallèle par un « scan préfixe ». Le code est en Rust (bibliothèque pleasant) et un comparatif avec simdjson est annoncé.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;http://chunkofcoal.com/posts/gpu-json/&quot;&gt;chunkofcoal.com&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-28/#sha-512-collisions-pratiques-sur-des-versions-reduites&quot;&gt;SHA-512 : collisions pratiques sur des versions réduites&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Des chercheurs de Tsinghua publient les premières collisions pratiques de SHA-512 réduit à 37 et 38 étapes sur 80 (environ 2^52 à 2^54 compressions, paires de messages à l&#x27;appui), ainsi qu&#x27;une attaque théorique améliorée à 39 étapes. SHA-512 complet n&#x27;est pas cassé : ce genre de travail mesure la marge de sécurité qui reste, et elle se réduit lentement.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://eprint.iacr.org/2026/3595&quot;&gt;eprint.iacr.org&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-28/#congatec-conga-pc300-du-wildcat-lake-en-pico-itx-avec-can&quot;&gt;Congatec conga-PC300 : du Wildcat Lake en Pico-ITX avec CAN&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Cette carte de 100 × 72 mm embarque un Intel Core 3 304 à Core 7 350 (15 W, NPU jusqu&#x27;à 17 TOPS), jusqu&#x27;à 48 Go de LPDDR5X soudée et du stockage UFS. Elle offre deux ports Ethernet 2,5 Gbit/s, deux M.2, des ports série, des GPIO et du CAN en option. C&#x27;est un format compact x86 crédible comme calculateur de bord pour l&#x27;automatisme ou un robot mobile.&lt;/p&gt;
+&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
+&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-28/#concept-du-jour-le-scan-prefixe-somme-prefixe-parallele&quot;&gt;💡 Concept du jour : le scan préfixe (somme préfixe parallèle)&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Un scan préfixe calcule, pour chaque position d&#x27;un tableau, le cumul de tous les éléments qui la précèdent, par exemple [3,1,4] → [3,4,8]. Écrit en boucle, il paraît séquentiel. Mais si l&#x27;opération est associative (addition, max, composition de fonctions), on peut combiner les éléments deux à deux en arbre et obtenir le résultat en environ log₂(n) étapes sur un GPU. C&#x27;est la brique de base pour paralléliser ce qui « dépend du passé » : allocation de places dans un tableau de sortie, tri radix, ou machines à états comme dans le parser JSON ci-dessus. Il suffit de représenter chaque octet par sa table de transitions et de composer ces tables.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>Veille du dimanche 27 décembre 2026</title>
 <link href="https://telemetrie.georger.ovh/2026/12/2026-12-27/"/>
@@ -621,36 +655,5 @@
 &lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://github.com/espressif/esp-idf/releases/tag/v6.2-beta1&quot;&gt;GitHub&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
 &lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-09/#concept-du-jour-le-sbom-software-bill-of-materials&quot;&gt;💡 Concept du jour : le SBOM (Software Bill of Materials)&lt;/a&gt;&lt;/h2&gt;
 &lt;p&gt;Un SBOM est la « nomenclature » d&#x27;un logiciel, comme la BOM d&#x27;une carte électronique : la liste de tous les composants qu&#x27;il embarque (bibliothèques, versions, licences, provenance), dans un format lisible par machine (SPDX ou CycloneDX). Son intérêt apparaît le jour où une faille est publiée dans une bibliothèque : avec les SBOM de ses produits, un fabricant sait en quelques minutes quels robots ou firmwares sont touchés, au lieu de fouiller chaque image. C&#x27;est pour cela que le Cyber Resilience Act européen en fait une pièce centrale de la conformité.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Veille du mardi 8 décembre 2026</title>
-<link href="https://telemetrie.georger.ovh/2026/12/2026-12-08/"/>
-<id>https://telemetrie.georger.ovh/2026/12/2026-12-08/</id>
-<published>2026-12-08T06:00:00Z</published>
-<updated>2026-12-08T06:00:00Z</updated>
-<category term="robotique"/>
-<category term="matériel"/>
-<category term="embarqué"/>
-<category term="logiciel"/>
-<category term="sécurité"/>
-<category term="concept"/>
-<summary>ROS 2 : la journalisation va être refondue · AMD rachète Robotec.ai, spécialiste de la simulation robotique · Linux : un utilisateur sans privilèges peut détourner un port TCP (CVE-2026-143532) · LoRa sur 3 km pour un refuge sans internet · HiSilicon Hi3403V100 : un SoC de vision 4K pour drones · 💡 Concept du jour : SO_REUSEPORT</summary>
-<content type="html">&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-08/#ros-2-la-journalisation-va-etre-refondue&quot;&gt;ROS 2 : la journalisation va être refondue&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Open Robotics publie le cahier des exigences d&#x27;une refonte du système de logs de ROS 2 (RCLCPP_*, RCUTILS_LOG_*, loggers rclpy), discuté ce mardi au PMC. Le constat est chiffré : aujourd&#x27;hui, l&#x27;écriture console, fichier et /rosout se fait sur le thread qui logue, si bien qu&#x27;un appel coûte environ 5 fois plus cher avec un abonné /rosout lent et environ 150 fois plus avec un abonné « reliable » qui n&#x27;acquitte plus. Autres points : un RMW qui logue depuis son propre chemin de publication peut se bloquer lui-même (rmw_zenoh contourne en écrivant directement sur la console), un seul niveau pour toutes les sorties (impossible d&#x27;avoir DEBUG dans le fichier et INFO à l&#x27;écran), et les macros *_STREAM désactivées coûtent environ 15 fois plus qu&#x27;un appel printf désactivé, car le message est formaté avant le test du niveau. Les retours de la communauté sont sollicités.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://discourse.openrobotics.org/t/ros-2-logging-subsystem-redesign-requirements-ready-for-feedback/60666&quot;&gt;Open Robotics Discourse&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-08/#amd-rachete-robotecai-specialiste-de-la-simulation-robotique&quot;&gt;AMD rachète Robotec.ai, spécialiste de la simulation robotique&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Le fondeur s&#x27;offre la société varsovienne qui fait de la simulation de robots, y compris en « hardware-in-the-loop » : un vrai contrôleur reçoit des données capteurs simulées. AMD veut s&#x27;en servir pour que les équipes comparent l&#x27;exécution de leur code sur différents processeurs AMD avant de figer leur conception. L&#x27;achat arrive trois semaines après celui de World Labs (génération d&#x27;environnements 3D interactifs) : AMD se construit une chaîne complète pour la robotique, simulation comprise, face à NVIDIA.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/&quot;&gt;The Robot Report&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-08/#linux-un-utilisateur-sans-privileges-peut-detourner-un-port-tcp-cve-2026-143532&quot;&gt;Linux : un utilisateur sans privilèges peut détourner un port TCP (CVE-2026-143532)&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Depuis Linux 4.11 (2017), une optimisation de bind() permettait de sauter la vérification des conflits pour les sockets SO_REUSEPORT qui « ressemblent » à une socket déjà acceptée, sans tenir compte de SO_BINDTODEVICE ni d&#x27;IPV6_V6ONLY. L&#x27;attaque consiste à lier d&#x27;abord une socket IPv6-only sans conflit sur le port d&#x27;un service qui écoute sur 0.0.0.0, puis une seconde, conflictuelle, que le noyau accepte sans vérifier : l&#x27;attaquant reçoit alors le trafic du service. Le score CVSS est de 7,8 et aucun réglage générique ne protège. Les correctifs sont dans 6.1.194, 6.6.164, 6.12.121, 6.18.67 et 7.3.8. À appliquer en priorité sur les machines partagées et les robots qui font tourner plusieurs services.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.openwall.com/lists/oss-security/2026/12/07/3&quot;&gt;openwall.com&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-08/#lora-sur-3-km-pour-un-refuge-sans-internet&quot;&gt;LoRa sur 3 km pour un refuge sans internet&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Un retour d&#x27;expérience simple et instructif : pour relier un refuge alpin alimenté au solaire à une maison distante de 3 km, l&#x27;auteur a d&#x27;abord vérifié la ligne de vue avec un petit script Python et un modèle numérique de terrain. Il a ensuite monté un module EBYTE E32 (868 MHz) sur un ESP32-C3. Les capteurs du refuge parleront en ESP-NOW à une passerelle, qui relaiera en LoRa vers un ESP32 connecté au Wi-Fi qui publie en MQTT. Les pings toutes les 5 minutes passent même avec les antennes à l&#x27;intérieur, près des fenêtres.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/&quot;&gt;jakobmaier.at&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-08/#hisilicon-hi3403v100-un-soc-de-vision-4k-pour-drones&quot;&gt;HiSilicon Hi3403V100 : un SoC de vision 4K pour drones&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Ce SoC compte quatre cœurs Cortex-A55 sous Linux, un NPU de 10,4 TOPS, un ISP 4K avec stabilisation numérique et correction du rolling shutter, un encodeur 4Kp60 et un bloc de contrôle moteur (nacelle PTZ, autofocus) piloté par des cœurs DSP/MCU sous LiteOS. Le schéma Linux + temps réel sur la même puce devient la norme pour les caméras embarquées. Orange Pi prépare une carte AIFLY pour drones basée sur ce SoC (à partir de 119 $), mais la documentation reste en chinois et pleine d&#x27;erreurs.&lt;/p&gt;
-&lt;p&gt;&lt;small&gt;Source : &lt;a href=&quot;https://www.cnx-software.com/2026/12/08/hisilicon-hi3403v100-4k-ai-vision-soc-offers-cortex-a55-cores-10-4-tops-of-ai-performance-motor-control-block/&quot;&gt;CNX Software&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;
-&lt;h2&gt;&lt;a href=&quot;https://telemetrie.georger.ovh/2026/12/2026-12-08/#concept-du-jour-soreuseport&quot;&gt;💡 Concept du jour : SO_REUSEPORT&lt;/a&gt;&lt;/h2&gt;
-&lt;p&gt;Normalement, un seul processus peut écouter sur un port TCP donné. L&#x27;option SO_REUSEPORT permet à plusieurs sockets (du même utilisateur) d&#x27;écouter sur le même port : le noyau répartit alors les connexions entrantes entre elles. C&#x27;est ainsi que nginx ou un serveur multi-thread répartissent la charge sur plusieurs cœurs sans goulot d&#x27;étranglement sur un unique accept(). Le revers : le noyau doit vérifier soigneusement qui a le droit de partager quoi (même utilisateur, même interface, même famille IPv4/IPv6). La faille du jour vient justement d&#x27;un raccourci dans cette vérification.&lt;/p&gt;</content>
 </entry>
 </feed>

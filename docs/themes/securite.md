@@ -8,12 +8,13 @@ search:
 
 # sécurité
 
-20 actus sur ce thème · [tous les thèmes](../tags.md)
+21 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [SHA-512 : collisions pratiques sur des versions réduites](../2026/12/2026-12-28.md#sha-512-collisions-pratiques-sur-des-versions-reduites) <span class="carte-meta">28 déc.</span>
 - [Un « gate » cmd_vel derrière Nav2 : le silence au repos le déclenche](../2026/12/2026-12-24.md#un-gate-cmdvel-derriere-nav2-le-silence-au-repos-le-declenche) <span class="carte-meta">24 déc.</span>
 - [🔐 Dropbear : des clés ECDSA récupérables à distance par mesure de temps](../2026/12/2026-12-14.md#dropbear-des-cles-ecdsa-recuperables-a-distance-par-mesure-de-temps) <span class="carte-meta">14 déc.</span>
 - [Un robot domestique sous ROS 2 dont la sécurité vit hors de ROS](../2026/12/2026-12-09.md#un-robot-domestique-sous-ros-2-dont-la-securite-vit-hors-de-ros) <span class="carte-meta">9 déc.</span>

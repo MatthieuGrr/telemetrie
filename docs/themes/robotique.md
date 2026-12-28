@@ -8,12 +8,14 @@ search:
 
 # robotique
 
-196 actus sur ce thème · [tous les thèmes](../tags.md)
+198 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [ROS 2 : dernier bilan de l'année côté PMC](../2026/12/2026-12-28.md#ros-2-dernier-bilan-de-lannee-cote-pmc) <span class="carte-meta">28 déc.</span>
+- [Congatec conga-PC300 : du Wildcat Lake en Pico-ITX avec CAN](../2026/12/2026-12-28.md#congatec-conga-pc300-du-wildcat-lake-en-pico-itx-avec-can) <span class="carte-meta">28 déc.</span>
 - [ROS 2 : vision industrielle, intra-process ou mémoire partagée ?](../2026/12/2026-12-27.md#ros-2-vision-industrielle-intra-process-ou-memoire-partagee) <span class="carte-meta">27 déc.</span>
 - [2026 en robotique, vu par IEEE Spectrum](../2026/12/2026-12-27.md#2026-en-robotique-vu-par-ieee-spectrum) <span class="carte-meta">27 déc.</span>
 - [Open-RMF : un mémoire pour faire cohabiter robots sur rails et robots libres](../2026/12/2026-12-26.md#open-rmf-un-memoire-pour-faire-cohabiter-robots-sur-rails-et-robots-libres) <span class="carte-meta">26 déc.</span>

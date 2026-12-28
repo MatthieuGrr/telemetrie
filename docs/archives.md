@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-62 veilles et 383 actus, de la plus récente à la plus ancienne.
+63 veilles et 390 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Lundi 28 décembre 2026**](2026/12/2026-12-28.md) <span class="carte-meta">7 actus</span>  
+🛰️ Télémétrie — lundi 28 décembre 2026 · ROS 2 : dernier bilan de l'année côté PMC · Asahi Linux : un bug I2S qui ne sortait qu'à 96 kHz · Parser du JSON sur GPU · SHA-512 : collisions pratiques sur des versions réduites · Congatec conga-PC300 : du Wildcat Lake en Pico-ITX avec CAN
 
 [**Dimanche 27 décembre 2026**](2026/12/2026-12-27.md) <span class="carte-meta">6 actus</span>  
 ROS 2 : vision industrielle, intra-process ou mémoire partagée ? · 2026 en robotique, vu par IEEE Spectrum · XIAO CH32X035 : une carte RISC-V USB-C à un dollar · L'IA de pointe tourne sur un portable environ 11 mois plus tard · Parrot : des tests qui passent sans rien vérifier

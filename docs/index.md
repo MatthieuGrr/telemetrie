@@ -15,76 +15,87 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-27.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-28.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Dimanche 27 décembre 2026](2026/12/2026-12-27.md) { .jour }
+## [Lundi 28 décembre 2026](2026/12/2026-12-28.md) { .jour }
 
-**6 actus** · 3 min de lecture
+**7 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### ROS 2 : vision industrielle, intra-process ou mémoire partagée ? { #ros-2-vision-industrielle-intra-process-ou-memoire-partagee data-fav="2026/12/2026-12-27/#ros-2-vision-industrielle-intra-process-ou-memoire-partagee" }
+### 🛰️ Télémétrie — lundi 28 décembre 2026 { #telemetrie-lundi-28-decembre-2026 data-fav="2026/12/2026-12-28/#telemetrie-lundi-28-decembre-2026" }
 
-Une équipe conçoit une chaîne d'inspection visuelle (plusieurs caméras 2K, inférence GPU, nœuds de log et d'alerte) et pose deux vraies questions de production : regrouper caméras et inférence dans un même conteneur de composants (zéro copie intra-process) ou garder des processus séparés en mémoire partagée pour qu'un crash ou un rechargement de modèle ne coupe pas le driver caméra ; et quelle QoS pour jeter les images périmées plutôt que d'accumuler du retard. Réponse d'un mainteneur : l'intra-process est fortement préféré, les « rosidl buffers » de Lyrical permettent de passer des buffers GPU sans copie même entre processus, et le BEST_EFFORT est un piège dès qu'une image traverse le réseau : elle est découpée en des centaines de fragments, et un seul fragment perdu fait jeter l'image entière.
+Semaine de fêtes : arXiv et le Discourse ROS sont presque à l'arrêt, alors place à quelques lectures de fond.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/choosing-ros-2-dds-qos-and-intra-process-zero-copy-pipelines-for-high-throughput-industrial-vision-inspection-nodes/61497){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[recherche](themes/recherche.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### 2026 en robotique, vu par IEEE Spectrum { #2026-en-robotique-vu-par-ieee-spectrum data-fav="2026/12/2026-12-27/#2026-en-robotique-vu-par-ieee-spectrum" }
+### ROS 2 : dernier bilan de l'année côté PMC { #ros-2-dernier-bilan-de-lannee-cote-pmc data-fav="2026/12/2026-12-28/#ros-2-dernier-bilan-de-lannee-cote-pmc" }
 
-Le bilan annuel d'Evan Ackerman décrit une année « un peu plus raisonnable » : moins de promesses de robots humanoïdes universels, plus d'applications ciblées. À retenir : la robotique « agentique » (des agents IA qui écrivent du code et passent par la simulation) comme alternative au tout-données, Digit 5 d'Agility présenté comme le premier humanoïde industriel certifiable côté sécurité (il passe en état basse énergie quand un humain approche), les torses humanoïdes sur base à roues, et la façon dont le JPL fait encore progresser Curiosity après 13 ans.
+Le comité technique de ROS 2 a tenu sa dernière réunion de 2026 avec peu de monde. Au menu : la synchronisation Jazzy est sortie le 22 décembre, le vote sur la révision de la charte (statut des membres du PMC) est repoussé à janvier, et un nouveau test instable est signalé : `tf2_ros_test_transform_listener` expire sans aucune sortie dans les builds nocturnes Connext (Humble et Jazzy). Un tableau de bord public recense les 25 problèmes de buildfarm toujours ouverts, une bonne porte d'entrée pour contribuer.
 
-[spectrum.ieee.org](https://spectrum.ieee.org/top-robots-stories-2026){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/ros-pmc-minutes-for-december-22-2026/61422){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### XIAO CH32X035 : une carte RISC-V USB-C à un dollar { #xiao-ch32x035-une-carte-risc-v-usb-c-a-un-dollar data-fav="2026/12/2026-12-27/#xiao-ch32x035-une-carte-risc-v-usb-c-a-un-dollar" }
+### Asahi Linux : un bug I2S qui ne sortait qu'à 96 kHz { #asahi-linux-un-bug-i2s-qui-ne-sortait-qua-96-khz data-fav="2026/12/2026-12-28/#asahi-linux-un-bug-i2s-qui-ne-sortait-qua-96-khz" }
 
-Seeed sort sa XIAO la moins chère : un WCH CH32X035 (RISC-V RV32IMAC à 48 MHz), 20 Ko de SRAM, 62 Ko de flash (46 Ko utilisables avec TinyUF2), USB-C natif, 18 GPIO, mesure de tension batterie et LED RGB. Pas de radio : c'est un module minimal pour capteurs, petits périphériques USB ou à souder comme module sur un PCB.
+En autorisant les haut-parleurs des Mac M1 à tourner à 96 kHz au lieu de 48 kHz, l'équipe Asahi a vu planter son démon de protection des haut-parleurs, qui recevait des mesures de tension et de courant corrompues (des trames remplies de 1). Ils ont trouvé la cause dans le driver de l'ampli TI TAS2770 : sur ces machines où l'horloge de bit (BCLK) est inversée, il configurait le front de réception mais laissait le front d'émission par défaut, si bien qu'émission et réception tombaient sur le même front. À 48 kHz, ça marchait par chance. C'est une excellente leçon sur les fronts d'horloge d'un bus série synchrone. Le correctif est intégré à Linux 7.4.
 
-[CNX Software](https://www.cnx-software.com/2026/12/27/xiao-ch32x035-a-tiny-one-dollar-usb-c-risc-v-development-board/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[asahilinux.org](https://asahilinux.org/2026/12/progress-report-7-4/){ .src target="_blank" rel="noopener" } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### L'IA de pointe tourne sur un portable environ 11 mois plus tard { #lia-de-pointe-tourne-sur-un-portable-environ-11-mois-plus-tard data-fav="2026/12/2026-12-27/#lia-de-pointe-tourne-sur-un-portable-environ-11-mois-plus-tard" }
+### Parser du JSON sur GPU { #parser-du-json-sur-gpu data-fav="2026/12/2026-12-28/#parser-du-json-sur-gpu" }
 
-Epoch AI mesure que les meilleurs modèles ouverts de moins de 40 milliards de paramètres (exécutables sur un portable à 48 Go) atteignent le niveau de la frontière avec environ 11 mois de retard. L'écart varie beaucoup selon la tâche : 5 à 7 mois pour le code agentique et le raisonnement scientifique, mais environ 28 mois pour la mémoire factuelle, qui dépend directement du nombre de paramètres. Les gains viennent de techniques concrètes : prédiction multi-jetons, mixture d'experts, attention creuse, tables de n-grammes déportées en RAM ou sur SSD.
+Une série de billets montre comment parser du JSON entièrement sur GPU, alors que le problème paraît séquentiel : pour savoir si une virgule est dans une chaîne, il faut connaître tout ce qui la précède. L'astuce consiste à décrire la détection des chaînes comme une machine à états, puis à composer les transitions de tous les octets en parallèle par un « scan préfixe ». Le code est en Rust (bibliothèque pleasant) et un comparatif avec simdjson est annoncé.
 
-[epoch.ai](https://epoch.ai/data-insights/laptop-open-models-eci-gap){ .src target="_blank" rel="noopener" } [IA](themes/ia.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[chunkofcoal.com](http://chunkofcoal.com/posts/gpu-json/){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Parrot : des tests qui passent sans rien vérifier { #parrot-des-tests-qui-passent-sans-rien-verifier data-fav="2026/12/2026-12-27/#parrot-des-tests-qui-passent-sans-rien-verifier" }
+### SHA-512 : collisions pratiques sur des versions réduites { #sha-512-collisions-pratiques-sur-des-versions-reduites data-fav="2026/12/2026-12-28/#sha-512-collisions-pratiques-sur-des-versions-reduites" }
 
-Un outil en Rust (TypeScript/JavaScript, Python, Rust) qui ne regarde que le diff Git : il signale les tests sans vraie assertion, ceux qui ne testent que des mocks, ou les oracles qui recopient l'implémentation, puis il mute le code modifié pour voir si la suite le remarque. Sortie SARIF et GitHub pour la CI.
+Des chercheurs de Tsinghua publient les premières collisions pratiques de SHA-512 réduit à 37 et 38 étapes sur 80 (environ 2^52 à 2^54 compressions, paires de messages à l'appui), ainsi qu'une attaque théorique améliorée à 39 étapes. SHA-512 complet n'est pas cassé : ce genre de travail mesure la marge de sécurité qui reste, et elle se réduit lentement.
 
-[GitHub](https://github.com/ghassan-gaidi/parrot){ .src target="_blank" rel="noopener" } [logiciel](themes/logiciel.md){ .tag } [open source](themes/open-source.md){ .tag }
+[eprint.iacr.org](https://eprint.iacr.org/2026/3595){ .src target="_blank" rel="noopener" } [sécurité](themes/securite.md){ .tag }
+{ .actu-foot }
+
+</section>
+
+<section class="actu" markdown>
+
+### Congatec conga-PC300 : du Wildcat Lake en Pico-ITX avec CAN { #congatec-conga-pc300-du-wildcat-lake-en-pico-itx-avec-can data-fav="2026/12/2026-12-28/#congatec-conga-pc300-du-wildcat-lake-en-pico-itx-avec-can" }
+
+Cette carte de 100 × 72 mm embarque un Intel Core 3 304 à Core 7 350 (15 W, NPU jusqu'à 17 TOPS), jusqu'à 48 Go de LPDDR5X soudée et du stockage UFS. Elle offre deux ports Ethernet 2,5 Gbit/s, deux M.2, des ports série, des GPIO et du CAN en option. C'est un format compact x86 crédible comme calculateur de bord pour l'automatisme ou un robot mobile.
+
+[CNX Software](https://www.cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : le test de mutation { #concept-du-jour-le-test-de-mutation data-fav="2026/12/2026-12-27/#concept-du-jour-le-test-de-mutation" }
+### 💡 Concept du jour : le scan préfixe (somme préfixe parallèle) { #concept-du-jour-le-scan-prefixe-somme-prefixe-parallele data-fav="2026/12/2026-12-28/#concept-du-jour-le-scan-prefixe-somme-prefixe-parallele" }
 
-Pour savoir si des tests protègent vraiment un code, on y introduit volontairement de petites erreurs (« mutants ») : un `<` qui devient `<=`, un `*` remplacé par `/`, une condition inversée, un `return` modifié. On relance ensuite les tests. Si un test échoue, le mutant est « tué » ; si tout passe encore, il « survit », ce qui prouve qu'aucun test ne vérifie ce comportement. Le taux de mutants tués mesure la qualité des tests bien mieux que la couverture de lignes, car une ligne peut être exécutée sans que son résultat soit jamais contrôlé. Comme c'est coûteux (une exécution de la suite par mutant), les outils récents se limitent aux lignes modifiées dans le diff.
+Un scan préfixe calcule, pour chaque position d'un tableau, le cumul de tous les éléments qui la précèdent, par exemple [3,1,4] → [3,4,8]. Écrit en boucle, il paraît séquentiel. Mais si l'opération est associative (addition, max, composition de fonctions), on peut combiner les éléments deux à deux en arbre et obtenir le résultat en environ log₂(n) étapes sur un GPU. C'est la brique de base pour paralléliser ce qui « dépend du passé » : allocation de places dans un tableau de sortie, tri radix, ou machines à états comme dans le parser JSON ci-dessus. Il suffit de représenter chaque octet par sa table de transitions et de composer ces tables.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -94,6 +105,13 @@ Pour savoir si des tests protègent vraiment un code, on y introduit volontairem
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Dimanche 27 décembre 2026**](2026/12/2026-12-27.md) <span class="carte-meta">6 actus · 3 min</span>
+
+    - ROS 2 : vision industrielle, intra-process ou mémoire partagée ?
+    - 2026 en robotique, vu par IEEE Spectrum
+    - XIAO CH32X035 : une carte RISC-V USB-C à un dollar
+    - *et 3 autres…*
 
 - [**Samedi 26 décembre 2026**](2026/12/2026-12-26.md) <span class="carte-meta">6 actus · 3 min</span>
 
@@ -130,16 +148,9 @@ Pour savoir si des tests protègent vraiment un code, on y introduit volontairem
     - snapshots.ros.org : un incident qui casse des builds en production
     - *et 3 autres…*
 
-- [**Lundi 21 décembre 2026**](2026/12/2026-12-21.md) <span class="carte-meta">6 actus · 3 min</span>
-
-    - MiND-SLAM : un SLAM neuronal dense sur microcontrôleur
-    - Robots pilotés par LLM : le refus se dégrade dès que l'image se brouille
-    - REPEAT : des bancs de manipulation qui se remettent en place tout seuls
-    - *et 3 autres…*
-
 </div>
 
-[Les 62 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 63 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

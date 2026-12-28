@@ -8,12 +8,13 @@ search:
 
 # matériel
 
-94 actus sur ce thème · [tous les thèmes](../tags.md)
+95 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Parser du JSON sur GPU](../2026/12/2026-12-28.md#parser-du-json-sur-gpu) <span class="carte-meta">28 déc.</span>
 - [ROS 2 : vision industrielle, intra-process ou mémoire partagée ?](../2026/12/2026-12-27.md#ros-2-vision-industrielle-intra-process-ou-memoire-partagee) <span class="carte-meta">27 déc.</span>
 - [XIAO CH32X035 : une carte RISC-V USB-C à un dollar](../2026/12/2026-12-27.md#xiao-ch32x035-une-carte-risc-v-usb-c-a-un-dollar) <span class="carte-meta">27 déc.</span>
 - [L'IA de pointe tourne sur un portable environ 11 mois plus tard](../2026/12/2026-12-27.md#lia-de-pointe-tourne-sur-un-portable-environ-11-mois-plus-tard) <span class="carte-meta">27 déc.</span>
