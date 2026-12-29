@@ -8,12 +8,14 @@ search:
 
 # embarqué
 
-72 actus sur ce thème · [tous les thèmes](../tags.md)
+74 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [ESP32-S31 : premiers produits finis, ici un panneau mural PoE](../2026/12/2026-12-29.md#esp32-s31-premiers-produits-finis-ici-un-panneau-mural-poe) <span class="carte-meta">29 déc.</span>
+- [40C3 en cours à Hambourg](../2026/12/2026-12-29.md#40c3-en-cours-a-hambourg) <span class="carte-meta">29 déc.</span>
 - [Congatec conga-PC300 : du Wildcat Lake en Pico-ITX avec CAN](../2026/12/2026-12-28.md#congatec-conga-pc300-du-wildcat-lake-en-pico-itx-avec-can) <span class="carte-meta">28 déc.</span>
 - [XIAO CH32X035 : une carte RISC-V USB-C à un dollar](../2026/12/2026-12-27.md#xiao-ch32x035-une-carte-risc-v-usb-c-a-un-dollar) <span class="carte-meta">27 déc.</span>
 - [L'ESP32-S31 arrive sur des cartes de dev](../2026/12/2026-12-26.md#lesp32-s31-arrive-sur-des-cartes-de-dev) <span class="carte-meta">26 déc.</span>

@@ -8,12 +8,14 @@ search:
 
 # robotique
 
-198 actus sur ce thème · [tous les thèmes](../tags.md)
+200 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Atlas fait un vrai poste complet chez Hyundai, avec des chiffres](../2026/12/2026-12-29.md#atlas-fait-un-vrai-poste-complet-chez-hyundai-avec-des-chiffres) <span class="carte-meta">29 déc.</span>
+- [Bilan 2026 des humanoïdes : la production a démarré, la fiabilité pas encore](../2026/12/2026-12-29.md#bilan-2026-des-humanoides-la-production-a-demarre-la-fiabilite-pas-encore) <span class="carte-meta">29 déc.</span>
 - [ROS 2 : dernier bilan de l'année côté PMC](../2026/12/2026-12-28.md#ros-2-dernier-bilan-de-lannee-cote-pmc) <span class="carte-meta">28 déc.</span>
 - [Congatec conga-PC300 : du Wildcat Lake en Pico-ITX avec CAN](../2026/12/2026-12-28.md#congatec-conga-pc300-du-wildcat-lake-en-pico-itx-avec-can) <span class="carte-meta">28 déc.</span>
 - [ROS 2 : vision industrielle, intra-process ou mémoire partagée ?](../2026/12/2026-12-27.md#ros-2-vision-industrielle-intra-process-ou-memoire-partagee) <span class="carte-meta">27 déc.</span>

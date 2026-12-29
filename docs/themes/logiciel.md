@@ -8,12 +8,13 @@ search:
 
 # logiciel
 
-62 actus sur ce thème · [tous les thèmes](../tags.md)
+63 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Windows 11 avec GPU et décodage vidéo accélérés sur RK3588](../2026/12/2026-12-29.md#windows-11-avec-gpu-et-decodage-video-acceleres-sur-rk3588) <span class="carte-meta">29 déc.</span>
 - [Asahi Linux : un bug I2S qui ne sortait qu'à 96 kHz](../2026/12/2026-12-28.md#asahi-linux-un-bug-i2s-qui-ne-sortait-qua-96-khz) <span class="carte-meta">28 déc.</span>
 - [Parrot : des tests qui passent sans rien vérifier](../2026/12/2026-12-27.md#parrot-des-tests-qui-passent-sans-rien-verifier) <span class="carte-meta">27 déc.</span>
 - [ai-path : un cursus robotique « des premiers principes », sous licence MIT](../2026/12/2026-12-26.md#ai-path-un-cursus-robotique-des-premiers-principes-sous-licence-mit) <span class="carte-meta">26 déc.</span>

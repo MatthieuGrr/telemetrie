@@ -8,12 +8,14 @@ search:
 
 # matériel
 
-95 actus sur ce thème · [tous les thèmes](../tags.md)
+97 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Windows 11 avec GPU et décodage vidéo accélérés sur RK3588](../2026/12/2026-12-29.md#windows-11-avec-gpu-et-decodage-video-acceleres-sur-rk3588) <span class="carte-meta">29 déc.</span>
+- [ESP32-S31 : premiers produits finis, ici un panneau mural PoE](../2026/12/2026-12-29.md#esp32-s31-premiers-produits-finis-ici-un-panneau-mural-poe) <span class="carte-meta">29 déc.</span>
 - [Parser du JSON sur GPU](../2026/12/2026-12-28.md#parser-du-json-sur-gpu) <span class="carte-meta">28 déc.</span>
 - [ROS 2 : vision industrielle, intra-process ou mémoire partagée ?](../2026/12/2026-12-27.md#ros-2-vision-industrielle-intra-process-ou-memoire-partagee) <span class="carte-meta">27 déc.</span>
 - [XIAO CH32X035 : une carte RISC-V USB-C à un dollar](../2026/12/2026-12-27.md#xiao-ch32x035-une-carte-risc-v-usb-c-a-un-dollar) <span class="carte-meta">27 déc.</span>

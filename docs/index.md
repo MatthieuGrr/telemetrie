@@ -15,87 +15,76 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-28.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-29.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Lundi 28 décembre 2026](2026/12/2026-12-28.md) { .jour }
+## [Mardi 29 décembre 2026](2026/12/2026-12-29.md) { .jour }
 
-**7 actus** · 3 min de lecture
+**6 actus** · 2 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### 🛰️ Télémétrie — lundi 28 décembre 2026 { #telemetrie-lundi-28-decembre-2026 data-fav="2026/12/2026-12-28/#telemetrie-lundi-28-decembre-2026" }
+### Atlas fait un vrai poste complet chez Hyundai, avec des chiffres { #atlas-fait-un-vrai-poste-complet-chez-hyundai-avec-des-chiffres data-fav="2026/12/2026-12-29/#atlas-fait-un-vrai-poste-complet-chez-hyundai-avec-des-chiffres" }
 
-Semaine de fêtes : arXiv et le Discourse ROS sont presque à l'arrêt, alors place à quelques lectures de fond.
+Boston Dynamics a publié le bilan de son second pilote d'Atlas à l'usine Hyundai de Géorgie. Résultat : 98 % de tâches menées à bout, mais 9,5 % d'interventions (environ une toutes les 20 minutes, souvent une simple consigne vocale du type « tu as fait tomber une pièce ») et une cadence d'environ la moitié de ce que la ligne exige. C'est l'un des rares retours chiffrés publiés sur un humanoïde en usine.
 
-[recherche](themes/recherche.md){ .tag }
+[humanoidsdaily.com](https://www.humanoidsdaily.com/news/boston-dynamics-atlas-hmgma-end-to-end-sequencing-pilot){ .src target="_blank" rel="noopener" } [bostondynamics.com](https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### ROS 2 : dernier bilan de l'année côté PMC { #ros-2-dernier-bilan-de-lannee-cote-pmc data-fav="2026/12/2026-12-28/#ros-2-dernier-bilan-de-lannee-cote-pmc" }
+### Bilan 2026 des humanoïdes : la production a démarré, la fiabilité pas encore { #bilan-2026-des-humanoides-la-production-a-demarre-la-fiabilite-pas-encore data-fav="2026/12/2026-12-29/#bilan-2026-des-humanoides-la-production-a-demarre-la-fiabilite-pas-encore" }
 
-Le comité technique de ROS 2 a tenu sa dernière réunion de 2026 avec peu de monde. Au menu : la synchronisation Jazzy est sortie le 22 décembre, le vote sur la révision de la charte (statut des membres du PMC) est repoussé à janvier, et un nouveau test instable est signalé : `tf2_ros_test_transform_listener` expire sans aucune sortie dans les builds nocturnes Connext (Humble et Jazzy). Un tableau de bord public recense les 25 problèmes de buildfarm toujours ouverts, une bonne porte d'entrée pour contribuer.
+Humanoids Daily récapitule l'année : AGIBOT a produit son 20 000e robot, Figure son 1 000e Figure 03, Tesla a lancé la production d'Optimus, Unitree et Agility sont entrés en bourse, et plus de 11 milliards de dollars ont été levés. Les déploiements réels se multiplient (tri de colis à China Post, linge plié chez des particuliers avec un téléopérateur aux commandes 0,2 % du temps), mais la plupart des robots ont encore besoin d'un humain prêt à intervenir. Fait notable : en fin d'année, des modèles de langage généralistes battaient des modèles spécialisés robotique sur plusieurs bancs d'essai.
 
-[Open Robotics Discourse](https://discourse.openrobotics.org/t/ros-pmc-minutes-for-december-22-2026/61422){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
+[humanoidsdaily.com](https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Asahi Linux : un bug I2S qui ne sortait qu'à 96 kHz { #asahi-linux-un-bug-i2s-qui-ne-sortait-qua-96-khz data-fav="2026/12/2026-12-28/#asahi-linux-un-bug-i2s-qui-ne-sortait-qua-96-khz" }
+### Windows 11 avec GPU et décodage vidéo accélérés sur RK3588 { #windows-11-avec-gpu-et-decodage-video-acceleres-sur-rk3588 data-fav="2026/12/2026-12-29/#windows-11-avec-gpu-et-decodage-video-acceleres-sur-rk3588" }
 
-En autorisant les haut-parleurs des Mac M1 à tourner à 96 kHz au lieu de 48 kHz, l'équipe Asahi a vu planter son démon de protection des haut-parleurs, qui recevait des mesures de tension et de courant corrompues (des trames remplies de 1). Ils ont trouvé la cause dans le driver de l'ampli TI TAS2770 : sur ces machines où l'horloge de bit (BCLK) est inversée, il configurait le front de réception mais laissait le front d'émission par défaut, si bien qu'émission et réception tombaient sur le même front. À 48 kHz, ça marchait par chance. C'est une excellente leçon sur les fronts d'horloge d'un bus série synchrone. Le correctif est intégré à Linux 7.4.
+Le projet « RK3588GPU-Win » fournit un pilote noyau WDDM et une pile Mesa (PanVK) qui donnent à Windows 11 sur RK3588 le Direct3D 9 à 12, Vulkan 1.4 (environ 99 % de réussite sur un échantillon de la suite de conformité), OpenGL 4.6, OpenCL 3.0 et le décodage matériel H.264/HEVC/VP9/AV1. Le lancer de rayons DirectX est même émulé en shaders de calcul. Les limites : testé sur une seule carte (Radxa ROCK 5T), UEFI patché nécessaire, mode « testsigning », et du code écrit en grande partie par des agents IA, donc sans doute difficile à maintenir.
 
-[asahilinux.org](https://asahilinux.org/2026/12/progress-report-7-4/){ .src target="_blank" rel="noopener" } [logiciel](themes/logiciel.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/Meari-Prototype/rk3588gpu-win){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Parser du JSON sur GPU { #parser-du-json-sur-gpu data-fav="2026/12/2026-12-28/#parser-du-json-sur-gpu" }
+### ESP32-S31 : premiers produits finis, ici un panneau mural PoE { #esp32-s31-premiers-produits-finis-ici-un-panneau-mural-poe data-fav="2026/12/2026-12-29/#esp32-s31-premiers-produits-finis-ici-un-panneau-mural-poe" }
 
-Une série de billets montre comment parser du JSON entièrement sur GPU, alors que le problème paraît séquentiel : pour savoir si une virgule est dans une chaîne, il faut connaître tout ce qui la précède. L'astuce consiste à décrire la détection des chaînes comme une machine à états, puis à composer les transitions de tous les octets en parallèle par un « scan préfixe ». Le code est en Rust (bibliothèque pleasant) et un comparatif avec simdjson est annoncé.
+Wireless-Tag lance le WT32S31-86S, un panneau de commande au format boîtier mural 86 mm construit autour du nouvel ESP32-S31 : deux cœurs RISC-V à 320 MHz (dont un avec SIMD 128 bits), 32 Mo de PSRAM, Wi-Fi 6, Bluetooth 5.4, radio 802.15.4 pour Zigbee/Thread. Il ajoute un écran tactile 480×480, micro et haut-parleur, Ethernet 100 Mbit/s avec PoE et un port RS485. Le S31 sort donc des cartes de développement pour arriver dans des IHM industrielles et domotiques.
 
-[chunkofcoal.com](http://chunkofcoal.com/posts/gpu-json/){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### SHA-512 : collisions pratiques sur des versions réduites { #sha-512-collisions-pratiques-sur-des-versions-reduites data-fav="2026/12/2026-12-28/#sha-512-collisions-pratiques-sur-des-versions-reduites" }
+### 40C3 en cours à Hambourg { #40c3-en-cours-a-hambourg data-fav="2026/12/2026-12-29/#40c3-en-cours-a-hambourg" }
 
-Des chercheurs de Tsinghua publient les premières collisions pratiques de SHA-512 réduit à 37 et 38 étapes sur 80 (environ 2^52 à 2^54 compressions, paires de messages à l'appui), ainsi qu'une attaque théorique améliorée à 39 étapes. SHA-512 complet n'est pas cassé : ce genre de travail mesure la marge de sécurité qui reste, et elle se réduit lentement.
+Le 40e Chaos Communication Congress (thème « Model Citizens », plus de 200 conférences) se tient cette semaine. Les vidéos arrivent au fil de l'eau sur media.ccc.de : de quoi piocher dans les sujets rétro-ingénierie matérielle, sécurité embarquée et radio.
 
-[eprint.iacr.org](https://eprint.iacr.org/2026/3595){ .src target="_blank" rel="noopener" } [sécurité](themes/securite.md){ .tag }
-{ .actu-foot }
-
-</section>
-
-<section class="actu" markdown>
-
-### Congatec conga-PC300 : du Wildcat Lake en Pico-ITX avec CAN { #congatec-conga-pc300-du-wildcat-lake-en-pico-itx-avec-can data-fav="2026/12/2026-12-28/#congatec-conga-pc300-du-wildcat-lake-en-pico-itx-avec-can" }
-
-Cette carte de 100 × 72 mm embarque un Intel Core 3 304 à Core 7 350 (15 W, NPU jusqu'à 17 TOPS), jusqu'à 48 Go de LPDDR5X soudée et du stockage UFS. Elle offre deux ports Ethernet 2,5 Gbit/s, deux M.2, des ports série, des GPIO et du CAN en option. C'est un format compact x86 crédible comme calculateur de bord pour l'automatisme ou un robot mobile.
-
-[CNX Software](https://www.cnx-software.com/2026/12/28/congatec-conga-pc300-a-pico-itx-wildcat-lake-sbc-for-industrial-automation-hmi-and-edge-computing/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [robotique](themes/robotique.md){ .tag }
+[fahrplan.events.ccc.de](https://fahrplan.events.ccc.de/congress/2026/fahrplan/){ .src target="_blank" rel="noopener" } [media.ccc.de](https://media.ccc.de/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [sécurité](themes/securite.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : le scan préfixe (somme préfixe parallèle) { #concept-du-jour-le-scan-prefixe-somme-prefixe-parallele data-fav="2026/12/2026-12-28/#concept-du-jour-le-scan-prefixe-somme-prefixe-parallele" }
+### Concept du jour : le taux d'intervention { #concept-du-jour-le-taux-dintervention data-fav="2026/12/2026-12-29/#concept-du-jour-le-taux-dintervention" }
 
-Un scan préfixe calcule, pour chaque position d'un tableau, le cumul de tous les éléments qui la précèdent, par exemple [3,1,4] → [3,4,8]. Écrit en boucle, il paraît séquentiel. Mais si l'opération est associative (addition, max, composition de fonctions), on peut combiner les éléments deux à deux en arbre et obtenir le résultat en environ log₂(n) étapes sur un GPU. C'est la brique de base pour paralléliser ce qui « dépend du passé » : allocation de places dans un tableau de sortie, tri radix, ou machines à états comme dans le parser JSON ci-dessus. Il suffit de représenter chaque octet par sa table de transitions et de composer ces tables.
+Pour juger un robot autonome en production, le taux de réussite ne suffit pas : il faut savoir combien de fois un humain a dû l'aider. On le mesure en interventions par tâche (9,5 % pour Atlas) ou en temps moyen entre interventions (environ 20 minutes ici). Un robot qui réussit 98 % de ses tâches mais demande de l'aide toutes les 20 minutes mobilise encore quelqu'un en permanence. C'est ce chiffre, plus que la démo, qui dit combien de robots une seule personne peut superviser et donc si l'automatisation est rentable. Les véhicules autonomes publient le même indicateur (« miles per disengagement »).
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -105,6 +94,13 @@ Un scan préfixe calcule, pour chaque position d'un tableau, le cumul de tous le
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Lundi 28 décembre 2026**](2026/12/2026-12-28.md) <span class="carte-meta">7 actus · 3 min</span>
+
+    - 🛰️ Télémétrie — lundi 28 décembre 2026
+    - ROS 2 : dernier bilan de l'année côté PMC
+    - Asahi Linux : un bug I2S qui ne sortait qu'à 96 kHz
+    - *et 4 autres…*
 
 - [**Dimanche 27 décembre 2026**](2026/12/2026-12-27.md) <span class="carte-meta">6 actus · 3 min</span>
 
@@ -141,16 +137,9 @@ Un scan préfixe calcule, pour chaque position d'un tableau, le cumul de tous le
     - CMRX : un RTOS qui isole automatiquement chaque pilote via la MPU
     - *et 3 autres…*
 
-- [**Mardi 22 décembre 2026**](2026/12/2026-12-22.md) <span class="carte-meta">6 actus · 3 min</span>
-
-    - vegam : des trajectoires MoveIt 2 limitées en jerk
-    - gaitOS : un seul nœud ROS 2 pour plusieurs robots à pattes
-    - snapshots.ros.org : un incident qui casse des builds en production
-    - *et 3 autres…*
-
 </div>
 
-[Les 63 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 64 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

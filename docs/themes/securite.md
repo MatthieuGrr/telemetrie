@@ -8,12 +8,13 @@ search:
 
 # sécurité
 
-21 actus sur ce thème · [tous les thèmes](../tags.md)
+22 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [40C3 en cours à Hambourg](../2026/12/2026-12-29.md#40c3-en-cours-a-hambourg) <span class="carte-meta">29 déc.</span>
 - [SHA-512 : collisions pratiques sur des versions réduites](../2026/12/2026-12-28.md#sha-512-collisions-pratiques-sur-des-versions-reduites) <span class="carte-meta">28 déc.</span>
 - [Un « gate » cmd_vel derrière Nav2 : le silence au repos le déclenche](../2026/12/2026-12-24.md#un-gate-cmdvel-derriere-nav2-le-silence-au-repos-le-declenche) <span class="carte-meta">24 déc.</span>
 - [🔐 Dropbear : des clés ECDSA récupérables à distance par mesure de temps](../2026/12/2026-12-14.md#dropbear-des-cles-ecdsa-recuperables-a-distance-par-mesure-de-temps) <span class="carte-meta">14 déc.</span>

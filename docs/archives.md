@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-63 veilles et 390 actus, de la plus récente à la plus ancienne.
+64 veilles et 396 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Mardi 29 décembre 2026**](2026/12/2026-12-29.md) <span class="carte-meta">6 actus</span>  
+Atlas fait un vrai poste complet chez Hyundai, avec des chiffres · Bilan 2026 des humanoïdes : la production a démarré, la fiabilité… · Windows 11 avec GPU et décodage vidéo accélérés sur RK3588 · ESP32-S31 : premiers produits finis, ici un panneau mural PoE · 40C3 en cours à Hambourg
 
 [**Lundi 28 décembre 2026**](2026/12/2026-12-28.md) <span class="carte-meta">7 actus</span>  
 🛰️ Télémétrie — lundi 28 décembre 2026 · ROS 2 : dernier bilan de l'année côté PMC · Asahi Linux : un bug I2S qui ne sortait qu'à 96 kHz · Parser du JSON sur GPU · SHA-512 : collisions pratiques sur des versions réduites · Congatec conga-PC300 : du Wildcat Lake en Pico-ITX avec CAN
