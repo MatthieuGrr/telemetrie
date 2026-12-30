@@ -15,76 +15,87 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-29.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2026/12/2026-12-30.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Mardi 29 décembre 2026](2026/12/2026-12-29.md) { .jour }
+## [Mercredi 30 décembre 2026](2026/12/2026-12-30.md) { .jour }
 
-**6 actus** · 2 min de lecture
+**7 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### Atlas fait un vrai poste complet chez Hyundai, avec des chiffres { #atlas-fait-un-vrai-poste-complet-chez-hyundai-avec-des-chiffres data-fav="2026/12/2026-12-29/#atlas-fait-un-vrai-poste-complet-chez-hyundai-avec-des-chiffres" }
+### Supprimer les pauses d'une démo peut effacer le moment où la pince se ferme { #supprimer-les-pauses-dune-demo-peut-effacer-le-moment-ou-la-pince-se-ferme data-fav="2026/12/2026-12-30/#supprimer-les-pauses-dune-demo-peut-effacer-le-moment-ou-la-pince-se-ferme" }
 
-Boston Dynamics a publié le bilan de son second pilote d'Atlas à l'usine Hyundai de Géorgie. Résultat : 98 % de tâches menées à bout, mais 9,5 % d'interventions (environ une toutes les 20 minutes, souvent une simple consigne vocale du type « tu as fait tomber une pièce ») et une cadence d'environ la moitié de ce que la ligne exige. C'est l'un des rares retours chiffrés publiés sur un humanoïde en usine.
+Avant d'entraîner une politique VLA sur des démonstrations téléopérées, on retire souvent les images « immobiles ». Or l'opérateur s'arrête juste avant d'ouvrir ou de fermer la pince : la coupe tombe pile sur l'événement. Sur leurs exports, 29 à 49 % des événements de pince étaient tronqués. Avec π0.5 sur un bras UR12e, le modèle entraîné sur les données rognées n'a jamais soulevé la canette (0/5). Les auteurs proposent un audit à lancer sur les données avant l'entraînement, et une fenêtre protégée d'1 s autour de chaque événement.
 
-[humanoidsdaily.com](https://www.humanoidsdaily.com/news/boston-dynamics-atlas-hmgma-end-to-end-sequencing-pilot){ .src target="_blank" rel="noopener" } [bostondynamics.com](https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.46019){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Bilan 2026 des humanoïdes : la production a démarré, la fiabilité pas encore { #bilan-2026-des-humanoides-la-production-a-demarre-la-fiabilite-pas-encore data-fav="2026/12/2026-12-29/#bilan-2026-des-humanoides-la-production-a-demarre-la-fiabilite-pas-encore" }
+### « Reprendre, pas recommencer » : la régression de progression entre deux paquets d'actions { #reprendre-pas-recommencer-la-regression-de-progression-entre-deux-paquets-dactions data-fav="2026/12/2026-12-30/#reprendre-pas-recommencer-la-regression-de-progression-entre-deux-paquets-dactions" }
 
-Humanoids Daily récapitule l'année : AGIBOT a produit son 20 000e robot, Figure son 1 000e Figure 03, Tesla a lancé la production d'Optimus, Unitree et Agility sont entrés en bourse, et plus de 11 milliards de dollars ont été levés. Les déploiements réels se multiplient (tri de colis à China Post, linge plié chez des particuliers avec un téléopérateur aux commandes 0,2 % du temps), mais la plupart des robots ont encore besoin d'un humain prêt à intervenir. Fait notable : en fin d'année, des modèles de langage généralistes battaient des modèles spécialisés robotique sur plusieurs bancs d'essai.
+Les politiques qui prédisent des paquets d'actions (action chunking) replanifient à partir de l'état mesuré. Mais les actionneurs ont du retard sur la consigne : le nouveau paquet repart d'un état dépassé et le robot rejoue des gestes déjà commandés, même avec une inférence instantanée. ChunkResume aligne dans le temps l'ancien et le nouveau paquet, puis démarre le nouveau là où en est la consigne. La méthode ne demande aucun réentraînement et fonctionne avec ACT, π0 et π0.5.
 
-[humanoidsdaily.com](https://www.humanoidsdaily.com/features/humanoid-robotics-physical-ai-2026-year-in-review){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.46317){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [recherche](themes/recherche.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### Windows 11 avec GPU et décodage vidéo accélérés sur RK3588 { #windows-11-avec-gpu-et-decodage-video-acceleres-sur-rk3588 data-fav="2026/12/2026-12-29/#windows-11-avec-gpu-et-decodage-video-acceleres-sur-rk3588" }
+### Empoisonner des données pour user le matériel sans faire échouer la tâche { #empoisonner-des-donnees-pour-user-le-materiel-sans-faire-echouer-la-tache data-fav="2026/12/2026-12-30/#empoisonner-des-donnees-pour-user-le-materiel-sans-faire-echouer-la-tache" }
 
-Le projet « RK3588GPU-Win » fournit un pilote noyau WDDM et une pile Mesa (PanVK) qui donnent à Windows 11 sur RK3588 le Direct3D 9 à 12, Vulkan 1.4 (environ 99 % de réussite sur un échantillon de la suite de conformité), OpenGL 4.6, OpenCL 3.0 et le décodage matériel H.264/HEVC/VP9/AV1. Le lancer de rayons DirectX est même émulé en shaders de calcul. Les limites : testé sur une seule carte (Radxa ROCK 5T), UEFI patché nécessaire, mode « testsigning », et du code écrit en grande partie par des agents IA, donc sans doute difficile à maintenir.
+Ce papier montre qu'on peut injecter de petites perturbations dans des démonstrations réussies. La politique entraînée dessus réussit toujours aussi bien, mais elle use jusqu'à 100 fois plus les articulations (dommage de fatigue cumulé) et consomme plus d'énergie. Lisser les commandes à l'inférence ou inspecter les données avec des outils génériques ne détecte ou n'atténue l'effet qu'en partie. Le taux de réussite seul ne suffit donc pas à valider des données : il faut aussi auditer leur coût physique.
 
-[CNX Software](https://www.cnx-software.com/2026/12/29/rockchip-rk3588-gets-more-open-source-windows-11-gpu-vpu-drivers/){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/Meari-Prototype/rk3588gpu-win){ .src target="_blank" rel="noopener" } [matériel](themes/materiel.md){ .tag } [logiciel](themes/logiciel.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.46278){ .src target="_blank" rel="noopener" } [recherche](themes/recherche.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### ESP32-S31 : premiers produits finis, ici un panneau mural PoE { #esp32-s31-premiers-produits-finis-ici-un-panneau-mural-poe data-fav="2026/12/2026-12-29/#esp32-s31-premiers-produits-finis-ici-un-panneau-mural-poe" }
+### OSM-VSLAM : se servir d'OpenStreetMap sans lui faire trop confiance { #osm-vslam-se-servir-dopenstreetmap-sans-lui-faire-trop-confiance data-fav="2026/12/2026-12-30/#osm-vslam-se-servir-dopenstreetmap-sans-lui-faire-trop-confiance" }
 
-Wireless-Tag lance le WT32S31-86S, un panneau de commande au format boîtier mural 86 mm construit autour du nouvel ESP32-S31 : deux cœurs RISC-V à 320 MHz (dont un avec SIMD 128 bits), 32 Mo de PSRAM, Wi-Fi 6, Bluetooth 5.4, radio 802.15.4 pour Zigbee/Thread. Il ajoute un écran tactile 480×480, micro et haut-parleur, Ethernet 100 Mbit/s avec PoE et un port RS485. Le S31 sort donc des cartes de développement pour arriver dans des IHM industrielles et domotiques.
+Les axes des routes dans OSM sont imprécis, mais ils donnent la direction de la route, un couloir de circulation et une échelle. Le framework n'utilise que ces contraintes pour borner la dérive d'une odométrie stéréo, et il est indépendant du front-end. Sur KITTI, l'erreur horizontale passe de 4,99 m à 2,33 m en temps réel. Avec ORB-SLAM3, elle passe de 8,55 m à 3,53 m.
 
-[CNX Software](https://www.cnx-software.com/2026/12/29/wireless-tag-wt32s31-86s-an-86-type-smart-home-control-panel-with-esp32-s31-3-95-inch-touchscreen-poe-and-rs485/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[arXiv](https://arxiv.org/abs/2612.46086){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [recherche](themes/recherche.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### 40C3 en cours à Hambourg { #40c3-en-cours-a-hambourg data-fav="2026/12/2026-12-29/#40c3-en-cours-a-hambourg" }
+### ROS 2 : qui revalide une mission quand les règles changent en cours de route ? { #ros-2-qui-revalide-une-mission-quand-les-regles-changent-en-cours-de-route data-fav="2026/12/2026-12-30/#ros-2-qui-revalide-une-mission-quand-les-regles-changent-en-cours-de-route" }
 
-Le 40e Chaos Communication Congress (thème « Model Citizens », plus de 200 conférences) se tient cette semaine. Les vidéos arrivent au fil de l'eau sur media.ccc.de : de quoi piocher dans les sujets rétro-ingénierie matérielle, sécurité embarquée et radio.
+Sur ROS Discourse, une question d'architecture pour les flottes. Un robot de livraison à l'hôpital a toujours un chemin valide, mais un couloir vient d'être interdit. Qui doit le détecter : le BT, l'exécutif de mission, le gestionnaire de flotte (Open-RMF) ou un évaluateur de règles indépendant ? La revalidation doit-elle être continue, déclenchée par événement ou faite à des points de passage ? Et que faire quand l'information sur les règles est périmée ?
 
-[fahrplan.events.ccc.de](https://fahrplan.events.ccc.de/congress/2026/fahrplan/){ .src target="_blank" rel="noopener" } [media.ccc.de](https://media.ccc.de/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [sécurité](themes/securite.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/runtime-policy-changes-where-should-mission-revalidation-live-in-a-ros-2-architecture/61584){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag }
+{ .actu-foot }
+
+</section>
+
+<section class="actu" markdown>
+
+### Les contrôles chinois à l'export de robots sont en vigueur depuis le 29/12 { #les-controles-chinois-a-lexport-de-robots-sont-en-vigueur-depuis-le-2912 data-fav="2026/12/2026-12-30/#les-controles-chinois-a-lexport-de-robots-sont-en-vigueur-depuis-le-2912" }
+
+Selon l'annonce n° 63, un robot à pattes doit obtenir une licence s'il franchit l'un de ces seuils : 80 kg en charge, 20 km/h, 15 km d'autonomie, saut de 60 cm, marche de 30 cm, fonctionnement à ≥ 55 °C ou ≤ −30 °C, ou liaison radio/satellite. Les humanoïdes bipèdes classiques sont exemptés. En revanche, les articulations à fort couple, les OS spécialisés, les plateformes de simulation et les technologies d'entraînement de modèles ont leurs propres règles de licence.
+
+[af.net](https://af.net/realtime/china-implements-robotics-export-rules-with-exemption-for-bipedal-humanoids/){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [spatial](themes/spatial.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### Concept du jour : le taux d'intervention { #concept-du-jour-le-taux-dintervention data-fav="2026/12/2026-12-29/#concept-du-jour-le-taux-dintervention" }
+### 💡 Concept du jour : la règle de Miner (cumul des dommages de fatigue) { #concept-du-jour-la-regle-de-miner-cumul-des-dommages-de-fatigue data-fav="2026/12/2026-12-30/#concept-du-jour-la-regle-de-miner-cumul-des-dommages-de-fatigue" }
 
-Pour juger un robot autonome en production, le taux de réussite ne suffit pas : il faut savoir combien de fois un humain a dû l'aider. On le mesure en interventions par tâche (9,5 % pour Atlas) ou en temps moyen entre interventions (environ 20 minutes ici). Un robot qui réussit 98 % de ses tâches mais demande de l'aide toutes les 20 minutes mobilise encore quelqu'un en permanence. C'est ce chiffre, plus que la démo, qui dit combien de robots une seule personne peut superviser et donc si l'automatisation est rentable. Les véhicules autonomes publient le même indicateur (« miles per disengagement »).
+Une pièce soumise à un cycle de contrainte d'amplitude donnée casse après environ N cycles (courbe de Wöhler, dite S-N). La règle de Palmgren-Miner fait l'hypothèse que chaque cycle consomme une fraction 1/N de la durée de vie. On additionne donc n_i/N_i pour tous les niveaux de contrainte rencontrés, et la rupture est attendue quand la somme D atteint 1. Comme N chute très vite quand l'amplitude augmente, quelques à-coups violents peuvent user plus que des milliers de mouvements doux. C'est ce que mesure le « dommage cumulé » du papier sur l'empoisonnement des données.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -94,6 +105,13 @@ Pour juger un robot autonome en production, le taux de réussite ne suffit pas :
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Mardi 29 décembre 2026**](2026/12/2026-12-29.md) <span class="carte-meta">6 actus · 2 min</span>
+
+    - Atlas fait un vrai poste complet chez Hyundai, avec des chiffres
+    - Bilan 2026 des humanoïdes : la production a démarré, la fiabilité pas encore
+    - Windows 11 avec GPU et décodage vidéo accélérés sur RK3588
+    - *et 3 autres…*
 
 - [**Lundi 28 décembre 2026**](2026/12/2026-12-28.md) <span class="carte-meta">7 actus · 3 min</span>
 
@@ -130,16 +148,9 @@ Pour juger un robot autonome en production, le taux de réussite ne suffit pas :
     - Recalage de scans radar 4D avec l'effet Doppler
     - *et 4 autres…*
 
-- [**Mercredi 23 décembre 2026**](2026/12/2026-12-23.md) <span class="carte-meta">6 actus · 3 min</span>
-
-    - coreography : épingler des nœuds ROS 2 sur des cœurs CPU sans perdre l'intra-process
-    - Nav2 annonce « but atteint » alors que le robot est bloqué
-    - CMRX : un RTOS qui isole automatiquement chaque pilote via la MPU
-    - *et 3 autres…*
-
 </div>
 
-[Les 64 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 65 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).

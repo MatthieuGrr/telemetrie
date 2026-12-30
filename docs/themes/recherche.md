@@ -8,12 +8,15 @@ search:
 
 # recherche
 
-36 actus sur ce thème · [tous les thèmes](../tags.md)
+39 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [« Reprendre, pas recommencer » : la régression de progression entre deux paquets d'actions](../2026/12/2026-12-30.md#reprendre-pas-recommencer-la-regression-de-progression-entre-deux-paquets-dactions) <span class="carte-meta">30 déc.</span>
+- [Empoisonner des données pour user le matériel sans faire échouer la tâche](../2026/12/2026-12-30.md#empoisonner-des-donnees-pour-user-le-materiel-sans-faire-echouer-la-tache) <span class="carte-meta">30 déc.</span>
+- [OSM-VSLAM : se servir d'OpenStreetMap sans lui faire trop confiance](../2026/12/2026-12-30.md#osm-vslam-se-servir-dopenstreetmap-sans-lui-faire-trop-confiance) <span class="carte-meta">30 déc.</span>
 - [🛰️ Télémétrie — lundi 28 décembre 2026](../2026/12/2026-12-28.md#telemetrie-lundi-28-decembre-2026) <span class="carte-meta">28 déc.</span>
 - [Apprentissage par imitation ou programmation classique : le vrai coût d'un changement de série](../2026/12/2026-12-25.md#apprentissage-par-imitation-ou-programmation-classique-le-vrai-cout-dun-changement-de-serie) <span class="carte-meta">25 déc.</span>
 - [Recalage de scans radar 4D avec l'effet Doppler](../2026/12/2026-12-24.md#recalage-de-scans-radar-4d-avec-leffet-doppler) <span class="carte-meta">24 déc.</span>

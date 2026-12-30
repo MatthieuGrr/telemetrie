@@ -8,12 +8,13 @@ search:
 
 # IA
 
-64 actus sur ce thème · [tous les thèmes](../tags.md)
+65 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Supprimer les pauses d'une démo peut effacer le moment où la pince se ferme](../2026/12/2026-12-30.md#supprimer-les-pauses-dune-demo-peut-effacer-le-moment-ou-la-pince-se-ferme) <span class="carte-meta">30 déc.</span>
 - [2026 en robotique, vu par IEEE Spectrum](../2026/12/2026-12-27.md#2026-en-robotique-vu-par-ieee-spectrum) <span class="carte-meta">27 déc.</span>
 - [L'IA de pointe tourne sur un portable environ 11 mois plus tard](../2026/12/2026-12-27.md#lia-de-pointe-tourne-sur-un-portable-environ-11-mois-plus-tard) <span class="carte-meta">27 déc.</span>
 - [Apprentissage par imitation ou programmation classique : le vrai coût d'un changement de série](../2026/12/2026-12-25.md#apprentissage-par-imitation-ou-programmation-classique-le-vrai-cout-dun-changement-de-serie) <span class="carte-meta">25 déc.</span>

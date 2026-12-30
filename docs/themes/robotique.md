@@ -8,12 +8,17 @@ search:
 
 # robotique
 
-200 actus sur ce thème · [tous les thèmes](../tags.md)
+205 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [Supprimer les pauses d'une démo peut effacer le moment où la pince se ferme](../2026/12/2026-12-30.md#supprimer-les-pauses-dune-demo-peut-effacer-le-moment-ou-la-pince-se-ferme) <span class="carte-meta">30 déc.</span>
+- [« Reprendre, pas recommencer » : la régression de progression entre deux paquets d'actions](../2026/12/2026-12-30.md#reprendre-pas-recommencer-la-regression-de-progression-entre-deux-paquets-dactions) <span class="carte-meta">30 déc.</span>
+- [OSM-VSLAM : se servir d'OpenStreetMap sans lui faire trop confiance](../2026/12/2026-12-30.md#osm-vslam-se-servir-dopenstreetmap-sans-lui-faire-trop-confiance) <span class="carte-meta">30 déc.</span>
+- [ROS 2 : qui revalide une mission quand les règles changent en cours de route ?](../2026/12/2026-12-30.md#ros-2-qui-revalide-une-mission-quand-les-regles-changent-en-cours-de-route) <span class="carte-meta">30 déc.</span>
+- [Les contrôles chinois à l'export de robots sont en vigueur depuis le 29/12](../2026/12/2026-12-30.md#les-controles-chinois-a-lexport-de-robots-sont-en-vigueur-depuis-le-2912) <span class="carte-meta">30 déc.</span>
 - [Atlas fait un vrai poste complet chez Hyundai, avec des chiffres](../2026/12/2026-12-29.md#atlas-fait-un-vrai-poste-complet-chez-hyundai-avec-des-chiffres) <span class="carte-meta">29 déc.</span>
 - [Bilan 2026 des humanoïdes : la production a démarré, la fiabilité pas encore](../2026/12/2026-12-29.md#bilan-2026-des-humanoides-la-production-a-demarre-la-fiabilite-pas-encore) <span class="carte-meta">29 déc.</span>
 - [ROS 2 : dernier bilan de l'année côté PMC](../2026/12/2026-12-28.md#ros-2-dernier-bilan-de-lannee-cote-pmc) <span class="carte-meta">28 déc.</span>
