@@ -11,30 +11,30 @@ search:
 Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de chacun.
 { .veille-meta }
 
-[robotique <small>205</small>](#robotique){ .tag } [embarqué <small>74</small>](#embarque){ .tag } [IA <small>65</small>](#ia){ .tag } [spatial <small>7</small>](#spatial){ .tag } [logiciel <small>63</small>](#logiciel){ .tag } [matériel <small>97</small>](#materiel){ .tag } [open source <small>33</small>](#open-source){ .tag } [sécurité <small>22</small>](#securite){ .tag } [recherche <small>39</small>](#recherche){ .tag } [concept <small>63</small>](#concept){ .tag } [tech <small>3</small>](#tech){ .tag }
+[robotique <small>206</small>](#robotique){ .tag } [embarqué <small>75</small>](#embarque){ .tag } [IA <small>65</small>](#ia){ .tag } [spatial <small>7</small>](#spatial){ .tag } [logiciel <small>63</small>](#logiciel){ .tag } [matériel <small>98</small>](#materiel){ .tag } [open source <small>33</small>](#open-source){ .tag } [sécurité <small>22</small>](#securite){ .tag } [recherche <small>40</small>](#recherche){ .tag } [concept <small>64</small>](#concept){ .tag } [tech <small>3</small>](#tech){ .tag }
 { .veille-tags }
 
 ## robotique { #robotique }
 
+- [🤖 Robotique & infra](2026/12/2026-12-31.md#robotique-infra) <span class="carte-meta">31 déc.</span>
 - [Supprimer les pauses d'une démo peut effacer le moment où la pince se ferme](2026/12/2026-12-30.md#supprimer-les-pauses-dune-demo-peut-effacer-le-moment-ou-la-pince-se-ferme) <span class="carte-meta">30 déc.</span>
 - [« Reprendre, pas recommencer » : la régression de progression entre deux paquets d'actions](2026/12/2026-12-30.md#reprendre-pas-recommencer-la-regression-de-progression-entre-deux-paquets-dactions) <span class="carte-meta">30 déc.</span>
 - [OSM-VSLAM : se servir d'OpenStreetMap sans lui faire trop confiance](2026/12/2026-12-30.md#osm-vslam-se-servir-dopenstreetmap-sans-lui-faire-trop-confiance) <span class="carte-meta">30 déc.</span>
 - [ROS 2 : qui revalide une mission quand les règles changent en cours de route ?](2026/12/2026-12-30.md#ros-2-qui-revalide-une-mission-quand-les-regles-changent-en-cours-de-route) <span class="carte-meta">30 déc.</span>
 - [Les contrôles chinois à l'export de robots sont en vigueur depuis le 29/12](2026/12/2026-12-30.md#les-controles-chinois-a-lexport-de-robots-sont-en-vigueur-depuis-le-2912) <span class="carte-meta">30 déc.</span>
-- [Atlas fait un vrai poste complet chez Hyundai, avec des chiffres](2026/12/2026-12-29.md#atlas-fait-un-vrai-poste-complet-chez-hyundai-avec-des-chiffres) <span class="carte-meta">29 déc.</span>
 
-[Les 205 actus « robotique » →](themes/robotique.md){ .lien-suite }
+[Les 206 actus « robotique » →](themes/robotique.md){ .lien-suite }
 
 ## embarqué { #embarque }
 
+- [🔌 Embarqué & tech](2026/12/2026-12-31.md#embarque-tech) <span class="carte-meta">31 déc.</span>
 - [ESP32-S31 : premiers produits finis, ici un panneau mural PoE](2026/12/2026-12-29.md#esp32-s31-premiers-produits-finis-ici-un-panneau-mural-poe) <span class="carte-meta">29 déc.</span>
 - [40C3 en cours à Hambourg](2026/12/2026-12-29.md#40c3-en-cours-a-hambourg) <span class="carte-meta">29 déc.</span>
 - [Congatec conga-PC300 : du Wildcat Lake en Pico-ITX avec CAN](2026/12/2026-12-28.md#congatec-conga-pc300-du-wildcat-lake-en-pico-itx-avec-can) <span class="carte-meta">28 déc.</span>
 - [XIAO CH32X035 : une carte RISC-V USB-C à un dollar](2026/12/2026-12-27.md#xiao-ch32x035-une-carte-risc-v-usb-c-a-un-dollar) <span class="carte-meta">27 déc.</span>
 - [L'ESP32-S31 arrive sur des cartes de dev](2026/12/2026-12-26.md#lesp32-s31-arrive-sur-des-cartes-de-dev) <span class="carte-meta">26 déc.</span>
-- [CMRX : un RTOS qui isole automatiquement chaque pilote via la MPU](2026/12/2026-12-23.md#cmrx-un-rtos-qui-isole-automatiquement-chaque-pilote-via-la-mpu) <span class="carte-meta">23 déc.</span>
 
-[Les 74 actus « embarqué » →](themes/embarque.md){ .lien-suite }
+[Les 75 actus « embarqué » →](themes/embarque.md){ .lien-suite }
 
 ## IA { #ia }
 
@@ -71,14 +71,14 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## matériel { #materiel }
 
+- [🔌 Embarqué & tech](2026/12/2026-12-31.md#embarque-tech) <span class="carte-meta">31 déc.</span>
 - [Windows 11 avec GPU et décodage vidéo accélérés sur RK3588](2026/12/2026-12-29.md#windows-11-avec-gpu-et-decodage-video-acceleres-sur-rk3588) <span class="carte-meta">29 déc.</span>
 - [ESP32-S31 : premiers produits finis, ici un panneau mural PoE](2026/12/2026-12-29.md#esp32-s31-premiers-produits-finis-ici-un-panneau-mural-poe) <span class="carte-meta">29 déc.</span>
 - [Parser du JSON sur GPU](2026/12/2026-12-28.md#parser-du-json-sur-gpu) <span class="carte-meta">28 déc.</span>
 - [ROS 2 : vision industrielle, intra-process ou mémoire partagée ?](2026/12/2026-12-27.md#ros-2-vision-industrielle-intra-process-ou-memoire-partagee) <span class="carte-meta">27 déc.</span>
 - [XIAO CH32X035 : une carte RISC-V USB-C à un dollar](2026/12/2026-12-27.md#xiao-ch32x035-une-carte-risc-v-usb-c-a-un-dollar) <span class="carte-meta">27 déc.</span>
-- [L'IA de pointe tourne sur un portable environ 11 mois plus tard](2026/12/2026-12-27.md#lia-de-pointe-tourne-sur-un-portable-environ-11-mois-plus-tard) <span class="carte-meta">27 déc.</span>
 
-[Les 97 actus « matériel » →](themes/materiel.md){ .lien-suite }
+[Les 98 actus « matériel » →](themes/materiel.md){ .lien-suite }
 
 ## open source { #open-source }
 
@@ -104,25 +104,25 @@ Chaque actu est rangée dans un ou deux thèmes. Voici les plus récentes de cha
 
 ## recherche { #recherche }
 
+- [🤖 Robotique & infra](2026/12/2026-12-31.md#robotique-infra) <span class="carte-meta">31 déc.</span>
 - [« Reprendre, pas recommencer » : la régression de progression entre deux paquets d'actions](2026/12/2026-12-30.md#reprendre-pas-recommencer-la-regression-de-progression-entre-deux-paquets-dactions) <span class="carte-meta">30 déc.</span>
 - [Empoisonner des données pour user le matériel sans faire échouer la tâche](2026/12/2026-12-30.md#empoisonner-des-donnees-pour-user-le-materiel-sans-faire-echouer-la-tache) <span class="carte-meta">30 déc.</span>
 - [OSM-VSLAM : se servir d'OpenStreetMap sans lui faire trop confiance](2026/12/2026-12-30.md#osm-vslam-se-servir-dopenstreetmap-sans-lui-faire-trop-confiance) <span class="carte-meta">30 déc.</span>
 - [🛰️ Télémétrie — lundi 28 décembre 2026](2026/12/2026-12-28.md#telemetrie-lundi-28-decembre-2026) <span class="carte-meta">28 déc.</span>
 - [Apprentissage par imitation ou programmation classique : le vrai coût d'un changement de série](2026/12/2026-12-25.md#apprentissage-par-imitation-ou-programmation-classique-le-vrai-cout-dun-changement-de-serie) <span class="carte-meta">25 déc.</span>
-- [Recalage de scans radar 4D avec l'effet Doppler](2026/12/2026-12-24.md#recalage-de-scans-radar-4d-avec-leffet-doppler) <span class="carte-meta">24 déc.</span>
 
-[Les 39 actus « recherche » →](themes/recherche.md){ .lien-suite }
+[Les 40 actus « recherche » →](themes/recherche.md){ .lien-suite }
 
 ## concept { #concept }
 
+- [💡 Concept du jour : l'architecture Simplex](2026/12/2026-12-31.md#concept-du-jour-larchitecture-simplex) <span class="carte-meta">31 déc.</span>
 - [💡 Concept du jour : la règle de Miner (cumul des dommages de fatigue)](2026/12/2026-12-30.md#concept-du-jour-la-regle-de-miner-cumul-des-dommages-de-fatigue) <span class="carte-meta">30 déc.</span>
 - [Concept du jour : le taux d'intervention](2026/12/2026-12-29.md#concept-du-jour-le-taux-dintervention) <span class="carte-meta">29 déc.</span>
 - [💡 Concept du jour : le scan préfixe (somme préfixe parallèle)](2026/12/2026-12-28.md#concept-du-jour-le-scan-prefixe-somme-prefixe-parallele) <span class="carte-meta">28 déc.</span>
 - [💡 Concept du jour : le test de mutation](2026/12/2026-12-27.md#concept-du-jour-le-test-de-mutation) <span class="carte-meta">27 déc.</span>
 - [💡 Concept du jour : le MAPF (Multi-Agent Path Finding)](2026/12/2026-12-26.md#concept-du-jour-le-mapf-multi-agent-path-finding) <span class="carte-meta">26 déc.</span>
-- [💡 Concept du jour : le graphe de dépendances d'actions (ADG)](2026/12/2026-12-25.md#concept-du-jour-le-graphe-de-dependances-dactions-adg) <span class="carte-meta">25 déc.</span>
 
-[Les 63 actus « concept » →](themes/concept.md){ .lien-suite }
+[Les 64 actus « concept » →](themes/concept.md){ .lien-suite }
 
 ## tech { #tech }
 

@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-65 veilles et 403 actus, de la plus récente à la plus ancienne.
+66 veilles et 406 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Décembre 2026
 
 <div class="archives" markdown>
+
+[**Jeudi 31 décembre 2026**](2026/12/2026-12-31.md) <span class="carte-meta">3 actus</span>  
+🤖 Robotique & infra · 🔌 Embarqué & tech
 
 [**Mercredi 30 décembre 2026**](2026/12/2026-12-30.md) <span class="carte-meta">7 actus</span>  
 Supprimer les pauses d'une démo peut effacer le moment où la pince… · « Reprendre, pas recommencer » : la régression de progression entre… · Empoisonner des données pour user le matériel sans faire échouer la… · OSM-VSLAM : se servir d'OpenStreetMap sans lui faire trop confiance · ROS 2 : qui revalide une mission quand les règles changent en cours… · Les contrôles chinois à l'export de robots sont en vigueur depuis le…

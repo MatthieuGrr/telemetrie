@@ -8,12 +8,13 @@ search:
 
 # recherche
 
-39 actus sur ce thème · [tous les thèmes](../tags.md)
+40 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [🤖 Robotique & infra](../2026/12/2026-12-31.md#robotique-infra) <span class="carte-meta">31 déc.</span>
 - [« Reprendre, pas recommencer » : la régression de progression entre deux paquets d'actions](../2026/12/2026-12-30.md#reprendre-pas-recommencer-la-regression-de-progression-entre-deux-paquets-dactions) <span class="carte-meta">30 déc.</span>
 - [Empoisonner des données pour user le matériel sans faire échouer la tâche](../2026/12/2026-12-30.md#empoisonner-des-donnees-pour-user-le-materiel-sans-faire-echouer-la-tache) <span class="carte-meta">30 déc.</span>
 - [OSM-VSLAM : se servir d'OpenStreetMap sans lui faire trop confiance](../2026/12/2026-12-30.md#osm-vslam-se-servir-dopenstreetmap-sans-lui-faire-trop-confiance) <span class="carte-meta">30 déc.</span>

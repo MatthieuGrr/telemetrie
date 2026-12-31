@@ -8,12 +8,13 @@ search:
 
 # embarqué
 
-74 actus sur ce thème · [tous les thèmes](../tags.md)
+75 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [🔌 Embarqué & tech](../2026/12/2026-12-31.md#embarque-tech) <span class="carte-meta">31 déc.</span>
 - [ESP32-S31 : premiers produits finis, ici un panneau mural PoE](../2026/12/2026-12-29.md#esp32-s31-premiers-produits-finis-ici-un-panneau-mural-poe) <span class="carte-meta">29 déc.</span>
 - [40C3 en cours à Hambourg](../2026/12/2026-12-29.md#40c3-en-cours-a-hambourg) <span class="carte-meta">29 déc.</span>
 - [Congatec conga-PC300 : du Wildcat Lake en Pico-ITX avec CAN](../2026/12/2026-12-28.md#congatec-conga-pc300-du-wildcat-lake-en-pico-itx-avec-can) <span class="carte-meta">28 déc.</span>

@@ -8,12 +8,13 @@ search:
 
 # matériel
 
-97 actus sur ce thème · [tous les thèmes](../tags.md)
+98 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [🔌 Embarqué & tech](../2026/12/2026-12-31.md#embarque-tech) <span class="carte-meta">31 déc.</span>
 - [Windows 11 avec GPU et décodage vidéo accélérés sur RK3588](../2026/12/2026-12-29.md#windows-11-avec-gpu-et-decodage-video-acceleres-sur-rk3588) <span class="carte-meta">29 déc.</span>
 - [ESP32-S31 : premiers produits finis, ici un panneau mural PoE](../2026/12/2026-12-29.md#esp32-s31-premiers-produits-finis-ici-un-panneau-mural-poe) <span class="carte-meta">29 déc.</span>
 - [Parser du JSON sur GPU](../2026/12/2026-12-28.md#parser-du-json-sur-gpu) <span class="carte-meta">28 déc.</span>

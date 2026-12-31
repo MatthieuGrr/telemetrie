@@ -8,12 +8,13 @@ search:
 
 # concept
 
-63 actus sur ce thème · [tous les thèmes](../tags.md)
+64 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [💡 Concept du jour : l'architecture Simplex](../2026/12/2026-12-31.md#concept-du-jour-larchitecture-simplex) <span class="carte-meta">31 déc.</span>
 - [💡 Concept du jour : la règle de Miner (cumul des dommages de fatigue)](../2026/12/2026-12-30.md#concept-du-jour-la-regle-de-miner-cumul-des-dommages-de-fatigue) <span class="carte-meta">30 déc.</span>
 - [Concept du jour : le taux d'intervention](../2026/12/2026-12-29.md#concept-du-jour-le-taux-dintervention) <span class="carte-meta">29 déc.</span>
 - [💡 Concept du jour : le scan préfixe (somme préfixe parallèle)](../2026/12/2026-12-28.md#concept-du-jour-le-scan-prefixe-somme-prefixe-parallele) <span class="carte-meta">28 déc.</span>

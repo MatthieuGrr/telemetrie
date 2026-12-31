@@ -8,12 +8,13 @@ search:
 
 # robotique
 
-205 actus sur ce thème · [tous les thèmes](../tags.md)
+206 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Décembre 2026
 
+- [🤖 Robotique & infra](../2026/12/2026-12-31.md#robotique-infra) <span class="carte-meta">31 déc.</span>
 - [Supprimer les pauses d'une démo peut effacer le moment où la pince se ferme](../2026/12/2026-12-30.md#supprimer-les-pauses-dune-demo-peut-effacer-le-moment-ou-la-pince-se-ferme) <span class="carte-meta">30 déc.</span>
 - [« Reprendre, pas recommencer » : la régression de progression entre deux paquets d'actions](../2026/12/2026-12-30.md#reprendre-pas-recommencer-la-regression-de-progression-entre-deux-paquets-dactions) <span class="carte-meta">30 déc.</span>
 - [OSM-VSLAM : se servir d'OpenStreetMap sans lui faire trop confiance](../2026/12/2026-12-30.md#osm-vslam-se-servir-dopenstreetmap-sans-lui-faire-trop-confiance) <span class="carte-meta">30 déc.</span>
