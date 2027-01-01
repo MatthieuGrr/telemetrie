@@ -8,9 +8,13 @@ search:
 
 # IA
 
-65 actus sur ce thème · [tous les thèmes](../tags.md)
+66 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Janvier 2027
+
+- [🤖 Robotique & infra](../2027/01/2027-01-01.md#robotique-infra) <span class="carte-meta">1er janv.</span>
 
 ## Décembre 2026
 

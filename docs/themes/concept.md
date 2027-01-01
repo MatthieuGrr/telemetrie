@@ -8,9 +8,13 @@ search:
 
 # concept
 
-64 actus sur ce thème · [tous les thèmes](../tags.md)
+65 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Janvier 2027
+
+- [💡 Concept du jour : le niveau de protection (intégrité de navigation)](../2027/01/2027-01-01.md#concept-du-jour-le-niveau-de-protection-integrite-de-navigation) <span class="carte-meta">1er janv.</span>
 
 ## Décembre 2026
 

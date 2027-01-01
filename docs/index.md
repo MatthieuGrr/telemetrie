@@ -15,47 +15,47 @@ search:
 Le flux quotidien de Rosetta : chaque matin, une poignée d'actus en robotique, électronique embarquée et tech, résumées en quelques lignes, avec le lien vers la source.
 { .hero-baseline }
 
-[Lire la veille du jour](2026/12/2026-12-31.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
+[Lire la veille du jour](2027/01/2027-01-01.md){ .md-button .md-button--primary } [Archives](archives.md){ .md-button } [Thèmes](tags.md){ .md-button } [Flux RSS](feed.xml){ .md-button }
 { .hero-actions }
 
 </div>
 
-## [Jeudi 31 décembre 2026](2026/12/2026-12-31.md) { .jour }
+## [Vendredi 1er janvier 2027](2027/01/2027-01-01.md) { .jour }
 
 **3 actus** · 3 min de lecture
 { .veille-meta }
 
 <section class="actu" markdown>
 
-### 🤖 Robotique & infra { #robotique-infra data-fav="2026/12/2026-12-31/#robotique-infra" }
+### 🤖 Robotique & infra { #robotique-infra data-fav="2027/01/2027-01-01/#robotique-infra" }
 
-- **KITTI, un benchmark d'odométrie faussé par des erreurs systématiques** : 15 ans après son enregistrement, KITTI sert encore à classer les méthodes d'odométrie, qui se départagent au centième de pourcent. Ce papier relève cinq erreurs plus grandes que ces écarts : l'azimut du LiDAR est décalé de 0,035°, la rotation GPS/INS–LiDAR publiée est fausse de 0,3° en lacet, la vérité terrain traite la Terre comme une sphère (distances fausses de 0,1 à 0,19 %), elle fait des sauts là où le RTK manquait, et la compensation de mouvement des scans ajoute du bruit. Les auteurs proposent une correction pour chacune.
-- **DeSimplex : laisser une politique apprise piloter sans lui faire aveuglément confiance** : une pile classique (planification sous contraintes probabilistes + commande robuste) surveille la politique apprise et reprend la main dès qu'un retour sûr n'est plus garanti. La faisabilité du problème d'optimisation sert de certificat de sécurité. Testé sur robot terrestre, drone et manipulation : 86 % de collisions ou d'interventions en moins, sans avoir à prouver la sûreté du réseau lui-même.
-- **octomap-rs : OctoMap réécrit en Rust, 4 à 6× plus rapide sur un cœur** : il construit les mêmes cartes 3D d'occupation et remplace octomap_server dans ROS 2 sans changer les topics ni les paramètres. Sur des scans réels (ANYmal D + Livox), 53 ms par scan au lieu de 316 ms, et 61 à 64 % de RAM en moins. Une couche de compatibilité C++ et un convertisseur vers octomap::OcTree (pour MoveIt) sont fournis. À noter : l'auteur l'a écrit avec des agents de code IA.
-- **wuzp : les erreurs de repère et d'unité deviennent des erreurs de compilation** : cette bibliothèque C++20 header-only s'appuie sur Eigen et inscrit dans le type le repère et l'unité de chaque vecteur, point ou transformation. Additionner une force dans A et une force dans B, enchaîner X_AB * X_CB, additionner deux points ou confondre kg et N ne compile plus. Les vérifications se font à la compilation, donc les calculs tournent aussi vite qu'avec Eigen seul.
-- **Les datasets robotiques publics changent sans prévenir** : sur 114 datasets LeRobot comparés entre leur première et leur dernière révision, 7 (environ 1 sur 16) avaient des épisodes existants modifiés, et non de simples ajouts. Deux d'entre eux gardaient le même nombre d'épisodes. Conseil pratique : enregistrer avec chaque checkpoint le commit exact du dataset, pas seulement son nom.
+- **Machines vendues dans l'UE : tracer les changements de réglages de sécurité** : à partir du 20 janvier 2027, le règlement Machines 2023/1230 impose de garder une trace de toute modification du logiciel ou de la configuration d'une machine neuve, et de conserver cinq ans l'historique des versions du logiciel de sécurité. Un fil ROS Discourse pose la question concrète : dans ROS 2, /parameter_events dit quel paramètre a changé et quand, mais pas qui l'a changé. Et une modification faite sur un scanner ou un automate de sécurité n'y apparaît pas du tout. Où noter qu'un technicien a modifié un champ de protection chez un client, et comment le retrouver deux ans plus tard ?
+- **Un planificateur de secours sur RTOS, à côté de la pile de conduite ROS 2** : les superviseurs classiques détectent une trajectoire invalide ou en retard, puis ne font rien de plus. Ici, un calculateur embarqué séparé sous RTOS surveille les trajectoires émises par la pile principale. En cas de faute ou de dépassement d'échéance, il calcule lui-même une manœuvre de risque minimal (arrêt contrôlé, évitement). Le tout est intégré à une pile de conduite autonome open source basée sur ROS 2.
+- **GekkZero : fusion GNSS/inertielle en Rust no_std, avec des garanties d'intégrité** : un filtre de Kalman d'erreur à 24 états qui navigue à l'estime dans les tunnels. Surtout, il calcule des niveaux de protection horizontaux et verticaux pour savoir quand ne plus croire le GNSS. Un second filtre inertiel, indépendant du GNSS, repère les dérives lentes. Le code tourne sans allocation sur le tas, avec des interfaces C et WebAssembly et un rejeu déterministe de fichiers MCAP. L'auteur demande comment exposer l'intégrité dans une chaîne de localisation ROS 2.
+- **tenkai : des millions de plans de mouvement par seconde sur un GPU** : ce planificateur vise le débit (générer des datasets, évaluer à grande échelle) plutôt que la vitesse d'un plan isolé. Il compile le modèle du robot en noyaux GPU qui lui sont propres, puis confie un problème RRT-Connect à chaque warp, qui pioche dans une file commune. Sur des problèmes simples pour un bras Panda, une RTX 5090 en résout 2,2 millions par seconde, environ 160 fois VAMP sur un seul thread.
+- **La saisie géométrique « à l'ancienne », optimisée par un agent de code, rattrape l'apprentissage** : un agent IA a écrit et réglé GraspProg, un programme sans réseau de neurones. Il approxime l'objet par des superquadriques et classe les prises antipodales, avec environ 140 paramètres lisibles et modifiables à la main. GraspProg égale ou dépasse GraspGen, l'état de l'art appris, et le devance sur ACRONYM, un jeu de données qu'aucune des deux méthodes n'avait vu. Selon les auteurs, l'abandon de ces méthodes venait du coût d'ingénierie, pas d'un manque de valeur.
 
-[arXiv](https://arxiv.org/abs/2612.47511){ .src target="_blank" rel="noopener" } [arXiv (2)](https://arxiv.org/abs/2612.47515){ .src target="_blank" rel="noopener" } [Open Robotics Discourse](https://discourse.openrobotics.org/t/octomap-rs-drop-in-octomap-replacement-in-rust-4-6x-faster-on-one-core/61670){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/remod/wuzp){ .src target="_blank" rel="noopener" } [Open Robotics Discourse (2)](https://discourse.openrobotics.org/t/i-checked-114-public-robot-datasets-against-their-own-history-1-in-16-changed-existing-data/61652){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [recherche](themes/recherche.md){ .tag }
+[Open Robotics Discourse](https://discourse.openrobotics.org/t/how-do-you-keep-track-of-changes-to-a-robots-safety-settings-in-the-field/61687){ .src target="_blank" rel="noopener" } [arXiv](https://arxiv.org/abs/2612.50522){ .src target="_blank" rel="noopener" } [GitHub](https://github.com/GekkGo/gekkzero){ .src target="_blank" rel="noopener" } [arXiv (2)](https://arxiv.org/abs/2612.49310){ .src target="_blank" rel="noopener" } [arXiv (3)](https://arxiv.org/abs/2612.50692){ .src target="_blank" rel="noopener" } [robotique](themes/robotique.md){ .tag } [IA](themes/ia.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu" markdown>
 
-### 🔌 Embarqué & tech { #embarque-tech data-fav="2026/12/2026-12-31/#embarque-tech" }
+### 🔌 Embarqué & tech { #embarque-tech data-fav="2027/01/2027-01-01/#embarque-tech" }
 
-- **HaLowRouter : un pont Wi-Fi HaLow longue portée open source sur ESP32-S3** : ce firmware tourne sur Heltec RC32-68 (ESP32-S3 + MM6108) ou sur XIAO ESP32S3 avec un module HaLow. Deux boîtiers créent un lien IP 802.11ah : l'un est branché sur la box, l'autre fournit DHCP, DNS et Internet aux appareils à l'autre bout. Le HaLow utilise la bande sub-GHz, ce qui lui donne une portée bien supérieure au Wi-Fi 2,4 GHz, avec un débit bien plus faible.
+- **Logic Boole 16 : un analyseur logique USB 3.0 open source à 99 $** : 16 voies, déclenchement matériel, entrées tolérant ±25 V, seuil réglable par groupe de voies et un mode Raspberry Pi. Le matériel est entièrement publié, et un serveur MCP permet à un agent IA de lancer des captures et de les lire directement.
 
-[CNX Software](https://www.cnx-software.com/2026/12/30/open-source-wi-fi-halow-router-firmware-targets-heltec-rc32-68-and-xiao-esp32s3-platforms/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [matériel](themes/materiel.md){ .tag }
+[CNX Software](https://www.cnx-software.com/2026/12/29/99-16-channel-usb-3-0-open-source-hardware-logic-analyzer-can-work-with-ai-agents-through-an-mcp-server/){ .src target="_blank" rel="noopener" } [embarqué](themes/embarque.md){ .tag } [open source](themes/open-source.md){ .tag }
 { .actu-foot }
 
 </section>
 
 <section class="actu actu--concept" markdown>
 
-### 💡 Concept du jour : l'architecture Simplex { #concept-du-jour-larchitecture-simplex data-fav="2026/12/2026-12-31/#concept-du-jour-larchitecture-simplex" }
+### 💡 Concept du jour : le niveau de protection (intégrité de navigation) { #concept-du-jour-le-niveau-de-protection-integrite-de-navigation data-fav="2027/01/2027-01-01/#concept-du-jour-le-niveau-de-protection-integrite-de-navigation" }
 
-On fait tourner deux contrôleurs : l'un **performant** mais non vérifié (par exemple un réseau de neurones), l'autre **simple et prouvé sûr**. Un module de décision surveille l'état du système. Tant que le contrôleur de secours peut encore ramener le système dans une zone sûre, on laisse piloter le contrôleur performant. Dès que cette marge disparaît, on bascule sur le contrôleur sûr. On n'a donc à prouver que le contrôleur simple et la logique de bascule, pas le contrôleur complexe. DeSimplex (ci-dessus) en est une variante qui prend en compte l'incertitude.
+Un filtre de positionnement donne une position et une incertitude, mais cette covariance suppose que les mesures sont saines. Le niveau de protection est une borne pensée pour le pire cas : un rayon autour de la position estimée dont on garantit, avec une probabilité d'erreur fixée à l'avance (par exemple 10⁻⁷), qu'il contient la vraie position, même si un satellite est défaillant. On le compare à une limite d'alerte fixée par l'application (une voie de circulation, une allée d'entrepôt). Si le niveau de protection dépasse cette limite, le système doit dire « je ne peux plus garantir ma position » au lieu de continuer en silence. C'est le principe du RAIM (surveillance autonome de l'intégrité par le récepteur) : exploiter la redondance des satellites pour détecter et exclure la mesure fautive.
 
 [concept](themes/concept.md){ .tag }
 { .actu-foot }
@@ -65,6 +65,11 @@ On fait tourner deux contrôleurs : l'un **performant** mais non vérifié (par 
 ## Veilles précédentes
 
 <div class="cartes" markdown>
+
+- [**Jeudi 31 décembre 2026**](2026/12/2026-12-31.md) <span class="carte-meta">3 actus · 3 min</span>
+
+    - 🤖 Robotique & infra
+    - 🔌 Embarqué & tech
 
 - [**Mercredi 30 décembre 2026**](2026/12/2026-12-30.md) <span class="carte-meta">7 actus · 3 min</span>
 
@@ -101,16 +106,9 @@ On fait tourner deux contrôleurs : l'un **performant** mais non vérifié (par 
     - rmw_zenoh 0.14.3
     - *et 3 autres…*
 
-- [**Vendredi 25 décembre 2026**](2026/12/2026-12-25.md) <span class="carte-meta">7 actus · 4 min</span>
-
-    - Open-RMF nouvelle génération : 116 robots en sapin de Noël
-    - rost2 : la CLI ros2 réécrite en Rust
-    - smf : accélérer IPOPT pour la MPC sans licence HSL
-    - *et 4 autres…*
-
 </div>
 
-[Les 66 veilles dans les archives →](archives.md){ .lien-suite }
+[Les 67 veilles dans les archives →](archives.md){ .lien-suite }
 
 <p class="a-propos" markdown>
 Télémétrie est une veille automatisée : les résumés sont rédigés par Rosetta, un assistant IA, à partir des sources citées sous chaque actu. [Voir les sources suivies](sources.md).
