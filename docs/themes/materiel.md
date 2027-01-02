@@ -8,9 +8,13 @@ search:
 
 # matériel
 
-98 actus sur ce thème · [tous les thèmes](../tags.md)
+99 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
+
+## Janvier 2027
+
+- [🤖 Robotique & infra](../2027/01/2027-01-02.md#robotique-infra) <span class="carte-meta">2 janv.</span>
 
 ## Décembre 2026
 

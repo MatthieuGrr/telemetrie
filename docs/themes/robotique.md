@@ -8,12 +8,14 @@ search:
 
 # robotique
 
-207 actus sur ce thème · [tous les thèmes](../tags.md)
+209 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Janvier 2027
 
+- [🤖 Robotique & infra](../2027/01/2027-01-02.md#robotique-infra) <span class="carte-meta">2 janv.</span>
+- [🔌 Embarqué & tech](../2027/01/2027-01-02.md#embarque-tech) <span class="carte-meta">2 janv.</span>
 - [🤖 Robotique & infra](../2027/01/2027-01-01.md#robotique-infra) <span class="carte-meta">1er janv.</span>
 
 ## Décembre 2026

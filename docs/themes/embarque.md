@@ -8,12 +8,13 @@ search:
 
 # embarqué
 
-76 actus sur ce thème · [tous les thèmes](../tags.md)
+77 actus sur ce thème · [tous les thèmes](../tags.md)
 { .veille-meta }
 
 
 ## Janvier 2027
 
+- [🔌 Embarqué & tech](../2027/01/2027-01-02.md#embarque-tech) <span class="carte-meta">2 janv.</span>
 - [🔌 Embarqué & tech](../2027/01/2027-01-01.md#embarque-tech) <span class="carte-meta">1er janv.</span>
 
 ## Décembre 2026

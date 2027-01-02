@@ -6,12 +6,15 @@ hide:
 
 # Archives
 
-67 veilles et 409 actus, de la plus récente à la plus ancienne.
+68 veilles et 412 actus, de la plus récente à la plus ancienne.
 { .veille-meta }
 
 ## Janvier 2027
 
 <div class="archives" markdown>
+
+[**Samedi 2 janvier 2027**](2027/01/2027-01-02.md) <span class="carte-meta">3 actus</span>  
+🤖 Robotique & infra · 🔌 Embarqué & tech
 
 [**Vendredi 1er janvier 2027**](2027/01/2027-01-01.md) <span class="carte-meta">3 actus</span>  
 🤖 Robotique & infra · 🔌 Embarqué & tech
